@@ -9,7 +9,6 @@ import {
   markerHasCategoryImage,
   markerStyle,
   pagerState,
-  reportWedgePoints,
   statusLabel,
   validateBriefing,
   validateFeatureCollection,
@@ -316,12 +315,11 @@ const reportArtifact = {
   report: { title: "Espace Lumière", author: "wso", forum: "alpinforum", source_url: "https://www.alpinforum.com/posts/5431562/", date: "2024-02-05", text: "x", post_id: 5431562 },
   center: [44.3, 6.57],
   placed_count: 2,
-  bearing_offset_deg: 270,
   lift_cats: reportLiftCats,
   lifts: [{ id: 1, name: "TSF4 Ubaguets", cat: "SB", coords: [[44.33, 6.58], [44.32, 6.585]] }],
   photos: [
-    { url: "https://img.example/1.jpg", description: "Start", geo: { latitude: 44.3, longitude: 6.57, elevation_m: 1800.0, bearing_deg: 120.0, captured_at: "2024-02-05T09:10:00+00:00" }, n: 0, placed: true, lift: { id: 1, name: "TSF4 Ubaguets", cat: "SB", dist: 12 }, piste: null },
-    { url: "https://img.example/2.jpg", description: null, geo: { latitude: 44.301, longitude: 6.571, elevation_m: null, bearing_deg: null, captured_at: null }, n: 1, placed: true, lift: null, piste: { name: "Rote 4", diff: "intermediate", ptype: "downhill", dist: 8 } },
+    { url: "https://img.example/1.jpg", description: "Start", geo: { latitude: 44.3, longitude: 6.57, elevation_m: 1800.0, captured_at: "2024-02-05T09:10:00+00:00" }, n: 0, placed: true, lift: { id: 1, name: "TSF4 Ubaguets", cat: "SB", dist: 12 }, piste: null },
+    { url: "https://img.example/2.jpg", description: null, geo: { latitude: 44.301, longitude: 6.571, elevation_m: null, captured_at: null }, n: 1, placed: true, lift: null, piste: { name: "Rote 4", diff: "intermediate", ptype: "downhill", dist: 8 } },
   ],
 };
 
@@ -334,11 +332,10 @@ test("validateReportArtifact accepts the mapped report and normalizes photos, li
   assert.equal(artifact.lifts.length, 1);
   assert.equal(artifact.lifts[0].cat, "SB");
   assert.equal(artifact.photos.length, 2);
-  // The first photo keeps its bearing, elevation and snapped lift; the second has none of those.
-  assert.equal(artifact.photos[0].bearing, 120.0);
+  // The first photo keeps its elevation and snapped lift; the second has neither.
+  assert.equal(artifact.photos[0].elevation, 1800.0);
   assert.equal(artifact.photos[0].lift.name, "TSF4 Ubaguets");
   assert.equal(artifact.photos[0].description, "Start");
-  assert.equal(artifact.photos[1].bearing, null);
   assert.equal(artifact.photos[1].elevation, null);
   assert.equal(artifact.photos[1].description, null);
   assert.equal(artifact.photos[1].piste.name, "Rote 4");
@@ -368,26 +365,6 @@ test("validateReportArtifact rejects malformed report map data instead of mappin
   assert.throws(() =>
     validateReportArtifact({ value: { ...reportArtifact, photos: [{ ...reportArtifact.photos[0], url: "ftp://x/y.jpg" }] } }),
   );
-  // bearing_offset_deg is a producer-guaranteed key: a MISSING key is corruption (rejected), not coerced to null;
-  // null and the four quarter-turns are accepted, any other value rejected.
-  const withoutOffset = { ...reportArtifact };
-  delete withoutOffset.bearing_offset_deg;
-  assert.throws(() => validateReportArtifact({ value: withoutOffset }), /bearing_offset_deg/);
-  assert.throws(() => validateReportArtifact({ value: { ...reportArtifact, bearing_offset_deg: 45 } }), /0\/90\/180\/270/);
-  assert.equal(validateReportArtifact({ value: { ...reportArtifact, bearing_offset_deg: null } }).bearingOffsetDeg, null);
-  assert.equal(validateReportArtifact({ value: { ...reportArtifact, bearing_offset_deg: 0 } }).bearingOffsetDeg, 0);
-});
-
-test("reportWedgePoints builds a bearing-pointed triangle and null without a bearing", () => {
-  assert.equal(reportWedgePoints({ latitude: 44.3, longitude: 6.57, bearing: null }), null);
-  const wedge = reportWedgePoints({ latitude: 44.3, longitude: 6.57, bearing: 90 });
-  // Four [lat, lon] points: the apex at the photo plus the three triangle vertices.
-  assert.equal(wedge.length, 4);
-  assert.deepEqual(wedge[0], [44.3, 6.57]);
-  for (const point of wedge) {
-    assert.equal(point.length, 2);
-    assert.ok(Number.isFinite(point[0]) && Number.isFinite(point[1]));
-  }
 });
 
 test("validateReportArtifact accepts a piste-only report that draws no lifts", () => {

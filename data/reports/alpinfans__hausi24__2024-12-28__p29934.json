@@ -23,7 +23,6 @@
         "latitude": 47.10324444444445,
         "longitude": 9.715316666666666,
         "elevation_m": 1647.5,
-        "bearing_deg": 259,
         "captured_at": "2024-12-28T09:06:36"
       },
       "placed": true,
@@ -48,7 +47,6 @@
         "latitude": 47.10448888888889,
         "longitude": 9.717941666666666,
         "elevation_m": 1654.59,
-        "bearing_deg": 174,
         "captured_at": "2024-12-28T09:00:18"
       },
       "placed": true,
@@ -73,7 +71,6 @@
         "latitude": 47.096675000000005,
         "longitude": 9.734669444444444,
         "elevation_m": 1991.52,
-        "bearing_deg": 287,
         "captured_at": "2024-12-28T09:09:26"
       },
       "placed": true,
@@ -98,7 +95,6 @@
         "latitude": 47.108402777777776,
         "longitude": 9.697902777777777,
         "elevation_m": 1960.09,
-        "bearing_deg": 27,
         "captured_at": "2024-12-28T09:11:12"
       },
       "placed": true,
@@ -123,7 +119,6 @@
         "latitude": 47.108402777777776,
         "longitude": 9.697902777777777,
         "elevation_m": 1960.09,
-        "bearing_deg": 10,
         "captured_at": "2024-12-28T09:11:24"
       },
       "placed": true,
@@ -148,7 +143,6 @@
         "latitude": 47.10411944444444,
         "longitude": 9.717952777777779,
         "elevation_m": 1649.5,
-        "bearing_deg": 219,
         "captured_at": "2024-12-28T09:34:17"
       },
       "placed": true,
@@ -173,7 +167,6 @@
         "latitude": 47.107219444444446,
         "longitude": 9.693852777777778,
         "elevation_m": 1969.43,
-        "bearing_deg": 196,
         "captured_at": "2024-12-28T09:53:37"
       },
       "placed": true,
@@ -193,7 +186,6 @@
         "latitude": 47.108672222222225,
         "longitude": 9.6972,
         "elevation_m": 1969.28,
-        "bearing_deg": 51,
         "captured_at": "2024-12-28T09:51:44"
       },
       "placed": true,
@@ -218,7 +210,6 @@
         "latitude": 47.10386944444445,
         "longitude": 9.717802777777777,
         "elevation_m": 1647.69,
-        "bearing_deg": 4,
         "captured_at": "2024-12-28T09:57:04"
       },
       "placed": true,
@@ -243,7 +234,6 @@
         "latitude": 47.138333333333335,
         "longitude": 9.752958333333334,
         "elevation_m": 1494.19,
-        "bearing_deg": 110,
         "captured_at": "2024-12-28T11:42:09"
       },
       "placed": true,
@@ -263,7 +253,6 @@
         "latitude": 47.146163888888886,
         "longitude": 9.760658333333334,
         "elevation_m": 1210.3,
-        "bearing_deg": 135,
         "captured_at": "2024-12-28T12:19:34"
       },
       "placed": true,
@@ -288,7 +277,6 @@
         "latitude": 47.135580555555556,
         "longitude": 9.74171111111111,
         "elevation_m": 1210.3,
-        "bearing_deg": 256,
         "captured_at": "2024-12-28T11:49:53"
       },
       "placed": true,
@@ -313,7 +301,6 @@
         "latitude": 47.135580555555556,
         "longitude": 9.74171111111111,
         "elevation_m": 1210.3,
-        "bearing_deg": 345,
         "captured_at": "2024-12-28T11:50:55"
       },
       "placed": true,
@@ -492,6 +479,5 @@
       "label": "Schlepplift",
       "color": "#e0a8ef"
     }
-  },
-  "bearing_offset_deg": 0
+  }
 }

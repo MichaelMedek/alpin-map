@@ -5,8 +5,6 @@ import {
   markerHasCategoryImage,
   markerStyle,
   pagerState,
-  reportDotPoints,
-  reportWedgePoints,
   statusLabel,
   validateBriefing,
   validateFeatureCollection,
@@ -46,7 +44,6 @@ const runTimestampElement = document.getElementById("run-timestamp");
 let map = null;
 let markerGroup = null;
 let reportLegend = null;
-let reportOffset = null;
 let activeRoute = null;
 let activation = 0;
 let lightbox = null;
@@ -120,15 +117,11 @@ function ensureMap() {
 }
 
 function clearReportLegend() {
-  // The lift legend and the view-direction control belong only to a report-on-map view; drop both when any other
-  // route takes the map. (The back-to-overview link lives in the detail panel, so it needs no teardown here.)
+  // The lift legend belongs only to a report-on-map view; drop it when any other route takes the map. (The
+  // back-to-overview link lives in the detail panel, so it needs no teardown here.)
   if (reportLegend !== null) {
     reportLegend.remove();
     reportLegend = null;
-  }
-  if (reportOffset !== null) {
-    reportOffset.remove();
-    reportOffset = null;
   }
 }
 
@@ -189,7 +182,7 @@ function closeDetail({ restoreFocus = false } = {}) {
   if (map !== null) {
     map.invalidateSize();
     // A user-initiated close (× or Escape) returns focus to the map container so keyboard focus never falls to
-    // document.body; the opener was a marker or wedge, not a DOM control. Programmatic closes during route
+    // document.body; the opener was a marker or circle, not a DOM control. Programmatic closes during route
     // changes pass restoreFocus=false, since the destination view owns focus then.
     if (restoreFocus === true && mapElement.hidden !== true) map.getContainer().focus();
   }
@@ -197,7 +190,7 @@ function closeDetail({ restoreFocus = false } = {}) {
 
 function relocateSelection() {
   // After the panel's width changes (drag or viewport resize), re-run the current selection's locate so the
-  // highlighted marker or wedge is re-centered in the resized visible map area instead of left under the panel.
+  // highlighted marker or circle is re-centered in the resized visible map area instead of left under the panel.
   if (detailPager !== null) detailPager.locate(detailPager.index);
 }
 
@@ -480,7 +473,7 @@ function reportDetailBody({ artifact, photo, backHref }) {
 }
 
 function reportLegendControl({ artifact }) {
-  // A bottom-left legend of the lift classes present plus the photo wedge, built as CSP-safe DOM (no innerHTML).
+  // A bottom-left legend of the lift classes present plus the photo marker, built as CSP-safe DOM (no innerHTML).
   const control = L.control({ position: "bottomleft" });
   control.onAdd = () => {
     const box = el("div", { class: "report-legend" }, el("p", { class: "report-legend__title", text: "Lifts" }));
@@ -491,30 +484,7 @@ function reportLegendControl({ artifact }) {
       box.append(el("div", { class: "report-legend__row" }, swatch, el("span", { text: category.label + " (" + code + ")" })));
     }
     box.append(el("div", { class: "report-legend__row" },
-      el("span", { class: "report-legend__swatch report-legend__swatch--photo" }), el("span", { text: "Photo + view direction" })));
-    L.DomEvent.disableClickPropagation(box);
-    return box;
-  };
-  return control;
-}
-
-function reportOffsetControl({ initial, derived, onChange }) {
-  // The view-direction rotation lives at the very bottom-left, added after the legend so it renders directly
-  // below it (and stays there when the legend is hidden on mobile). Bottom-left keeps it clear of the right-side
-  // detail panel and its top-right close button, so a click on × can never land on this dropdown. CSP-safe DOM.
-  const control = L.control({ position: "bottomleft" });
-  control.onAdd = () => {
-    const box = el("div", { class: "report-offset" },
-      el("span", { class: "report-offset__label", text: derived ? "Rotate view" : "Rotate view (unverified)" }));
-    const select = el("select", { class: "report-offset__select" });
-    for (const [value, label] of [["none", "none"], ["-90", "−90°"], ["0", "0°"], ["90", "+90°"], ["180", "180°"]]) {
-      const option = el("option", { value: value, text: label });
-      // Pre-select the active correction so the control opens reflecting what the map is already showing.
-      if ((initial === null && value === "none") || String(initial) === value) option.selected = true;
-      select.append(option);
-    }
-    select.addEventListener("change", (event) => onChange(event.target.value === "none" ? null : Number(event.target.value)));
-    box.append(select);
+      el("span", { class: "report-legend__swatch report-legend__swatch--photo" }), el("span", { text: "Photo location" })));
     L.DomEvent.disableClickPropagation(box);
     return box;
   };
@@ -526,7 +496,7 @@ function renderReportMap({ artifact, backHref }) {
   group.clearLayers();
   closeDetail();
   clearReportLegend();
-  // Report photos are warmed only around the selected one as the reader pages (see selectWedge), never all at
+  // Report photos are warmed only around the selected one as the reader pages (see selectMarker), never all at
   // once on route entry — a long report can carry dozens of full-size photos most readers never open.
   const photoUrls = artifact.photos.map((photo) => photo.url);
   // The chrome subtitle names the exact report this map shows (title, author, date).
@@ -543,22 +513,20 @@ function renderReportMap({ artifact, backHref }) {
     const firstSnapped = artifact.photos.findIndex((photo) => photo.lift !== null && photo.lift.id === lift.id);
     if (firstSnapped >= 0) line.on("click", () => openReportAt(firstSnapped));
   }
-  // Every photo is one wedge pointing in its view direction (a dot when it has no bearing). A click opens the
-  // shared detail panel at that photo; the panel's Previous/Next re-select the neighbouring wedge in place.
-  const baseWedge = { color: "#d96a00", weight: 1, fillColor: "#ff8c00", fillOpacity: 0.7 };
-  const selectedWedge = { color: "#ffffff", weight: 2.5, fillColor: "#ff2d2d", fillOpacity: 0.95 };
-  const wedges = [];
-  // The correction defaults to the producer's derived offset (270 shown as its equivalent -90); null means no
-  // direction was derivable, so wedges are drawn as dots until the viewer chooses a quarter-turn.
-  let activeOffset = artifact.bearingOffsetDeg === null ? null : (artifact.bearingOffsetDeg === 270 ? -90 : artifact.bearingOffsetDeg);
-  let selectedIndex = 0;
-  const correctedBearing = (photo) =>
-    activeOffset === null || photo.bearing === null ? null : (((photo.bearing - activeOffset) % 360) + 360) % 360;
-  function selectWedge(index) {
-    selectedIndex = index;
-    wedges.forEach((wedge, wedgeIndex) => wedge.setStyle(wedgeIndex === index ? selectedWedge : baseWedge));
-    wedges[index].bringToFront();
-    // Offset the pan to the still-visible map area so the panel never hides the selected wedge.
+  // Every photo is one circle at its GPS position. A click opens the shared detail panel at that photo; the
+  // panel's Previous/Next re-select the neighbouring circle in place.
+  const baseMarker = { radius: 6, color: "#d96a00", weight: 1, fillColor: "#ff8c00", fillOpacity: 0.7 };
+  const selectedMarker = { radius: 9, color: "#ffffff", weight: 2.5, fillColor: "#ff2d2d", fillOpacity: 0.95 };
+  const markers = [];
+  function selectMarker(index) {
+    // Reset every circle to the base style, then enlarge and recolour the selected one so it stays findable.
+    markers.forEach((marker, markerIndex) => {
+      const style = markerIndex === index ? selectedMarker : baseMarker;
+      marker.setStyle(style);
+      marker.setRadius(style.radius);
+    });
+    markers[index].bringToFront();
+    // Offset the pan to the still-visible map area so the panel never hides the selected circle.
     focusOnMap({ latlng: [artifact.photos[index].latitude, artifact.photos[index].longitude] });
     // Warm only the selected photo and its neighbours, so paging stays instant without 67 upfront requests.
     preloadAround({ urls: photoUrls, index: index });
@@ -570,36 +538,17 @@ function renderReportMap({ artifact, backHref }) {
       index: index,
       countLabel: "Photo",
       buildBody: (photo) => reportDetailBody({ artifact, photo, backHref }),
-      locate: selectWedge,
+      locate: selectMarker,
     });
-  function buildWedges() {
-    // Rebuilt whenever the active correction changes; removes only the wedge markers, never the drawn lift lines.
-    wedges.forEach((wedge) => group.removeLayer(wedge));
-    wedges.length = 0;
-    artifact.photos.forEach((photo, index) => {
-      // A photo with a (corrected) bearing is a triangle; one without is an equal-area round polygon in the
-      // identical wedge style, so both read as the same marker family and share the selected/base styling.
-      const points = reportWedgePoints({ latitude: photo.latitude, longitude: photo.longitude, bearing: correctedBearing(photo) })
-        ?? reportDotPoints({ latitude: photo.latitude, longitude: photo.longitude });
-      const marker = L.polygon(points, baseWedge);
-      marker.on("click", () => openReportAt(index));
-      wedges.push(marker);
-      group.addLayer(marker);
-    });
-  }
-  buildWedges();
+  // One circle per photo at its own GPS position; clicking it opens that photo in the detail panel.
+  artifact.photos.forEach((photo, index) => {
+    const marker = L.circleMarker([photo.latitude, photo.longitude], baseMarker);
+    marker.on("click", () => openReportAt(index));
+    markers.push(marker);
+    group.addLayer(marker);
+  });
   reportLegend = reportLegendControl({ artifact });
   reportLegend.addTo(leaflet);
-  reportOffset = reportOffsetControl({
-    initial: activeOffset,
-    derived: artifact.bearingOffsetDeg !== null,
-    onChange: (value) => {
-      activeOffset = value;
-      buildWedges();
-      selectWedge(selectedIndex);
-    },
-  });
-  reportOffset.addTo(leaflet);
   // The back-to-overview link for a deep-linked report lives in the detail panel beside the source link (see
   // reportDetailBody), not as a floating map control, mirroring the overview's "Open report on map" placement.
   leaflet.setView(artifact.center, 13);

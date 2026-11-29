@@ -338,7 +338,7 @@ export function compareFeaturesForNav({ a, b }) {
   return a.coordinates[1] - b.coordinates[1];
 }
 
-// --- Report-on-map (page 4): the one report of the day, mapped to its lifts, slopes and photo wedges -----
+// --- Report-on-map (page 4): the one report of the day, mapped to its lifts, slopes and photo locations ---
 // The producer (alpin-api) writes page 4 on every run: always `generated_at`, plus the spatial artifact
 // fields ONLY when the report had geotagged, on-piste photos. Unlike GeoJSON, this artifact already stores
 // every coordinate as [latitude, longitude] (Leaflet order), so no swap is needed.
@@ -478,28 +478,11 @@ function validateReportPhoto({ value, index, liftCats }) {
     description: requireNullableText({ object: photo, key: "description", context: context + " description" }),
     latitude: latitude,
     longitude: longitude,
-    bearing: requireNullableNumber({ object: geo, key: "bearing_deg", context: context + " bearing" }),
     elevation: requireNullableNumber({ object: geo, key: "elevation_m", context: context + " elevation" }),
     capturedAt: requireNullableText({ object: geo, key: "captured_at", context: context + " captured_at" }),
     lift: validateReportSnap({ value: photo.lift, context: context + " lift", liftCats: liftCats, kind: "lift" }),
     piste: validateReportSnap({ value: photo.piste, context: context + " piste", liftCats: liftCats, kind: "piste" }),
   };
-}
-
-function validateBearingOffset({ object, context }) {
-  // The per-report view-direction correction. The producer ALWAYS serializes bearing_offset_deg (null when it
-  // could not derive one), so a MISSING key is corruption and is rejected here, not coerced to null — matching
-  // the present-or-null contract of requireNullableNumber/requireNullableText. A present value is null, or
-  // exactly one device-axis quarter-turn to subtract from each recorded bearing.
-  if (!Object.hasOwn(object, "bearing_offset_deg")) {
-    throw new TypeError(context + " must carry bearing_offset_deg (null when not derivable).");
-  }
-  const value = object.bearing_offset_deg;
-  if (value === null) return null;
-  if (value !== 0 && value !== 90 && value !== 180 && value !== 270) {
-    throw new RangeError("Report bearing_offset_deg '" + value + "' must be null or one of 0/90/180/270.");
-  }
-  return value;
 }
 
 export function validateReportArtifact({ value }) {
@@ -528,7 +511,6 @@ export function validateReportArtifact({ value }) {
       date: requireText({ value: report.date, context: "Report date" }),
     },
     center: requireLatLon({ value: payload.center, context: "Report center" }),
-    bearingOffsetDeg: validateBearingOffset({ object: payload, context: "Report" }),
     liftCats: liftCats,
     // A report may be mapped purely by pistes, so its drawn-lift list is allowed to be empty, but it must be
     // an array; photos remain non-empty because a mapped report always has at least one placed photo.
@@ -578,33 +560,4 @@ export function validateReportIndex({ value }) {
       };
     }),
   };
-}
-
-// Wedge geometry, shared so the round no-bearing marker can be built to the SAME area as the triangle.
-const WEDGE_RADIUS = 0.0024;
-const WEDGE_HALF_WIDTH = (20 * Math.PI) / 180;
-
-export function reportWedgePoints({ latitude, longitude, bearing }) {
-  // A small triangle pointing along the compass bearing (degrees clockwise from north) in [lat, lon] points,
-  // correcting longitude for the latitude so the wedge is not skewed; a null bearing has no direction.
-  if (bearing === null) return null;
-  const latitudeScale = Math.cos((latitude * Math.PI) / 180);
-  const heading = (bearing * Math.PI) / 180;
-  const point = (angle) => [latitude + WEDGE_RADIUS * Math.cos(angle), longitude + (WEDGE_RADIUS * Math.sin(angle)) / latitudeScale];
-  return [[latitude, longitude], point(heading - WEDGE_HALF_WIDTH), point(heading), point(heading + WEDGE_HALF_WIDTH)];
-}
-
-export function reportDotPoints({ latitude, longitude }) {
-  // A round marker for a photo with NO bearing: a circle of EQUAL AREA to the wedge triangle (same polygon
-  // style and colour, just round). The drawn wedge polygon has area R^2*sin(halfWidth), so the equal-area
-  // circle has radius R*sqrt(sin(halfWidth)/pi); longitude is latitude-corrected exactly as the wedge is.
-  const latitudeScale = Math.cos((latitude * Math.PI) / 180);
-  const radius = WEDGE_RADIUS * Math.sqrt(Math.sin(WEDGE_HALF_WIDTH) / Math.PI);
-  const steps = 32;
-  const ring = [];
-  for (let step = 0; step < steps; step += 1) {
-    const angle = (step / steps) * 2 * Math.PI;
-    ring.push([latitude + radius * Math.cos(angle), longitude + (radius * Math.sin(angle)) / latitudeScale]);
-  }
-  return ring;
 }

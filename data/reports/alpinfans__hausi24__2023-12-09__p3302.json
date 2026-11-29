@@ -23,7 +23,6 @@
         "latitude": 46.588008333333335,
         "longitude": 7.955519444444445,
         "elevation_m": 2209.09,
-        "bearing_deg": 161,
         "captured_at": "2023-12-09T09:06:50"
       },
       "placed": true,
@@ -48,7 +47,6 @@
         "latitude": 46.590538888888894,
         "longitude": 7.9484972222222225,
         "elevation_m": 2380.39,
-        "bearing_deg": 138,
         "captured_at": "2023-12-09T09:57:01"
       },
       "placed": true,
@@ -73,7 +71,6 @@
         "latitude": 46.586108333333335,
         "longitude": 7.960761111111111,
         "elevation_m": 2115.79,
-        "bearing_deg": 321,
         "captured_at": "2023-12-09T08:56:51"
       },
       "placed": true,
@@ -98,7 +95,6 @@
         "latitude": 46.58654722222222,
         "longitude": 7.947438888888889,
         "elevation_m": 2424.04,
-        "bearing_deg": 268,
         "captured_at": "2023-12-09T09:47:36"
       },
       "placed": true,
@@ -123,7 +119,6 @@
         "latitude": 46.57503611111112,
         "longitude": 7.974352777777778,
         "elevation_m": 2436.16,
-        "bearing_deg": 172,
         "captured_at": "2023-12-09T08:26:40"
       },
       "placed": true,
@@ -148,7 +143,6 @@
         "latitude": 46.583219444444445,
         "longitude": 7.974833333333334,
         "elevation_m": 2025.14,
-        "bearing_deg": 275,
         "captured_at": "2023-12-09T08:33:04"
       },
       "placed": true,
@@ -173,7 +167,6 @@
         "latitude": 46.58907777777778,
         "longitude": 7.974411111111111,
         "elevation_m": 1900.43,
-        "bearing_deg": 198,
         "captured_at": "2023-12-09T08:39:34"
       },
       "placed": true,
@@ -198,7 +191,6 @@
         "latitude": 46.59053611111111,
         "longitude": 7.9484972222222225,
         "elevation_m": 2441.35,
-        "bearing_deg": 85,
         "captured_at": "2023-12-09T09:55:58"
       },
       "placed": true,
@@ -223,7 +215,6 @@
         "latitude": 46.575027777777784,
         "longitude": 7.974355555555555,
         "elevation_m": 998,
-        "bearing_deg": 7,
         "captured_at": "2023-12-09T08:24:37"
       },
       "placed": true,
@@ -453,6 +444,5 @@
       "label": "Schlepplift",
       "color": "#e0a8ef"
     }
-  },
-  "bearing_offset_deg": 270
+  }
 }

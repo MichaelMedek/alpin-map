@@ -216,7 +216,7 @@ test("newsDetailBody shows the placeholder, not a broken image, when a news item
 test("reportDetailBody renders a photo with caption, image, snap facts and the report source link", () => {
   const body = reportDetailBody({
     artifact: { report: { sourceUrl: "https://forum.example/posts/5/" }, liftCats: { SB: { label: "Sesselbahn", color: "#c158d6" } } },
-    photo: { url: "https://img.example/p.jpg", description: "Start", bearing: 90, elevation: 1800, capturedAt: "2026-01-01T09:10:00+00:00", lift: { name: "TSD", cat: "SB", dist: 12 }, piste: null },
+    photo: { url: "https://img.example/p.jpg", description: "Start", elevation: 1800, capturedAt: "2026-01-01T09:10:00+00:00", lift: { name: "TSD", cat: "SB", dist: 12 }, piste: null },
   });
   assert.equal(collect(body, "img", [])[0].src, "https://img.example/p.jpg");
   const text = textOf(body);
@@ -229,7 +229,7 @@ test("reportDetailBody renders a photo with caption, image, snap facts and the r
 test("reportDetailBody falls back to '(no caption)' for a captionless photo", () => {
   const body = reportDetailBody({
     artifact: { report: { sourceUrl: "https://forum.example/posts/6/" } },
-    photo: { url: "https://img.example/q.jpg", description: null, bearing: null, elevation: null, capturedAt: null, lift: null, piste: null },
+    photo: { url: "https://img.example/q.jpg", description: null, elevation: null, capturedAt: null, lift: null, piste: null },
   });
   assert.ok(textOf(body).includes("(no caption)"));
 });
