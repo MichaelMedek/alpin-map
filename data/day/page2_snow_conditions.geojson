@@ -35,17 +35,7 @@
         "name": "Aletsch Arena / Bellwald",
         "headline": "Aletsch Arena: Vorgezogener Saisonstart an der Flesch-Sesselbahn",
         "summary": "Auf der Fiescheralp startet die Sesselbahn Flesch am Wochenende im regulären Skibetrieb mit Sonder-Tageskartenpreisen.",
-        "source_url": "https://www.alpinforum.com/threads/72768/",
-        "older_news": [
-          {
-            "recency": "weekly",
-            "timestamp": "21.11.2026 02:03 Uhr",
-            "headline": "Aletsch Arena: Neuschnee im Wallis und exklusiver Vorstart am Flesch",
-            "summary": "Kräftige Schneefälle im Wallis haben der Aletsch Arena eine willkommene Neuschneeauflage beschert. Am Freitag, den 4. Dezember, öffnen die Bergbahnen den Sessellift Flesch auf der Fiescheralp zu einem vorgezogenen Skibetrieb exklusiv für Saisonpass- und AlpsPass-Inhaber, während bei anhaltend kühler Witterung sogar ein erster früherer Wochenendbetrieb geprüft wird.",
-            "source_url": "https://www.alpinforum.com/threads/72768/",
-            "image_url": "https://www.alpinforum.com/attachments/2026-11-20-at-09-44-24-webp.339257/"
-          }
-        ]
+        "source_url": "https://www.alpinforum.com/threads/72768/"
       }
     },
     {
@@ -58,7 +48,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "28.11.2026 02:03 Uhr",
         "name": "Andermatt–Sedrun–Disentis",
         "headline": "Skiauftakt am Gemsstock bei klirrenden Minustemperaturen",
@@ -114,7 +104,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "28.11.2026 02:03 Uhr",
         "name": "Engelberg / Titlis–Brunni",
         "headline": "Sektoren Stand und Laubersgrat öffnen am Titlis",
@@ -187,7 +177,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "28.11.2026 02:03 Uhr",
         "name": "Flumserberg",
         "headline": "Ausgezeichnete Schneelage zum Saisonauftakt am Flumserberg",
@@ -220,16 +210,7 @@
         "name": "Garmisch Classic / Zugspitze",
         "headline": "Zugspitze: Skibetrieb startet am Freitag auf dem Zugspitzplatt",
         "summary": "Auf Deutschlands höchstem Skigebiet fällt am Freitag der Startschuss für die Wintersaison mit den beiden Sesselliften Sonnenkar und Wetterwandeck.",
-        "source_url": "https://www.alpinforum.com/threads/72617/",
-        "older_news": [
-          {
-            "recency": "weekly",
-            "timestamp": "21.11.2026 02:03 Uhr",
-            "headline": "Garmisch Classic: Saisonzeiten und Frühjahrsbetrieb terminiert",
-            "summary": "Die Bayerische Zugspitzbahn hat die Betriebszeiten für das Classic-Gebiet fixiert: Die Lifte am Hausberg bleiben in diesem Winter bis zum Weißen Sonntag in Betrieb, während die Anlagen am Kreuzeck und der Alpspitze bis einschließlich Ostermontag laufen. Auf dem Zugspitzplatt wird der Skibetrieb bis zum 2. Mai 2027 fortgeführt.",
-            "source_url": "https://www.alpinforum.com/threads/72470/"
-          }
-        ]
+        "source_url": "https://www.alpinforum.com/threads/72617/"
       }
     },
     {
@@ -260,7 +241,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "28.11.2026 02:03 Uhr",
         "name": "Gerlitzen",
         "headline": "Gerlitzen geht mit den Hauptanlagen in den Tägliche-Betrieb",
@@ -278,12 +259,32 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "21.11.2026 02:03 Uhr",
+        "recency": "breaking",
+        "timestamp": "29.11.2026 13:29 Uhr",
         "name": "Hochzillertal / Hochfügen",
-        "headline": "Hochfügen: Speicherteich gefüllt und Vorbereitung auf vorzeitigen Teilbetrieb",
-        "summary": "In Hochfügen laufen die Vorbereitungen auf Hochtouren: Die Hänge rund um die 8er Alm wurden dank gefüllter Beschneiungsteiche intensiv grundpräpariert. Sofern das angekündigte Kältefenster stabil bleibt, planen die Betreiber bereits für das Wochenende vom 28./29. November einen vergünstigten Teilbetrieb an der 8er Alm.",
-        "source_url": "https://www.alpinforum.com/threads/72767/"
+        "headline": "Hochfügen: Traumhaftes Skiwetter und beste Pisten zum Auftakt",
+        "summary": "Hochfügen verzeichnet zum Auftakt perfekte winterliche Bedingungen. Bei strahlendem Sonnenschein und tiefen Temperaturen präsentieren sich die Hauptabfahrten bis ins Tal bestens präpariert und bieten ideale Carvingverhältnisse.",
+        "source_url": "https://www.alpinforum.com/threads/72767/",
+        "image_url": "https://www.alpinforum.com/attachments/foto-1795944840025-webp.340256/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.9613132,
+          46.5852463
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "29.11.2026 13:29 Uhr",
+        "name": "Jungfrau Region",
+        "headline": "Jungfrau Region: Hochwinterliche Kulisse am Schilthorn",
+        "summary": "Am Schilthorn herrscht Traumwetter bei erstklassigen Pistenbedingungen. Besonders im Bereich Schilthorn und im Engetal überzeugen weiche, griffige Schneeverhältnisse, während die anspruchsvolle Kanonenrohr-Abfahrt mit Seilwindenunterstützung auf die bevorstehende Freigabe vorbereitet wird.",
+        "source_url": "https://alpinfans.com/viewtopic.php?t=3952&start=25",
+        "image_url": "https://media.alpinfans.com/live/255/20261129-111707-31970952_l.jpg"
       }
     },
     {
@@ -560,6 +561,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          13.9157865,
+          47.4443516
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "29.11.2026 13:29 Uhr",
+        "name": "Schladming 4 Berge",
+        "headline": "Schladming: Gelungener Frühstart auf Reiteralm und Planai",
+        "summary": "Bei wolkenlosem Himmel und klirrender Kälte starteten Reiteralm und Planai in die Saison. Während die Pisten auf der Reiteralm stellenweise noch unruhig und knollig waren, präsentierte sich die Planai mit griffigem Maschinenschnee bereits in exzellentem Zustand ohne jegliche Wartezeiten.",
+        "source_url": "https://www.alpinforum.com/threads/72491/page-2",
+        "image_url": "https://www.alpinforum.com/attachments/20261128_084625-webp.340178/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           8.0189339,
           47.8563733
         ]
@@ -578,13 +598,6 @@
             "headline": "Südschwarzwald: Beschneiungsstart an den kleineren Hangliften",
             "summary": "Im Südschwarzwald rüsten sich die Liftbetreiber für die kalte Witterung. Am Weissenbachlift in Schönwald wurde die Beschneiungsanlage angeworfen, wo der erste Testschnee auf den Wiesen erhalten geblieben ist.",
             "source_url": "https://alpinfans.com/viewtopic.php?t=4098"
-          },
-          {
-            "recency": "weekly",
-            "timestamp": "21.11.2026 02:03 Uhr",
-            "headline": "Feldberg: Schneefallgrenze sinkt bis zum Seebuck",
-            "summary": "Ein markanter Polarlufteinbruch bringt den ersehnten Winter ins Mittelgebirge: Am Feldberg schneit es mittlerweile bis zur Talstation der 6er-Sesselbahn Seebuck hinab. Die Wettermodelle prognostizieren in Kombination mit Dauerfrost erhebliche Neuschneemengen, die den Grundstein für die anstehende Saisoneröffnung legen.",
-            "source_url": "https://alpinfans.com/viewtopic.php?t=3890&start=25"
           }
         ]
       }
@@ -605,6 +618,25 @@
         "headline": "Serfaus-Fiss-Ladis: Vorbereitungen auf das Opening in zwei Wochen",
         "summary": "Zwei Wochen vor dem geplanten Saisonauftakt warten die Bergbahnen in den Lagen zwischen 1.400 m und 1.800 m auf anhaltende Frostnächte, um die Grundbeschneiung flächendeckend abzuschließen.",
         "source_url": "https://www.alpinforum.com/threads/72761/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.9646,
+          47.022277
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "29.11.2026 13:29 Uhr",
+        "name": "Silvretta Montafon",
+        "headline": "Silvretta Montafon: Gelungener Auftakt am Hochjoch",
+        "summary": "Auf der Hochjoch-Seite der Silvretta Montafon lockt wolkenloser Himmel. Die oberen Pisten am Seebliga- und Kapell-Bereich sind kompakt grundpräpariert, der Andrang bleibt gering. Die Beschneiungsanlagen arbeiten durchgehend für die baldige Erweiterung des Pistennetzes.",
+        "source_url": "https://www.alpinforum.com/threads/72638/",
+        "image_url": "https://www.alpinforum.com/attachments/img_1920-webp.340245/"
       }
     },
     {
@@ -720,12 +752,13 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "21.11.2026 02:03 Uhr",
+        "recency": "breaking",
+        "timestamp": "29.11.2026 13:29 Uhr",
         "name": "Tignes / Val d'Isère",
-        "headline": "Tignes: Saisonauftakt mit 7 Sesselbahnen und vergünstigtem Tagestarif",
-        "summary": "Tignes startet am 21. November mit einem Einstiegstarif von 40 Euro in den Skibetrieb. Geöffnet werden unter anderem die Standseilbahn sowie die Verbindung zwischen Palafour und Tichot mit insgesamt sieben Sesselbahnen. Auf den Gletscherabfahrten bleibt der Skibetrieb infolge der Neuschneemengen und Lawinengefahr zunächst noch geschlossen.",
-        "source_url": "https://www.alpinforum.com/threads/72548/"
+        "headline": "Tignes/Val d'Isère: Erstklassige Hochlagenbedingungen zum Start",
+        "summary": "In Tignes und Val d'Isère herrschen auf den hochgelegenen Pisten makellose Schneeverhältnisse. Frischer Pulverschnee auf griffiger Unterlage sorgt für traumhafte Bedingungen und lange Abfahrten ohne Anstehzeiten an den Gletscherzubringern.",
+        "source_url": "https://alpinfans.com/viewtopic.php?t=3968",
+        "image_url": "https://alpinfans.com/download/file.php?id=127047&mode=view"
       }
     },
     {
@@ -738,7 +771,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "28.11.2026 02:03 Uhr",
         "name": "Turracher Höhe",
         "headline": "Ergiebiger Neuschnee erweitert Angebot auf der Turracher Höhe",
@@ -756,7 +789,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "28.11.2026 02:03 Uhr",
         "name": "Matterhorn: Zermatt / Breuil-Cervinia / Valtournenche",
         "headline": "Weitere Talabfahrt in Breuil-Cervinia freigegeben",
@@ -784,7 +817,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "28.11.2026 02:03 Uhr",
         "name": "Zillertal 3000",
         "headline": "Vorbereitungen für den Saisonstart im Sektor Eggalm",

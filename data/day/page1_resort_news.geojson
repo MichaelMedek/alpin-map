@@ -11,7 +11,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "28.11.2026 02:03 Uhr",
         "name": "Alta Badia",
         "headline": "Pistenkorrektur 5c verbessert Rückverbindung im Skigebiet",
@@ -47,30 +47,12 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "28.11.2026 02:03 Uhr",
         "name": "Arabba / Marmolada",
         "headline": "Arabba legt Termine für die Frühjahrs-Saisonverlängerung fest",
         "summary": "Das Skigebiet Arabba hat den Fahrplan für das Saisonende angekündigt: Die Verbindung Richtung Lezuo/Pordoi bleibt bis zum 11. April in Betrieb, während der Sektor Portavescovo bis zum 18. April geöffnet bleibt.",
         "source_url": "https://www.alpinforum.com/threads/72465/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          9.5660244,
-          46.7548885
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "21.11.2026 02:03 Uhr",
-        "name": "Arosa Lenzerheide",
-        "headline": "Arosa Lenzerheide: Umstufung mehrerer Pisten und neue Winterwanderwege",
-        "summary": "Im neuen Pistenplan für die Wintersaison stechen wesentliche Anpassungen hervor: Auf der Rothornseite wurden mehrere bisher blaue Pisten (unter anderem die Abfahrten 20, 23, 25 und 28a) neu als rote Pisten deklariert. Zudem wurden neue Winterwander- und Schneeschuhrouten von Tgantieni Richtung Alp Fops und Piz Scalottas angelegt.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=66&start=125"
       }
     },
     {
@@ -101,13 +83,20 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "25.11.2026 02:03 Uhr",
+        "recency": "breaking",
+        "timestamp": "29.11.2026 13:29 Uhr",
         "name": "3 Zinnen Dolomiten – Helm/Stiergarten/Rotwand/Kreuzbergpass",
-        "headline": "Ausbau des Speicherbeckens Rotwand in Sexten",
-        "summary": "Zur Verbesserung der Autonomie bei der technischen Beschneiung wird das Stauziel des Speicherbeckens Rotwand an der Signaue angehoben. Durch eine 1,5 Meter hohe Betonmauer steigt das nutzbare Speichervolumen künftig auf rund 120.940 m³.",
-        "source_url": "https://www.alpinforum.com/threads/1756/page-42",
+        "headline": "Rückzug der Ausbaupläne für Skiverbindung Sillian–Sexten",
+        "summary": "Die Hochgruben Seilbahnen GmbH hat ihren UVP-Antrag für den grenzüberschreitenden Zusammenschluss von Sillian und Sexten offiziell zurückgezogen. Grund sind explodierende Kosten und ungelöste Verhandlungen mit privaten Grundeigentümern auf österreichischer Seite, obschon in Südtirol bereits eine Genehmigung vorlag. Die Betreibergesellschaft bleibt bestehen und prüft künftig adaptierte Alternativen.",
+        "source_url": "https://www.alpinforum.com/threads/1756/page-43",
         "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "25.11.2026 02:03 Uhr",
+            "headline": "Ausbau des Speicherbeckens Rotwand in Sexten",
+            "summary": "Zur Verbesserung der Autonomie bei der technischen Beschneiung wird das Stauziel des Speicherbeckens Rotwand an der Signaue angehoben. Durch eine 1,5 Meter hohe Betonmauer steigt das nutzbare Speichervolumen künftig auf rund 120.940 m³.",
+            "source_url": "https://www.alpinforum.com/threads/1756/page-42"
+          },
           {
             "recency": "weekly",
             "timestamp": "23.11.2026 02:04 Uhr",
@@ -232,24 +221,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.2682259,
-          45.2401623
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "21.11.2026 02:03 Uhr",
-        "name": "Les Sybelles",
-        "headline": "Les Sybelles: Skiverbindung nach Saint-Colomban-des-Villards gesichert",
-        "summary": "Nach vorangegangenen Unsicherheiten über den Weiterbetrieb ist die Wiederöffnung der Skigebietsverbindung zwischen Saint-Colomban-des-Villards und dem restlichen Verbund von Les Sybelles beschlossene Sache. Auf den aktuellen Pistenplänen ist der Zusammenschluss für den kommenden Winter wieder vollständig ausgewiesen.",
-        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=547&st=1100"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           10.8270157,
           46.2269942
         ]
@@ -268,17 +239,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.2569389,
-          46.6787736
+          7.756415,
+          44.246681
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "21.11.2026 02:03 Uhr",
-        "name": "Meran 2000",
-        "headline": "Meran 2000: Küchelbergtunnel nach 13 Jahren Bauzeit vor Verkehrsfreigabe",
-        "summary": "Die Fertigstellung des zweiten Bauabschnitts der Nordwestumfahrung Meran entlastet die Zufahrtsachsen aus dem Vinschgau ins Passeiertal und zur Talstation Meran 2000. Der 3,2 Kilometer lange Tunneldurchstich entschärft ein langjähriges Nadelöhr im regionalen Ausflugsverkehr.",
-        "source_url": "https://www.alpinforum.com/threads/72766/"
+        "recency": "breaking",
+        "timestamp": "29.11.2026 13:29 Uhr",
+        "name": "Mondolè Ski – Artesina/Frabosa Soprana/Prato Nevoso",
+        "headline": "Prato Nevoso: Rückbau abgeschlossen und Countdown für neue 8-CLD Blu",
+        "summary": "Im Sektor Conca von Prato Nevoso wurde der alte Lift restlos demontiert, während die Arbeiten an der neuen 8er-Sesselbahn Blu von Leitner auf die Zielgerade biegen. Rund 150 Schneeerzeuger bereiten das Skigebiet derzeit intensiv auf den bevorstehenden Eröffnungstag vor.",
+        "source_url": "https://www.funiforum.org/funiforum/node/10432/page30",
+        "image_url": "https://www.funiforum.org/immagini_forum/26/20261129123608_20261129123608_Screenshot20261129123501.jpg"
       }
     },
     {
@@ -320,7 +292,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "28.11.2026 02:03 Uhr",
         "name": "Nassfeld",
         "headline": "Neue Tressdorfer Almbahn vor der Fertigstellung",
@@ -356,7 +328,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "28.11.2026 02:03 Uhr",
         "name": "Oberstdorf / Kleinwalsertal",
         "headline": "Veränderte Logistik bei Seilbahnbaustellen durch Helikopter-Flotte",
@@ -379,16 +351,7 @@
         "name": "Paznauntal / Ischgl–Samnaun",
         "headline": "Samnaun: Garaventa modernisiert doppelstöckigen Twinliner mit neuen Kabinen",
         "summary": "Über 30 Jahre nach der Inbetriebnahme der ersten doppelstöckigen Garaventa-Pendelbahn der Welt erhält der Twinliner in Samnaun zwei komplett neue Kabinen im modernisierten Schwarz-Silber-Design. Neben neuer Seilbahnsteuerung und Anpassungen an der Stationsinfrastruktur wurde die Bahn auch technisch für einen künftigen unbegleiteten Betrieb aufgerüstet.",
-        "source_url": "https://www.alpinforum.com/threads/285/page-336",
-        "older_news": [
-          {
-            "recency": "weekly",
-            "timestamp": "21.11.2026 02:03 Uhr",
-            "headline": "Ischgl: Neue Höllkarbahn startet vorerst ohne Wetterschutzhauben",
-            "summary": "Die neue 8er-Sesselbahn Höllkarbahn C2 nimmt pünktlich zum Saisonstart den Betrieb auf, muss im ersten Winter jedoch ohne Wetterschutzhauben auskommen. Bei Wind im Höllkar zeigten sich im Probebetrieb unerwartete Schaukelbewegungen durch aerodynamische Selbsterregung der großen Sessel. Die Sitzheizung und die volle Förderleistung stehen den Gästen uneingeschränkt zur Verfügung, während Doppelmayr an einer Modifikation für die Saison 2027/28 arbeitet.",
-            "source_url": "https://www.alpinforum.com/threads/285/page-336"
-          }
-        ]
+        "source_url": "https://www.alpinforum.com/threads/285/page-336"
       }
     },
     {
@@ -401,13 +364,22 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "24.11.2026 02:03 Uhr",
+        "recency": "breaking",
+        "timestamp": "29.11.2026 13:29 Uhr",
         "name": "Ponte di Legno/Tonale/Presena Gletscher/Temù (Pontedilegno-Tonale)",
-        "headline": "Pontedilegno-Tonale: Gondeln an der neuen 10er-Kabinenbahn Malga Valbiolo montiert",
-        "summary": "Am Passo del Tonale biegt der Bau der neuen 10er-Gondelbahn Malga Valbiolo von Leitner auf die Zielgerade ein. Die ersten Kabinen hängen bereits am Förderseil.",
-        "source_url": "https://www.funiforum.org/funiforum/node/306463/page5",
-        "image_url": "https://www.funiforum.org/immagini_forum/26/20261123174441_Valbiolo.jpeg"
+        "headline": "Ponte di Legno: Neuer Zeitplan für 10er-Gondelbahn zum Corno d'Aola",
+        "summary": "Der anspruchsvolle Bau der neuen 10er-Kabinenbahn von Ponte di Legno über Valbione zum Corno d'Aola soll trotz aufwendiger Erdarbeiten und logistischer Herausforderungen noch bis Weihnachten oder zum Jahresende abgeschlossen werden. Die Berggastronomie rüstet sich bereits für den anvisierten Winterbetrieb.",
+        "source_url": "https://www.funiforum.org/funiforum/node/293393/page7",
+        "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "24.11.2026 02:03 Uhr",
+            "headline": "Pontedilegno-Tonale: Gondeln an der neuen 10er-Kabinenbahn Malga Valbiolo montiert",
+            "summary": "Am Passo del Tonale biegt der Bau der neuen 10er-Gondelbahn Malga Valbiolo von Leitner auf die Zielgerade ein. Die ersten Kabinen hängen bereits am Förderseil.",
+            "source_url": "https://www.funiforum.org/funiforum/node/306463/page5",
+            "image_url": "https://www.funiforum.org/immagini_forum/26/20261123174441_Valbiolo.jpeg"
+          }
+        ]
       }
     },
     {
@@ -456,7 +428,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "28.11.2026 02:03 Uhr",
         "name": "Ski Arlberg",
         "headline": "Spekulationen um die Zukunft des Flühenlifts in Lech",
@@ -502,30 +474,21 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "22.11.2026 02:03 Uhr",
+        "recency": "breaking",
+        "timestamp": "29.11.2026 13:29 Uhr",
         "name": "Snow Space Salzburg – Flachau/Wagrain/St. Johann-Alpendorf",
-        "headline": "Snow Space Salzburg: Schlepplift-Multinutzung mit Snow Carts am Grafenberg",
-        "summary": "Am Grafenberg in Wagrain setzt das Skigebiet auf neue Nutzungskonzepte: Neben dem Transport von Mountainbikes im Sommer wird der oberste Schlepplift künftig auch im Winter für Snow Carts genutzt, um alternative Winteraktivitäten abseits der klassischen Piste anzubieten.",
-        "source_url": "https://www.alpinforum.com/threads/2511/page-162"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.4283177,
-          47.4846642
+        "headline": "Snow Space Salzburg: Baubeginn für Ersatz des Achterjets in Flachau",
+        "summary": "In Flachau sind unbemerkt die Bauarbeiten für die neue Ersatzanlage des traditionsreichen Achterjets angelaufen. Unterhalb der Bergstation wurden bereits die ersten beiden Stützenfundamente betoniert, wobei der Trassenverlauf beibehalten wird. Zudem entstand am Grafenberg neben der neuen Gondelbahn ein zusätzlicher, verlängerter Schlepplift inklusive Skimovie-Strecke.",
+        "source_url": "https://alpinfans.com/viewtopic.php?t=1359",
+        "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "22.11.2026 02:03 Uhr",
+            "headline": "Snow Space Salzburg: Schlepplift-Multinutzung mit Snow Carts am Grafenberg",
+            "summary": "Am Grafenberg in Wagrain setzt das Skigebiet auf neue Nutzungskonzepte: Neben dem Transport von Mountainbikes im Sommer wird der oberste Schlepplift künftig auch im Winter für Snow Carts genutzt, um alternative Winteraktivitäten abseits der klassischen Piste anzubieten.",
+            "source_url": "https://www.alpinforum.com/threads/2511/page-162"
+          }
         ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "21.11.2026 02:03 Uhr",
-        "name": "St. Johann in Tirol / Harschbichl",
-        "headline": "St. Johann in Tirol: Neubau der Jodlalmbahn biegt auf die Zielgerade ein",
-        "summary": "Die Arbeiten an der neuen Jodlalmbahn befinden sich in der finalen Bauphase und liegen voll im Zeitplan. Die Seilbahntechnik wird derzeit für die pünktliche Eröffnung zur Wintersaison 2026/27 im Dezember fertiggestellt, um die Beförderungskapazität am Harschbichl spürbar zu verbessern.",
-        "source_url": "https://www.alpinforum.com/threads/6419/page-37"
       }
     },
     {
@@ -552,17 +515,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.8764531,
-          46.9131659
+          6.5666055,
+          45.399064
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "21.11.2026 02:03 Uhr",
-        "name": "Turracher Höhe",
-        "headline": "Turracher Höhe: Vier Millionen Euro für Komfort und Liftinfrastruktur",
-        "summary": "Über den Sommer flossen rund vier Millionen Euro in die Weiterentwicklung des Skigebiets. Neben einer erneuerten Fassade am Kornockgebäude und der wetterfesten Überdachung des Förderbandes Nockyblitz wurden der Engländerlift samt Stationsgebäuden modernisiert, die Schneeanlage aufgerüstet sowie eine neue Pistenwalze angeschafft.",
-        "source_url": "https://www.alpinforum.com/threads/11973/page-33"
+        "recency": "breaking",
+        "timestamp": "29.11.2026 13:29 Uhr",
+        "name": "Les Trois Vallées",
+        "headline": "Vallée des Belleville: Neues Taktbus-Netz für Skifahrer und Einheimische",
+        "summary": "Das Tal der Belleville verbessert seine Mobilität drastisch: Ab sofort verkehren kostenlose Shuttlebusse zwischen Saint-Martin-de-Belleville, Les Menuires und Val Thorens ganztägig von 7:30 bis 20:00 Uhr im verlässlichen Stundentakt, zu den Hauptverkehrszeiten sogar halbstündlich. Erstmals werden auch tiefer gelegene Weiler wie Saint-Jean-de-Belleville angebunden.",
+        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=28415&st=880"
       }
     },
     {
