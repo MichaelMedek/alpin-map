@@ -112,25 +112,6 @@
       "n": 3
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=94085&mode=view",
-      "description": "Gut präparierte und leere Pisten, inzwischen im Sektor Valloire Crey du Quart",
-      "geo": {
-        "latitude": 45.14828611111111,
-        "longitude": 6.451683333333333,
-        "elevation_m": 1932,
-        "captured_at": "2026-01-14T09:46:42"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "Mulot",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 0
-      },
-      "n": 4
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=94086&mode=view",
       "description": null,
       "geo": {
@@ -152,31 +133,26 @@
         "ptype": "downhill",
         "dist": 0
       },
-      "n": 5
+      "n": 4
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=94087&mode=view",
-      "description": "Lange und schnelle und moderne Sessellifte von Doppelmayr so macht das schon besonders Spaß!",
+      "url": "https://alpinfans.com/download/file.php?id=94085&mode=view",
+      "description": "Gut präparierte und leere Pisten, inzwischen im Sektor Valloire Crey du Quart",
       "geo": {
-        "latitude": 45.13846111111111,
-        "longitude": 6.439419444444445,
-        "elevation_m": 2363,
-        "captured_at": "2026-01-14T09:55:33"
+        "latitude": 45.14828611111111,
+        "longitude": 6.451683333333333,
+        "elevation_m": 1932,
+        "captured_at": "2026-01-14T09:46:42"
       },
       "placed": true,
-      "lift": {
-        "id": 186899451,
-        "name": "Cornafond",
-        "cat": "SB",
-        "dist": 45
-      },
+      "lift": null,
       "piste": {
-        "name": "Sétaz Bleue",
-        "diff": "easy",
+        "name": "Mulot",
+        "diff": "intermediate",
         "ptype": "downhill",
-        "dist": 13
+        "dist": 0
       },
-      "n": 6
+      "n": 5
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=94088&mode=view",
@@ -200,26 +176,31 @@
         "ptype": "downhill",
         "dist": 60
       },
-      "n": 7
+      "n": 6
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=94089&mode=view",
-      "description": "Richtig tolle Pisten hier oben am Cornafond Sessellift!",
+      "url": "https://alpinfans.com/download/file.php?id=94087&mode=view",
+      "description": "Lange und schnelle und moderne Sessellifte von Doppelmayr so macht das schon besonders Spaß!",
       "geo": {
-        "latitude": 45.13876944444444,
-        "longitude": 6.4423361111111115,
-        "elevation_m": 2345,
-        "captured_at": "2026-01-14T10:08:09"
+        "latitude": 45.13846111111111,
+        "longitude": 6.439419444444445,
+        "elevation_m": 2363,
+        "captured_at": "2026-01-14T09:55:33"
       },
       "placed": true,
-      "lift": null,
+      "lift": {
+        "id": 186899451,
+        "name": "Cornafond",
+        "cat": "SB",
+        "dist": 45
+      },
       "piste": {
         "name": "Sétaz Bleue",
         "diff": "easy",
         "ptype": "downhill",
-        "dist": 15
+        "dist": 13
       },
-      "n": 8
+      "n": 7
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=94091&mode=view",
@@ -243,7 +224,7 @@
         "ptype": "downhill",
         "dist": 13
       },
-      "n": 9
+      "n": 8
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=94094&mode=view",
@@ -266,6 +247,25 @@
         "diff": "intermediate",
         "ptype": "downhill",
         "dist": 7
+      },
+      "n": 9
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=94089&mode=view",
+      "description": "Richtig tolle Pisten hier oben am Cornafond Sessellift!",
+      "geo": {
+        "latitude": 45.13876944444444,
+        "longitude": 6.4423361111111115,
+        "elevation_m": 2345,
+        "captured_at": "2026-01-14T10:08:09"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "Sétaz Bleue",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 15
       },
       "n": 10
     },
@@ -294,6 +294,25 @@
       "n": 11
     },
     {
+      "url": "https://alpinfans.com/download/file.php?id=94098&mode=view",
+      "description": "Nach oben geht es mit einer topmodernen Gondelbahn von Doppelmayr",
+      "geo": {
+        "latitude": 45.14935277777778,
+        "longitude": 6.433794444444445,
+        "elevation_m": 2014,
+        "captured_at": "2026-01-14T10:18:59"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "Jourbarbe",
+        "diff": "novice",
+        "ptype": "downhill",
+        "dist": 10
+      },
+      "n": 12
+    },
+    {
       "url": "https://alpinfans.com/download/file.php?id=94096&mode=view",
       "description": "Super schön zu fahren, und perfekt präpariertes schwarze olympic Talabfahrt",
       "geo": {
@@ -310,7 +329,7 @@
         "ptype": "downhill",
         "dist": 3
       },
-      "n": 12
+      "n": 13
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=94097&mode=view",
@@ -333,25 +352,6 @@
         "diff": "intermediate",
         "ptype": "downhill",
         "dist": 16
-      },
-      "n": 13
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=94098&mode=view",
-      "description": "Nach oben geht es mit einer topmodernen Gondelbahn von Doppelmayr",
-      "geo": {
-        "latitude": 45.14935277777778,
-        "longitude": 6.433794444444445,
-        "elevation_m": 2014,
-        "captured_at": "2026-01-14T10:18:59"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "Jourbarbe",
-        "diff": "novice",
-        "ptype": "downhill",
-        "dist": 10
       },
       "n": 14
     },
@@ -399,25 +399,6 @@
       "n": 16
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=94101&mode=view",
-      "description": null,
-      "geo": {
-        "latitude": 45.134708333333336,
-        "longitude": 6.4621361111111115,
-        "elevation_m": 2110,
-        "captured_at": "2026-01-14T10:45:40"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "Selles",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 4
-      },
-      "n": 17
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=94102&mode=view",
       "description": null,
       "geo": {
@@ -434,31 +415,26 @@
         "ptype": "downhill",
         "dist": 3
       },
-      "n": 18
+      "n": 17
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=94103&mode=view",
-      "description": "Gipfel Grand Platteau",
+      "url": "https://alpinfans.com/download/file.php?id=94101&mode=view",
+      "description": null,
       "geo": {
-        "latitude": 45.14778333333333,
-        "longitude": 6.473658333333334,
-        "elevation_m": 2575,
-        "captured_at": "2026-01-14T11:08:23"
+        "latitude": 45.134708333333336,
+        "longitude": 6.4621361111111115,
+        "elevation_m": 2110,
+        "captured_at": "2026-01-14T10:45:40"
       },
       "placed": true,
-      "lift": {
-        "id": 48520837,
-        "name": "TKD1 Grand Plateau",
-        "cat": "SL",
-        "dist": 3
-      },
+      "lift": null,
       "piste": {
-        "name": "Gerboise",
-        "diff": "intermediate",
+        "name": "Selles",
+        "diff": "easy",
         "ptype": "downhill",
-        "dist": 7
+        "dist": 4
       },
-      "n": 19
+      "n": 18
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=94104&mode=view",
@@ -481,6 +457,30 @@
         "diff": "intermediate",
         "ptype": "downhill",
         "dist": 0
+      },
+      "n": 19
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=94103&mode=view",
+      "description": "Gipfel Grand Platteau",
+      "geo": {
+        "latitude": 45.14778333333333,
+        "longitude": 6.473658333333334,
+        "elevation_m": 2575,
+        "captured_at": "2026-01-14T11:08:23"
+      },
+      "placed": true,
+      "lift": {
+        "id": 48520837,
+        "name": "TKD1 Grand Plateau",
+        "cat": "SL",
+        "dist": 3
+      },
+      "piste": {
+        "name": "Gerboise",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 7
       },
       "n": 20
     },
@@ -571,25 +571,6 @@
       "n": 24
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=94132&mode=view",
-      "description": "Tolle Abfahrt hinten herum zurück nach Valmeiner",
-      "geo": {
-        "latitude": 45.15096944444444,
-        "longitude": 6.4858472222222225,
-        "elevation_m": 2145,
-        "captured_at": "2026-01-14T12:08:26"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "Combe Orsière",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 1
-      },
-      "n": 25
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=94133&mode=view",
       "description": null,
       "geo": {
@@ -605,6 +586,25 @@
         "diff": "easy",
         "ptype": "downhill",
         "dist": 16
+      },
+      "n": 25
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=94132&mode=view",
+      "description": "Tolle Abfahrt hinten herum zurück nach Valmeiner",
+      "geo": {
+        "latitude": 45.15096944444444,
+        "longitude": 6.4858472222222225,
+        "elevation_m": 2145,
+        "captured_at": "2026-01-14T12:08:26"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "Combe Orsière",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 1
       },
       "n": 26
     },
@@ -729,30 +729,6 @@
       "n": 31
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=94143&mode=view",
-      "description": "Sehr schöne Talabfahrt zum Inversins Sessellift!",
-      "geo": {
-        "latitude": 45.16880833333333,
-        "longitude": 6.496327777777778,
-        "elevation_m": 1909.9,
-        "captured_at": "2026-01-14T12:43:26"
-      },
-      "placed": true,
-      "lift": {
-        "id": 48520823,
-        "name": "TSD4 Inversins",
-        "cat": "SB",
-        "dist": 8
-      },
-      "piste": {
-        "name": "Chaudanne",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 4
-      },
-      "n": 32
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=94144&mode=view",
       "description": "Valmeinier",
       "geo": {
@@ -773,6 +749,30 @@
         "diff": "easy",
         "ptype": "downhill",
         "dist": 3
+      },
+      "n": 32
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=94143&mode=view",
+      "description": "Sehr schöne Talabfahrt zum Inversins Sessellift!",
+      "geo": {
+        "latitude": 45.16880833333333,
+        "longitude": 6.496327777777778,
+        "elevation_m": 1909.9,
+        "captured_at": "2026-01-14T12:43:26"
+      },
+      "placed": true,
+      "lift": {
+        "id": 48520823,
+        "name": "TSD4 Inversins",
+        "cat": "SB",
+        "dist": 8
+      },
+      "piste": {
+        "name": "Chaudanne",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 4
       },
       "n": 33
     },

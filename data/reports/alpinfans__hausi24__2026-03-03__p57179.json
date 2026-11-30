@@ -41,30 +41,6 @@
       "n": 0
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=105183&mode=view",
-      "description": "Tolle erste Abfahrt an der Gondelbahn Sorega!",
-      "geo": {
-        "latitude": 46.55681666666666,
-        "longitude": 11.923219444444443,
-        "elevation_m": 2048,
-        "captured_at": "2026-03-03T08:47:36"
-      },
-      "placed": true,
-      "lift": {
-        "id": 20811380,
-        "name": "Piz Sorega",
-        "cat": "EUB",
-        "dist": 12
-      },
-      "piste": {
-        "name": "",
-        "diff": "",
-        "ptype": "sled",
-        "dist": 0
-      },
-      "n": 1
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=105184&mode=view",
       "description": null,
       "geo": {
@@ -85,6 +61,30 @@
         "diff": "easy",
         "ptype": "downhill",
         "dist": 4
+      },
+      "n": 1
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=105183&mode=view",
+      "description": "Tolle erste Abfahrt an der Gondelbahn Sorega!",
+      "geo": {
+        "latitude": 46.55681666666666,
+        "longitude": 11.923219444444443,
+        "elevation_m": 2048,
+        "captured_at": "2026-03-03T08:47:36"
+      },
+      "placed": true,
+      "lift": {
+        "id": 20811380,
+        "name": "Piz Sorega",
+        "cat": "EUB",
+        "dist": 12
+      },
+      "piste": {
+        "name": "",
+        "diff": "",
+        "ptype": "sled",
+        "dist": 0
       },
       "n": 2
     },
@@ -271,30 +271,6 @@
       "n": 10
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=105197&mode=view",
-      "description": "Beide Sesselbahn sind neu für mich",
-      "geo": {
-        "latitude": 46.56208888888889,
-        "longitude": 11.851625,
-        "elevation_m": 1904,
-        "captured_at": "2026-03-03T10:13:53"
-      },
-      "placed": true,
-      "lift": {
-        "id": 20853463,
-        "name": "Forcelles",
-        "cat": "SB",
-        "dist": 4
-      },
-      "piste": {
-        "name": "Colfosco 1",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 36
-      },
-      "n": 11
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=105198&mode=view",
       "description": null,
       "geo": {
@@ -315,6 +291,30 @@
         "diff": "easy",
         "ptype": "downhill",
         "dist": 10
+      },
+      "n": 11
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=105197&mode=view",
+      "description": "Beide Sesselbahn sind neu für mich",
+      "geo": {
+        "latitude": 46.56208888888889,
+        "longitude": 11.851625,
+        "elevation_m": 1904,
+        "captured_at": "2026-03-03T10:13:53"
+      },
+      "placed": true,
+      "lift": {
+        "id": 20853463,
+        "name": "Forcelles",
+        "cat": "SB",
+        "dist": 4
+      },
+      "piste": {
+        "name": "Colfosco 1",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 36
       },
       "n": 12
     },
@@ -616,30 +616,6 @@
       "n": 25
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=105222&mode=view",
-      "description": "Inzwischen oben angekommen am Col Raiser mit entspannten kurzen Abfahrten an der Zweiersesselbahn hier oben",
-      "geo": {
-        "latitude": 46.58226666666667,
-        "longitude": 11.75148888888889,
-        "elevation_m": 1996,
-        "captured_at": "2026-03-03T11:45:49"
-      },
-      "placed": true,
-      "lift": {
-        "id": 29916208,
-        "name": "Cisles",
-        "cat": "SB",
-        "dist": 37
-      },
-      "piste": {
-        "name": "Pitla Pela",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 5
-      },
-      "n": 26
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=105223&mode=view",
       "description": null,
       "geo": {
@@ -660,6 +636,30 @@
         "diff": "advanced",
         "ptype": "downhill",
         "dist": 10
+      },
+      "n": 26
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=105222&mode=view",
+      "description": "Inzwischen oben angekommen am Col Raiser mit entspannten kurzen Abfahrten an der Zweiersesselbahn hier oben",
+      "geo": {
+        "latitude": 46.58226666666667,
+        "longitude": 11.75148888888889,
+        "elevation_m": 1996,
+        "captured_at": "2026-03-03T11:45:49"
+      },
+      "placed": true,
+      "lift": {
+        "id": 29916208,
+        "name": "Cisles",
+        "cat": "SB",
+        "dist": 37
+      },
+      "piste": {
+        "name": "Pitla Pela",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 5
       },
       "n": 27
     },
@@ -688,30 +688,6 @@
       "n": 28
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=105225&mode=view",
-      "description": null,
-      "geo": {
-        "latitude": 46.5983,
-        "longitude": 11.729333333333333,
-        "elevation_m": 2462,
-        "captured_at": "2026-03-03T12:18:11"
-      },
-      "placed": true,
-      "lift": {
-        "id": 30136264,
-        "name": "Fermeda",
-        "cat": "SB",
-        "dist": 2
-      },
-      "piste": {
-        "name": "Fermeda 1",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 12
-      },
-      "n": 29
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=105226&mode=view",
       "description": null,
       "geo": {
@@ -732,6 +708,30 @@
         "diff": "intermediate",
         "ptype": "downhill",
         "dist": 0
+      },
+      "n": 29
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=105225&mode=view",
+      "description": null,
+      "geo": {
+        "latitude": 46.5983,
+        "longitude": 11.729333333333333,
+        "elevation_m": 2462,
+        "captured_at": "2026-03-03T12:18:11"
+      },
+      "placed": true,
+      "lift": {
+        "id": 30136264,
+        "name": "Fermeda",
+        "cat": "SB",
+        "dist": 2
+      },
+      "piste": {
+        "name": "Fermeda 1",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 12
       },
       "n": 30
     },
@@ -784,25 +784,6 @@
       "n": 32
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=105229&mode=view",
-      "description": "Gemütliche Gegend hier!",
-      "geo": {
-        "latitude": 46.59772777777778,
-        "longitude": 11.736694444444444,
-        "elevation_m": 2334,
-        "captured_at": "2026-03-03T12:23:31"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "Fermeda 2",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 58
-      },
-      "n": 33
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=105230&mode=view",
       "description": null,
       "geo": {
@@ -818,6 +799,25 @@
         "diff": "intermediate",
         "ptype": "downhill",
         "dist": 57
+      },
+      "n": 33
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=105229&mode=view",
+      "description": "Gemütliche Gegend hier!",
+      "geo": {
+        "latitude": 46.59772777777778,
+        "longitude": 11.736694444444444,
+        "elevation_m": 2334,
+        "captured_at": "2026-03-03T12:23:31"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "Fermeda 2",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 58
       },
       "n": 34
     },
@@ -894,30 +894,6 @@
       "n": 37
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=105236&mode=view",
-      "description": "Sulz Schlachtfeld auf dem Weg zum Piz Sella. Hier wäre es doch mal sinnvoll eine zweite Verbindung zu haben, z.b. von der Bergstation Sochers (dann wird die Anlage auch besser genutzt) eine neue Piste zur Talstation Tramans. Dieser Zweiersessellift sollte dann ersetzt werden und zwar direkt bis auf den Piz Sella Gipfel. In Frankreich, besonders in den drei Tälern, finde ich passt einfach alles viel besser zusammen.",
-      "geo": {
-        "latitude": 46.53247222222222,
-        "longitude": 11.75841111111111,
-        "elevation_m": 2033,
-        "captured_at": "2026-03-03T13:22:08"
-      },
-      "placed": true,
-      "lift": {
-        "id": 29982303,
-        "name": "Piz Sella",
-        "cat": "PB",
-        "dist": 13
-      },
-      "piste": {
-        "name": "Ciampinoi 6",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 8
-      },
-      "n": 38
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=105237&mode=view",
       "description": null,
       "geo": {
@@ -938,6 +914,30 @@
         "diff": "intermediate",
         "ptype": "downhill",
         "dist": 2
+      },
+      "n": 38
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=105236&mode=view",
+      "description": "Sulz Schlachtfeld auf dem Weg zum Piz Sella. Hier wäre es doch mal sinnvoll eine zweite Verbindung zu haben, z.b. von der Bergstation Sochers (dann wird die Anlage auch besser genutzt) eine neue Piste zur Talstation Tramans. Dieser Zweiersessellift sollte dann ersetzt werden und zwar direkt bis auf den Piz Sella Gipfel. In Frankreich, besonders in den drei Tälern, finde ich passt einfach alles viel besser zusammen.",
+      "geo": {
+        "latitude": 46.53247222222222,
+        "longitude": 11.75841111111111,
+        "elevation_m": 2033,
+        "captured_at": "2026-03-03T13:22:08"
+      },
+      "placed": true,
+      "lift": {
+        "id": 29982303,
+        "name": "Piz Sella",
+        "cat": "PB",
+        "dist": 13
+      },
+      "piste": {
+        "name": "Ciampinoi 6",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 8
       },
       "n": 39
     },
@@ -1158,30 +1158,6 @@
       "n": 48
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=105265&mode=view",
-      "description": "Sehr gute schwarze Piste um 14:30 vom Col Rossi zur Mittelstation runter!",
-      "geo": {
-        "latitude": 46.479033333333334,
-        "longitude": 11.796975,
-        "elevation_m": 2221,
-        "captured_at": "2026-03-03T14:25:31"
-      },
-      "placed": true,
-      "lift": {
-        "id": 28461150,
-        "name": "Toè",
-        "cat": "EUB",
-        "dist": 18
-      },
-      "piste": {
-        "name": "Diego",
-        "diff": "advanced",
-        "ptype": "downhill",
-        "dist": 8
-      },
-      "n": 49
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=105266&mode=view",
       "description": null,
       "geo": {
@@ -1202,6 +1178,30 @@
         "diff": "advanced",
         "ptype": "downhill",
         "dist": 1
+      },
+      "n": 49
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=105265&mode=view",
+      "description": "Sehr gute schwarze Piste um 14:30 vom Col Rossi zur Mittelstation runter!",
+      "geo": {
+        "latitude": 46.479033333333334,
+        "longitude": 11.796975,
+        "elevation_m": 2221,
+        "captured_at": "2026-03-03T14:25:31"
+      },
+      "placed": true,
+      "lift": {
+        "id": 28461150,
+        "name": "Toè",
+        "cat": "EUB",
+        "dist": 18
+      },
+      "piste": {
+        "name": "Diego",
+        "diff": "advanced",
+        "ptype": "downhill",
+        "dist": 8
       },
       "n": 50
     },
@@ -1321,25 +1321,6 @@
       "n": 55
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=105298&mode=view",
-      "description": "Um 15 Uhr so eine tolle Piste, das ist echt richtig toll, nur der aller unterste Teil im Tal war bisschen zerfahren der meiste Teil oben war aber perfekt",
-      "geo": {
-        "latitude": 46.48932777777778,
-        "longitude": 11.861925,
-        "elevation_m": 1903,
-        "captured_at": "2026-03-03T15:07:19"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "Fodoma",
-        "diff": "advanced",
-        "ptype": "downhill",
-        "dist": 4
-      },
-      "n": 56
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=105299&mode=view",
       "description": null,
       "geo": {
@@ -1360,6 +1341,25 @@
         "diff": "advanced",
         "ptype": "downhill",
         "dist": 3
+      },
+      "n": 56
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=105298&mode=view",
+      "description": "Um 15 Uhr so eine tolle Piste, das ist echt richtig toll, nur der aller unterste Teil im Tal war bisschen zerfahren der meiste Teil oben war aber perfekt",
+      "geo": {
+        "latitude": 46.48932777777778,
+        "longitude": 11.861925,
+        "elevation_m": 1903,
+        "captured_at": "2026-03-03T15:07:19"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "Fodoma",
+        "diff": "advanced",
+        "ptype": "downhill",
+        "dist": 4
       },
       "n": 57
     },
@@ -1503,6 +1503,25 @@
       "n": 63
     },
     {
+      "url": "https://alpinfans.com/download/file.php?id=105319&mode=view",
+      "description": null,
+      "geo": {
+        "latitude": 46.53480277777778,
+        "longitude": 11.915138888888889,
+        "elevation_m": 2158,
+        "captured_at": "2026-03-03T16:00:06"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "Pralongià II",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 6
+      },
+      "n": 64
+    },
+    {
       "url": "https://alpinfans.com/download/file.php?id=105318&mode=view",
       "description": "Zum Abschluss fahre ich noch Pralongia 2, von dort oben kann man bis Armentarola abfahren",
       "geo": {
@@ -1523,25 +1542,6 @@
         "diff": "easy",
         "ptype": "downhill",
         "dist": 27
-      },
-      "n": 64
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=105319&mode=view",
-      "description": null,
-      "geo": {
-        "latitude": 46.53480277777778,
-        "longitude": 11.915138888888889,
-        "elevation_m": 2158,
-        "captured_at": "2026-03-03T16:00:06"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "Pralongià II",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 6
       },
       "n": 65
     },

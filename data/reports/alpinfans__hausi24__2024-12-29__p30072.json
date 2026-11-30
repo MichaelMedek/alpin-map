@@ -79,30 +79,6 @@
       "n": 2
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=46360&mode=view",
-      "description": null,
-      "geo": {
-        "latitude": 47.1552,
-        "longitude": 9.31276388888889,
-        "elevation_m": 1592.59,
-        "captured_at": "2024-12-29T08:27:34"
-      },
-      "placed": true,
-      "lift": {
-        "id": 22722504,
-        "name": "Luftseilbahn Iltios-Chäserrugg",
-        "cat": "PB",
-        "dist": 24
-      },
-      "piste": {
-        "name": "Chäserrugg",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 8
-      },
-      "n": 3
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=46361&mode=view",
       "description": null,
       "geo": {
@@ -124,7 +100,7 @@
         "ptype": "downhill",
         "dist": 8
       },
-      "n": 4
+      "n": 3
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=46362&mode=view",
@@ -134,6 +110,30 @@
         "longitude": 9.31276388888889,
         "elevation_m": 1592.59,
         "captured_at": "2024-12-29T08:27:30"
+      },
+      "placed": true,
+      "lift": {
+        "id": 22722504,
+        "name": "Luftseilbahn Iltios-Chäserrugg",
+        "cat": "PB",
+        "dist": 24
+      },
+      "piste": {
+        "name": "Chäserrugg",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 8
+      },
+      "n": 4
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=46360&mode=view",
+      "description": null,
+      "geo": {
+        "latitude": 47.1552,
+        "longitude": 9.31276388888889,
+        "elevation_m": 1592.59,
+        "captured_at": "2024-12-29T08:27:34"
       },
       "placed": true,
       "lift": {

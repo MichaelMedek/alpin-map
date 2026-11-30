@@ -79,25 +79,6 @@
       "n": 2
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=98062&mode=view",
-      "description": "Pisten morgens wieder ganz gut",
-      "geo": {
-        "latitude": 47.37806944444444,
-        "longitude": 13.083691666666667,
-        "elevation_m": 1592,
-        "captured_at": "2026-01-31T08:47:23"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "Schneebergabfahrt",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 7
-      },
-      "n": 3
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=98063&mode=view",
       "description": null,
       "geo": {
@@ -119,31 +100,26 @@
         "ptype": "downhill",
         "dist": 13
       },
-      "n": 4
+      "n": 3
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=98064&mode=view",
-      "description": "Super tolle rote Piste am 6er Sessel!",
+      "url": "https://alpinfans.com/download/file.php?id=98062&mode=view",
+      "description": "Pisten morgens wieder ganz gut",
       "geo": {
-        "latitude": 47.37186111111111,
-        "longitude": 13.075169444444445,
-        "elevation_m": 1861,
-        "captured_at": "2026-01-31T08:59:21"
+        "latitude": 47.37806944444444,
+        "longitude": 13.083691666666667,
+        "elevation_m": 1592,
+        "captured_at": "2026-01-31T08:47:23"
       },
       "placed": true,
-      "lift": {
-        "id": 31990674,
-        "name": "Fellersbach",
-        "cat": "SB",
-        "dist": 55
-      },
+      "lift": null,
       "piste": {
         "name": "Schneebergabfahrt",
         "diff": "easy",
         "ptype": "downhill",
-        "dist": 6
+        "dist": 7
       },
-      "n": 5
+      "n": 4
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=98065&mode=view",
@@ -167,7 +143,7 @@
         "ptype": "downhill",
         "dist": 12
       },
-      "n": 6
+      "n": 5
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=98066&mode=view",
@@ -191,29 +167,53 @@
         "ptype": "downhill",
         "dist": 12
       },
-      "n": 7
+      "n": 6
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=98068&mode=view",
-      "description": "Auch eine tolle Piste in der Sonne und super präpariert an der Kings Cab Gondelbahn, aber etwas flach, perfekt für Anfänger sicher",
+      "url": "https://alpinfans.com/download/file.php?id=98064&mode=view",
+      "description": "Super tolle rote Piste am 6er Sessel!",
       "geo": {
-        "latitude": 47.37960555555556,
-        "longitude": 13.051916666666667,
-        "elevation_m": 1724,
-        "captured_at": "2026-01-31T09:15:25"
+        "latitude": 47.37186111111111,
+        "longitude": 13.075169444444445,
+        "elevation_m": 1861,
+        "captured_at": "2026-01-31T08:59:21"
       },
       "placed": true,
       "lift": {
-        "id": 31990610,
-        "name": "Kings Cab",
-        "cat": "EUB",
-        "dist": 90
+        "id": 31990674,
+        "name": "Fellersbach",
+        "cat": "SB",
+        "dist": 55
       },
       "piste": {
-        "name": "",
-        "diff": "",
-        "ptype": "snow_park",
-        "dist": 3
+        "name": "Schneebergabfahrt",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 6
+      },
+      "n": 7
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=98070&mode=view",
+      "description": null,
+      "geo": {
+        "latitude": 47.382600000000004,
+        "longitude": 13.073505555555556,
+        "elevation_m": 1421,
+        "captured_at": "2026-01-31T09:02:24"
+      },
+      "placed": true,
+      "lift": {
+        "id": 31990674,
+        "name": "Fellersbach",
+        "cat": "SB",
+        "dist": 22
+      },
+      "piste": {
+        "name": "Schneebergabfahrt",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 1
       },
       "n": 8
     },
@@ -242,26 +242,26 @@
       "n": 9
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=98070&mode=view",
-      "description": null,
+      "url": "https://alpinfans.com/download/file.php?id=98068&mode=view",
+      "description": "Auch eine tolle Piste in der Sonne und super präpariert an der Kings Cab Gondelbahn, aber etwas flach, perfekt für Anfänger sicher",
       "geo": {
-        "latitude": 47.382600000000004,
-        "longitude": 13.073505555555556,
-        "elevation_m": 1421,
-        "captured_at": "2026-01-31T09:02:24"
+        "latitude": 47.37960555555556,
+        "longitude": 13.051916666666667,
+        "elevation_m": 1724,
+        "captured_at": "2026-01-31T09:15:25"
       },
       "placed": true,
       "lift": {
-        "id": 31990674,
-        "name": "Fellersbach",
-        "cat": "SB",
-        "dist": 22
+        "id": 31990610,
+        "name": "Kings Cab",
+        "cat": "EUB",
+        "dist": 90
       },
       "piste": {
-        "name": "Schneebergabfahrt",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 1
+        "name": "",
+        "diff": "",
+        "ptype": "snow_park",
+        "dist": 3
       },
       "n": 10
     },
@@ -410,30 +410,6 @@
       "n": 16
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=98167&mode=view",
-      "description": "Der höchste Punkt im Skigebiet auf 1900 m Höhe",
-      "geo": {
-        "latitude": 47.35716388888889,
-        "longitude": 12.920191666666666,
-        "elevation_m": 1924,
-        "captured_at": "2026-01-31T10:51:06"
-      },
-      "placed": true,
-      "lift": {
-        "id": 30783679,
-        "name": "Abergalm",
-        "cat": "SB",
-        "dist": 26
-      },
-      "piste": {
-        "name": "",
-        "diff": "",
-        "ptype": "connection",
-        "dist": 0
-      },
-      "n": 17
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=98168&mode=view",
       "description": null,
       "geo": {
@@ -455,7 +431,50 @@
         "ptype": "downhill",
         "dist": 1
       },
+      "n": 17
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=98167&mode=view",
+      "description": "Der höchste Punkt im Skigebiet auf 1900 m Höhe",
+      "geo": {
+        "latitude": 47.35716388888889,
+        "longitude": 12.920191666666666,
+        "elevation_m": 1924,
+        "captured_at": "2026-01-31T10:51:06"
+      },
+      "placed": true,
+      "lift": {
+        "id": 30783679,
+        "name": "Abergalm",
+        "cat": "SB",
+        "dist": 26
+      },
+      "piste": {
+        "name": "",
+        "diff": "",
+        "ptype": "connection",
+        "dist": 0
+      },
       "n": 18
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=98170&mode=view",
+      "description": "Die beiden schwarzen Pisten im Schatten hier sind sehr gut zu fahren",
+      "geo": {
+        "latitude": 47.36246666666667,
+        "longitude": 12.923072222222222,
+        "elevation_m": 1684,
+        "captured_at": "2026-01-31T10:52:48"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "Schreinerlochabfahrt",
+        "diff": "advanced",
+        "ptype": "downhill",
+        "dist": 2
+      },
+      "n": 19
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=98169&mode=view",
@@ -479,26 +498,26 @@
         "ptype": "skitour",
         "dist": 34
       },
-      "n": 19
+      "n": 20
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=98170&mode=view",
-      "description": "Die beiden schwarzen Pisten im Schatten hier sind sehr gut zu fahren",
+      "url": "https://alpinfans.com/download/file.php?id=98176&mode=view",
+      "description": null,
       "geo": {
-        "latitude": 47.36246666666667,
-        "longitude": 12.923072222222222,
-        "elevation_m": 1684,
-        "captured_at": "2026-01-31T10:52:48"
+        "latitude": 47.358919444444446,
+        "longitude": 12.924033333333332,
+        "elevation_m": 1857,
+        "captured_at": "2026-01-31T11:40:43"
       },
       "placed": true,
       "lift": null,
       "piste": {
-        "name": "Schreinerlochabfahrt",
-        "diff": "advanced",
+        "name": "Schreinerabfahrt",
+        "diff": "intermediate",
         "ptype": "downhill",
-        "dist": 2
+        "dist": 15
       },
-      "n": 20
+      "n": 21
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=98175&mode=view",
@@ -521,25 +540,6 @@
         "diff": "easy",
         "ptype": "downhill",
         "dist": 0
-      },
-      "n": 21
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=98176&mode=view",
-      "description": null,
-      "geo": {
-        "latitude": 47.358919444444446,
-        "longitude": 12.924033333333332,
-        "elevation_m": 1857,
-        "captured_at": "2026-01-31T11:40:43"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "Schreinerabfahrt",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 15
       },
       "n": 22
     },

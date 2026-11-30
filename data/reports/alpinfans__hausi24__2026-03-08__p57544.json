@@ -894,30 +894,6 @@
       "n": 37
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=106779&mode=view",
-      "description": "Zuerst geht's noch an die Fornet Sesselbahn",
-      "geo": {
-        "latitude": 46.16504444444444,
-        "longitude": 6.7936,
-        "elevation_m": 2269,
-        "captured_at": "2026-03-08T12:17:53"
-      },
-      "placed": true,
-      "lift": {
-        "id": 24916410,
-        "name": "Fornet",
-        "cat": "SB",
-        "dist": 29
-      },
-      "piste": {
-        "name": "Fornet",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 12
-      },
-      "n": 38
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=106780&mode=view",
       "description": null,
       "geo": {
@@ -938,6 +914,30 @@
         "diff": "easy",
         "ptype": "downhill",
         "dist": 52
+      },
+      "n": 38
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=106779&mode=view",
+      "description": "Zuerst geht's noch an die Fornet Sesselbahn",
+      "geo": {
+        "latitude": 46.16504444444444,
+        "longitude": 6.7936,
+        "elevation_m": 2269,
+        "captured_at": "2026-03-08T12:17:53"
+      },
+      "placed": true,
+      "lift": {
+        "id": 24916410,
+        "name": "Fornet",
+        "cat": "SB",
+        "dist": 29
+      },
+      "piste": {
+        "name": "Fornet",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 12
       },
       "n": 39
     },

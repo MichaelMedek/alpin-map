@@ -83,30 +83,6 @@
       "n": 2
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=94396&mode=view",
-      "description": "Aber zuerst die Talabfahrt einmal, schön in der Sonne im oberen Teil perfekt präpariert, auch wenn es etwas wenig Schnee hat, aber sehr gut zu fahren",
-      "geo": {
-        "latitude": 45.26401944444444,
-        "longitude": 6.286808333333333,
-        "elevation_m": 1505.91,
-        "captured_at": "2026-01-15T09:10:28"
-      },
-      "placed": true,
-      "lift": {
-        "id": 31730095,
-        "name": "Marmottes",
-        "cat": "SL",
-        "dist": 19
-      },
-      "piste": {
-        "name": "Marmottes",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 2
-      },
-      "n": 3
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=94397&mode=view",
       "description": null,
       "geo": {
@@ -121,6 +97,30 @@
         "name": "Marmottes",
         "cat": "SL",
         "dist": 29
+      },
+      "piste": {
+        "name": "Marmottes",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 2
+      },
+      "n": 3
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=94396&mode=view",
+      "description": "Aber zuerst die Talabfahrt einmal, schön in der Sonne im oberen Teil perfekt präpariert, auch wenn es etwas wenig Schnee hat, aber sehr gut zu fahren",
+      "geo": {
+        "latitude": 45.26401944444444,
+        "longitude": 6.286808333333333,
+        "elevation_m": 1505.91,
+        "captured_at": "2026-01-15T09:10:28"
+      },
+      "placed": true,
+      "lift": {
+        "id": 31730095,
+        "name": "Marmottes",
+        "cat": "SL",
+        "dist": 19
       },
       "piste": {
         "name": "Marmottes",
@@ -179,6 +179,25 @@
       "n": 6
     },
     {
+      "url": "https://alpinfans.com/download/file.php?id=94403&mode=view",
+      "description": "Toller hochgelegenen Ort!",
+      "geo": {
+        "latitude": 45.263875,
+        "longitude": 6.266816666666666,
+        "elevation_m": 1844,
+        "captured_at": "2026-01-15T09:25:14"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "Grand Truc",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 33
+      },
+      "n": 7
+    },
+    {
       "url": "https://alpinfans.com/download/file.php?id=94402&mode=view",
       "description": "Leider öffnet der nächste Lift (leider auch ein langsamer Sessellift) erst um 9:30, so muss ich 5 Minuten warten. Einmal Schlepplift oben wäre noch gegangen. Der Fokus des Investments liegt wohl auf die zentralen Anlagen.",
       "geo": {
@@ -199,25 +218,6 @@
         "diff": "intermediate",
         "ptype": "downhill",
         "dist": 13
-      },
-      "n": 7
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=94403&mode=view",
-      "description": "Toller hochgelegenen Ort!",
-      "geo": {
-        "latitude": 45.263875,
-        "longitude": 6.266816666666666,
-        "elevation_m": 1844,
-        "captured_at": "2026-01-15T09:25:14"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "Grand Truc",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 33
       },
       "n": 8
     },
@@ -246,21 +246,26 @@
       "n": 9
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=94408&mode=view",
-      "description": "Tolle Ausblicke auf das Sonnen Plateau von La Toussuire",
+      "url": "https://alpinfans.com/download/file.php?id=94410&mode=view",
+      "description": null,
       "geo": {
-        "latitude": 45.27155833333333,
-        "longitude": 6.253169444444445,
-        "elevation_m": 2210,
-        "captured_at": "2026-01-15T09:46:57"
+        "latitude": 45.27350277777778,
+        "longitude": 6.257638888888889,
+        "elevation_m": 2237,
+        "captured_at": "2026-01-15T09:45:07"
       },
       "placed": true,
-      "lift": null,
+      "lift": {
+        "id": 18481303,
+        "name": "Grand Truc",
+        "cat": "SB",
+        "dist": 1
+      },
       "piste": {
         "name": "La Villarine",
         "diff": "intermediate",
         "ptype": "downhill",
-        "dist": 5
+        "dist": 14
       },
       "n": 10
     },
@@ -289,26 +294,21 @@
       "n": 11
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=94410&mode=view",
-      "description": null,
+      "url": "https://alpinfans.com/download/file.php?id=94408&mode=view",
+      "description": "Tolle Ausblicke auf das Sonnen Plateau von La Toussuire",
       "geo": {
-        "latitude": 45.27350277777778,
-        "longitude": 6.257638888888889,
-        "elevation_m": 2237,
-        "captured_at": "2026-01-15T09:45:07"
+        "latitude": 45.27155833333333,
+        "longitude": 6.253169444444445,
+        "elevation_m": 2210,
+        "captured_at": "2026-01-15T09:46:57"
       },
       "placed": true,
-      "lift": {
-        "id": 18481303,
-        "name": "Grand Truc",
-        "cat": "SB",
-        "dist": 1
-      },
+      "lift": null,
       "piste": {
         "name": "La Villarine",
         "diff": "intermediate",
         "ptype": "downhill",
-        "dist": 14
+        "dist": 5
       },
       "n": 12
     },
@@ -332,13 +332,13 @@
       "n": 13
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=94421&mode=view",
+      "url": "https://alpinfans.com/download/file.php?id=94423&mode=view",
       "description": null,
       "geo": {
-        "latitude": 45.267525,
-        "longitude": 6.2466277777777774,
-        "elevation_m": 2036,
-        "captured_at": "2026-01-15T09:50:01"
+        "latitude": 45.27203055555555,
+        "longitude": 6.251863888888889,
+        "elevation_m": 2158,
+        "captured_at": "2026-01-15T09:48:53"
       },
       "placed": true,
       "lift": null,
@@ -346,7 +346,7 @@
         "name": "La Villarine",
         "diff": "intermediate",
         "ptype": "downhill",
-        "dist": 2
+        "dist": 0
       },
       "n": 14
     },
@@ -370,13 +370,13 @@
       "n": 15
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=94423&mode=view",
+      "url": "https://alpinfans.com/download/file.php?id=94421&mode=view",
       "description": null,
       "geo": {
-        "latitude": 45.27203055555555,
-        "longitude": 6.251863888888889,
-        "elevation_m": 2158,
-        "captured_at": "2026-01-15T09:48:53"
+        "latitude": 45.267525,
+        "longitude": 6.2466277777777774,
+        "elevation_m": 2036,
+        "captured_at": "2026-01-15T09:50:01"
       },
       "placed": true,
       "lift": null,
@@ -384,7 +384,7 @@
         "name": "La Villarine",
         "diff": "intermediate",
         "ptype": "downhill",
-        "dist": 0
+        "dist": 2
       },
       "n": 16
     },
@@ -725,6 +725,25 @@
       "n": 30
     },
     {
+      "url": "https://alpinfans.com/download/file.php?id=94451&mode=view",
+      "description": null,
+      "geo": {
+        "latitude": 45.21886388888889,
+        "longitude": 6.200955555555556,
+        "elevation_m": 2171,
+        "captured_at": "2026-01-15T10:52:20"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "Blanchons",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 0
+      },
+      "n": 31
+    },
+    {
       "url": "https://alpinfans.com/download/file.php?id=94450&mode=view",
       "description": "Mit der Sesselbahn Rouet geht's auf den höchsten Punkt auf 2600 Metern, Les 3 Lacs. Diesen Sommer soll eine neue Gondelbahn direkt aus dem Ort bis zum zentralen Verbindungspunkt Ouillon gebaut werden, die das ganze hier oben etwas entzerrt, genannt Liaison Express.",
       "geo": {
@@ -740,25 +759,6 @@
         "cat": "SL",
         "dist": 30
       },
-      "piste": {
-        "name": "Blanchons",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 0
-      },
-      "n": 31
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=94451&mode=view",
-      "description": null,
-      "geo": {
-        "latitude": 45.21886388888889,
-        "longitude": 6.200955555555556,
-        "elevation_m": 2171,
-        "captured_at": "2026-01-15T10:52:20"
-      },
-      "placed": true,
-      "lift": null,
       "piste": {
         "name": "Blanchons",
         "diff": "easy",
@@ -792,30 +792,6 @@
       "n": 33
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=94453&mode=view",
-      "description": "Tolle rote Piste am 3 Lacs, die langsame Sesselbahn dort soll in zwei Jahren ersetzt werden. Man kann sie aber mit der vorher gefahrenen Sesselbahn umfahren.",
-      "geo": {
-        "latitude": 45.204638888888894,
-        "longitude": 6.196933333333334,
-        "elevation_m": 2257,
-        "captured_at": "2026-01-15T11:03:08"
-      },
-      "placed": true,
-      "lift": {
-        "id": 28565958,
-        "name": "Trois Lacs",
-        "cat": "SB",
-        "dist": 89
-      },
-      "piste": {
-        "name": "Col des Lacs",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 13
-      },
-      "n": 34
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=94454&mode=view",
       "description": null,
       "geo": {
@@ -837,31 +813,31 @@
         "ptype": "downhill",
         "dist": 3
       },
-      "n": 35
+      "n": 34
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=94455&mode=view",
-      "description": "Mit dem kurzen Stück der Tal-Berg-Tal Sesselbahn Balme geht's auf die vordere Seite des Hangs",
+      "url": "https://alpinfans.com/download/file.php?id=94453&mode=view",
+      "description": "Tolle rote Piste am 3 Lacs, die langsame Sesselbahn dort soll in zwei Jahren ersetzt werden. Man kann sie aber mit der vorher gefahrenen Sesselbahn umfahren.",
       "geo": {
-        "latitude": 45.20453888888889,
-        "longitude": 6.213177777777778,
-        "elevation_m": 2081,
-        "captured_at": "2026-01-15T11:09:32"
+        "latitude": 45.204638888888894,
+        "longitude": 6.196933333333334,
+        "elevation_m": 2257,
+        "captured_at": "2026-01-15T11:03:08"
       },
       "placed": true,
       "lift": {
-        "id": 18135575,
-        "name": "Blanchards",
+        "id": 28565958,
+        "name": "Trois Lacs",
         "cat": "SB",
-        "dist": 31
+        "dist": 89
       },
       "piste": {
-        "name": "Granges",
-        "diff": "intermediate",
+        "name": "Col des Lacs",
+        "diff": "easy",
         "ptype": "downhill",
-        "dist": 4
+        "dist": 13
       },
-      "n": 36
+      "n": 35
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=94456&mode=view",
@@ -884,6 +860,30 @@
         "diff": "intermediate",
         "ptype": "downhill",
         "dist": 5
+      },
+      "n": 36
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=94455&mode=view",
+      "description": "Mit dem kurzen Stück der Tal-Berg-Tal Sesselbahn Balme geht's auf die vordere Seite des Hangs",
+      "geo": {
+        "latitude": 45.20453888888889,
+        "longitude": 6.213177777777778,
+        "elevation_m": 2081,
+        "captured_at": "2026-01-15T11:09:32"
+      },
+      "placed": true,
+      "lift": {
+        "id": 18135575,
+        "name": "Blanchards",
+        "cat": "SB",
+        "dist": 31
+      },
+      "piste": {
+        "name": "Granges",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 4
       },
       "n": 37
     },
@@ -955,30 +955,6 @@
       "n": 40
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=94465&mode=view",
-      "description": "Auch den Schlepplift auf halber höhe mit gemütlicher Piste nehme ich noch mit, aber er fährt leider sehr langsam. Ich wünsche mir die klassischen französischen Stangen Schlepplifte her!",
-      "geo": {
-        "latitude": 45.21166111111111,
-        "longitude": 6.197594444444444,
-        "elevation_m": 2212,
-        "captured_at": "2026-01-15T11:38:06"
-      },
-      "placed": true,
-      "lift": {
-        "id": 32147653,
-        "name": "Bancs",
-        "cat": "SL",
-        "dist": 28
-      },
-      "piste": {
-        "name": "Myrtilles",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 1
-      },
-      "n": 41
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=94466&mode=view",
       "description": null,
       "geo": {
@@ -999,6 +975,30 @@
         "diff": "easy",
         "ptype": "downhill",
         "dist": 3
+      },
+      "n": 41
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=94465&mode=view",
+      "description": "Auch den Schlepplift auf halber höhe mit gemütlicher Piste nehme ich noch mit, aber er fährt leider sehr langsam. Ich wünsche mir die klassischen französischen Stangen Schlepplifte her!",
+      "geo": {
+        "latitude": 45.21166111111111,
+        "longitude": 6.197594444444444,
+        "elevation_m": 2212,
+        "captured_at": "2026-01-15T11:38:06"
+      },
+      "placed": true,
+      "lift": {
+        "id": 32147653,
+        "name": "Bancs",
+        "cat": "SL",
+        "dist": 28
+      },
+      "piste": {
+        "name": "Myrtilles",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 1
       },
       "n": 42
     },
@@ -1367,26 +1367,21 @@
       "n": 58
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=94500&mode=view",
-      "description": "Generell sehr schöne lange Pisten mit vielen höhenmetern und schnelle moderne Lifte hier im Sektor! Das gesamte Skigebiet hat echt richtig Potential, wenn dann noch den ein oder anderen Invest tätigen würde, was er teilweise auch geplant ist, könnte ich mir echt gut vorstellen hier auch länger hinzukommen und Urlaub zu machen.",
+      "url": "https://alpinfans.com/download/file.php?id=94502&mode=view",
+      "description": null,
       "geo": {
-        "latitude": 45.236783333333335,
-        "longitude": 6.2508944444444445,
-        "elevation_m": 2091,
-        "captured_at": "2026-01-15T13:32:54"
+        "latitude": 45.230894444444445,
+        "longitude": 6.248427777777778,
+        "elevation_m": 2153,
+        "captured_at": "2026-01-15T13:22:36"
       },
       "placed": true,
-      "lift": {
-        "id": 31729688,
-        "name": "Sybelles Express",
-        "cat": "SB",
-        "dist": 106
-      },
+      "lift": null,
       "piste": {
-        "name": "Frite",
+        "name": "Chamois",
         "diff": "intermediate",
         "ptype": "downhill",
-        "dist": 13
+        "dist": 3
       },
       "n": 59
     },
@@ -1415,21 +1410,26 @@
       "n": 60
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=94502&mode=view",
-      "description": null,
+      "url": "https://alpinfans.com/download/file.php?id=94500&mode=view",
+      "description": "Generell sehr schöne lange Pisten mit vielen höhenmetern und schnelle moderne Lifte hier im Sektor! Das gesamte Skigebiet hat echt richtig Potential, wenn dann noch den ein oder anderen Invest tätigen würde, was er teilweise auch geplant ist, könnte ich mir echt gut vorstellen hier auch länger hinzukommen und Urlaub zu machen.",
       "geo": {
-        "latitude": 45.230894444444445,
-        "longitude": 6.248427777777778,
-        "elevation_m": 2153,
-        "captured_at": "2026-01-15T13:22:36"
+        "latitude": 45.236783333333335,
+        "longitude": 6.2508944444444445,
+        "elevation_m": 2091,
+        "captured_at": "2026-01-15T13:32:54"
       },
       "placed": true,
-      "lift": null,
+      "lift": {
+        "id": 31729688,
+        "name": "Sybelles Express",
+        "cat": "SB",
+        "dist": 106
+      },
       "piste": {
-        "name": "Chamois",
+        "name": "Frite",
         "diff": "intermediate",
         "ptype": "downhill",
-        "dist": 3
+        "dist": 13
       },
       "n": 61
     },
@@ -1458,6 +1458,30 @@
       "n": 62
     },
     {
+      "url": "https://alpinfans.com/download/file.php?id=94508&mode=view",
+      "description": "Inzwischen wieder oben angekommen am hochplateau am Pointe Corbier, von dort geht's jetzt wieder auf den zentralen Mittelpunkt Ouillon, und dann wieder zurück nach La Toussoire",
+      "geo": {
+        "latitude": 45.23464722222222,
+        "longitude": 6.243361111111112,
+        "elevation_m": 2316,
+        "captured_at": "2026-01-15T13:51:22"
+      },
+      "placed": true,
+      "lift": {
+        "id": 625744877,
+        "name": "Mont Corbier",
+        "cat": "SB",
+        "dist": 3
+      },
+      "piste": {
+        "name": "Plan de la Guerre",
+        "diff": "novice",
+        "ptype": "downhill",
+        "dist": 3
+      },
+      "n": 63
+    },
+    {
       "url": "https://alpinfans.com/download/file.php?id=94504&mode=view",
       "description": "Die schwarze Grat Piste vom Pointe Corbier könnte etwas Schnee vertragen bei der südausrichtung, es sieht aber schlimmer aus als es ist man konnte gut fahren",
       "geo": {
@@ -1479,7 +1503,7 @@
         "ptype": "downhill",
         "dist": 4
       },
-      "n": 63
+      "n": 64
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=94505&mode=view",
@@ -1498,7 +1522,7 @@
         "ptype": "downhill",
         "dist": 12
       },
-      "n": 64
+      "n": 65
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=94506&mode=view",
@@ -1522,7 +1546,7 @@
         "ptype": "downhill",
         "dist": 1
       },
-      "n": 65
+      "n": 66
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=94507&mode=view",
@@ -1546,55 +1570,7 @@
         "ptype": "downhill",
         "dist": 3
       },
-      "n": 66
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=94508&mode=view",
-      "description": "Inzwischen wieder oben angekommen am hochplateau am Pointe Corbier, von dort geht's jetzt wieder auf den zentralen Mittelpunkt Ouillon, und dann wieder zurück nach La Toussoire",
-      "geo": {
-        "latitude": 45.23464722222222,
-        "longitude": 6.243361111111112,
-        "elevation_m": 2316,
-        "captured_at": "2026-01-15T13:51:22"
-      },
-      "placed": true,
-      "lift": {
-        "id": 625744877,
-        "name": "Mont Corbier",
-        "cat": "SB",
-        "dist": 3
-      },
-      "piste": {
-        "name": "Plan de la Guerre",
-        "diff": "novice",
-        "ptype": "downhill",
-        "dist": 3
-      },
       "n": 67
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=94513&mode=view",
-      "description": null,
-      "geo": {
-        "latitude": 45.23800555555556,
-        "longitude": 6.235747222222222,
-        "elevation_m": 2249,
-        "captured_at": "2026-01-15T14:51:00"
-      },
-      "placed": true,
-      "lift": {
-        "id": 789238905,
-        "name": "Nieblais 0",
-        "cat": "SL",
-        "dist": 2
-      },
-      "piste": {
-        "name": "E - Croix de Coin Cavour",
-        "diff": "",
-        "ptype": "hike",
-        "dist": 14
-      },
-      "n": 68
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=94514&mode=view",
@@ -1617,6 +1593,30 @@
         "diff": "",
         "ptype": "hike",
         "dist": 1
+      },
+      "n": 68
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=94513&mode=view",
+      "description": null,
+      "geo": {
+        "latitude": 45.23800555555556,
+        "longitude": 6.235747222222222,
+        "elevation_m": 2249,
+        "captured_at": "2026-01-15T14:51:00"
+      },
+      "placed": true,
+      "lift": {
+        "id": 789238905,
+        "name": "Nieblais 0",
+        "cat": "SL",
+        "dist": 2
+      },
+      "piste": {
+        "name": "E - Croix de Coin Cavour",
+        "diff": "",
+        "ptype": "hike",
+        "dist": 14
       },
       "n": 69
     },
@@ -1837,6 +1837,25 @@
       "n": 78
     },
     {
+      "url": "https://alpinfans.com/download/file.php?id=94563&mode=view",
+      "description": null,
+      "geo": {
+        "latitude": 45.26790277777778,
+        "longitude": 6.267769444444444,
+        "elevation_m": 1915,
+        "captured_at": "2026-01-15T16:27:33"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "Grand Truc",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 22
+      },
+      "n": 79
+    },
+    {
       "url": "https://alpinfans.com/download/file.php?id=94562&mode=view",
       "description": null,
       "geo": {
@@ -1857,25 +1876,6 @@
         "diff": "intermediate",
         "ptype": "downhill",
         "dist": 7
-      },
-      "n": 79
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=94563&mode=view",
-      "description": null,
-      "geo": {
-        "latitude": 45.26790277777778,
-        "longitude": 6.267769444444444,
-        "elevation_m": 1915,
-        "captured_at": "2026-01-15T16:27:33"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "Grand Truc",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 22
       },
       "n": 80
     },

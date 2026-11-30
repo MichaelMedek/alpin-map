@@ -204,30 +204,6 @@
       "n": 7
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=104988&mode=view",
-      "description": "Dass der 2er Sessel geschlossen wurde kann man ja noch nachvollziehen, da die Marmolada Gondelbahn ja doch ziemlich redundant ist, aber die Piste am Korb Lift zum Stausee wäre doch so wunderschön zu fahren in hoher Höhenlage wo der Schnee immer knapper wird, es ist doch unglaublich dass man sowas aufgibt!",
-      "geo": {
-        "latitude": 46.472661111111115,
-        "longitude": 11.86615,
-        "elevation_m": 2542.3,
-        "captured_at": "2026-03-02T10:07:52"
-      },
-      "placed": true,
-      "lift": {
-        "id": 151422774,
-        "name": "Funifor Arabba - Portavescovo",
-        "cat": "PB",
-        "dist": 89
-      },
-      "piste": {
-        "name": "",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 13
-      },
-      "n": 8
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=104989&mode=view",
       "description": "Die Rückseite der Funifor sieht so aus, als hätte man eine Erweiterung geplant direkt in Richtung Marmolada. Ist das Zufall dass die Station hinten so aussieht oder gab es mal wirklich solche Pläne?",
       "geo": {
@@ -249,26 +225,31 @@
         "ptype": "downhill",
         "dist": 5
       },
-      "n": 9
+      "n": 8
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=104991&mode=view",
-      "description": "Piste zur Mittelstation DMC um weiter zur Marmolada zu kommen. Wollen die die DMC wirklich ersatzlos streichen? Das wäre doch Schade um die schönen Pisten hier, wenn man nur noch das Funifor hat!",
+      "url": "https://alpinfans.com/download/file.php?id=104988&mode=view",
+      "description": "Dass der 2er Sessel geschlossen wurde kann man ja noch nachvollziehen, da die Marmolada Gondelbahn ja doch ziemlich redundant ist, aber die Piste am Korb Lift zum Stausee wäre doch so wunderschön zu fahren in hoher Höhenlage wo der Schnee immer knapper wird, es ist doch unglaublich dass man sowas aufgibt!",
       "geo": {
-        "latitude": 46.476711111111115,
-        "longitude": 11.87165,
-        "elevation_m": 2374,
-        "captured_at": "2026-03-02T10:09:17"
+        "latitude": 46.472661111111115,
+        "longitude": 11.86615,
+        "elevation_m": 2542.3,
+        "captured_at": "2026-03-02T10:07:52"
       },
       "placed": true,
-      "lift": null,
+      "lift": {
+        "id": 151422774,
+        "name": "Funifor Arabba - Portavescovo",
+        "cat": "PB",
+        "dist": 89
+      },
       "piste": {
-        "name": "Ornella",
+        "name": "",
         "diff": "intermediate",
         "ptype": "downhill",
-        "dist": 5
+        "dist": 13
       },
-      "n": 10
+      "n": 9
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=104992&mode=view",
@@ -291,6 +272,25 @@
         "diff": "intermediate",
         "ptype": "downhill",
         "dist": 29
+      },
+      "n": 10
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=104991&mode=view",
+      "description": "Piste zur Mittelstation DMC um weiter zur Marmolada zu kommen. Wollen die die DMC wirklich ersatzlos streichen? Das wäre doch Schade um die schönen Pisten hier, wenn man nur noch das Funifor hat!",
+      "geo": {
+        "latitude": 46.476711111111115,
+        "longitude": 11.87165,
+        "elevation_m": 2374,
+        "captured_at": "2026-03-02T10:09:17"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "Ornella",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 5
       },
       "n": 11
     },
@@ -525,30 +525,6 @@
       "n": 21
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=105009&mode=view",
-      "description": "Oben angekommen, der Schnee ist wieder sehr weich",
-      "geo": {
-        "latitude": 46.412638888888885,
-        "longitude": 12.044930555555556,
-        "elevation_m": 1514,
-        "captured_at": "2026-03-02T11:58:49"
-      },
-      "placed": true,
-      "lift": {
-        "id": 321290561,
-        "name": "Baby",
-        "cat": "SB",
-        "dist": 32
-      },
-      "piste": {
-        "name": "Campo Scuola Baby",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 12
-      },
-      "n": 22
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=105010&mode=view",
       "description": null,
       "geo": {
@@ -570,31 +546,31 @@
         "ptype": "downhill",
         "dist": 7
       },
-      "n": 23
+      "n": 22
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=105017&mode=view",
-      "description": "Auf dem Weg ins äußerste Teil des Skigebiets nach Pecol",
+      "url": "https://alpinfans.com/download/file.php?id=105009&mode=view",
+      "description": "Oben angekommen, der Schnee ist wieder sehr weich",
       "geo": {
-        "latitude": 46.37918888888889,
-        "longitude": 12.091975000000001,
-        "elevation_m": 1801.4,
-        "captured_at": "2026-03-02T12:23:14"
+        "latitude": 46.412638888888885,
+        "longitude": 12.044930555555556,
+        "elevation_m": 1514,
+        "captured_at": "2026-03-02T11:58:49"
       },
       "placed": true,
       "lift": {
-        "id": 49246974,
-        "name": "Casot di Pecol",
-        "cat": "SL",
-        "dist": 52
+        "id": 321290561,
+        "name": "Baby",
+        "cat": "SB",
+        "dist": 32
       },
       "piste": {
-        "name": "Raccordo Casot",
-        "diff": "intermediate",
+        "name": "Campo Scuola Baby",
+        "diff": "easy",
         "ptype": "downhill",
-        "dist": 3
+        "dist": 12
       },
-      "n": 24
+      "n": 23
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=105018&mode=view",
@@ -617,6 +593,30 @@
         "diff": "easy",
         "ptype": "downhill",
         "dist": 11
+      },
+      "n": 24
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=105017&mode=view",
+      "description": "Auf dem Weg ins äußerste Teil des Skigebiets nach Pecol",
+      "geo": {
+        "latitude": 46.37918888888889,
+        "longitude": 12.091975000000001,
+        "elevation_m": 1801.4,
+        "captured_at": "2026-03-02T12:23:14"
+      },
+      "placed": true,
+      "lift": {
+        "id": 49246974,
+        "name": "Casot di Pecol",
+        "cat": "SL",
+        "dist": 52
+      },
+      "piste": {
+        "name": "Raccordo Casot",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 3
       },
       "n": 25
     },
@@ -779,30 +779,6 @@
       "n": 32
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=105032&mode=view",
-      "description": "Schön zu fahrene breite Pisten am Fertazza Lift",
-      "geo": {
-        "latitude": 46.42518333333333,
-        "longitude": 12.047158333333334,
-        "elevation_m": 2051,
-        "captured_at": "2026-03-02T13:40:08"
-      },
-      "placed": true,
-      "lift": {
-        "id": 43117221,
-        "name": "Seggiovia Fertazza",
-        "cat": "SB",
-        "dist": 27
-      },
-      "piste": {
-        "name": "",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 30
-      },
-      "n": 33
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=105033&mode=view",
       "description": null,
       "geo": {
@@ -823,6 +799,30 @@
         "diff": "easy",
         "ptype": "downhill",
         "dist": 1
+      },
+      "n": 33
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=105032&mode=view",
+      "description": "Schön zu fahrene breite Pisten am Fertazza Lift",
+      "geo": {
+        "latitude": 46.42518333333333,
+        "longitude": 12.047158333333334,
+        "elevation_m": 2051,
+        "captured_at": "2026-03-02T13:40:08"
+      },
+      "placed": true,
+      "lift": {
+        "id": 43117221,
+        "name": "Seggiovia Fertazza",
+        "cat": "SB",
+        "dist": 27
+      },
+      "piste": {
+        "name": "",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 30
       },
       "n": 34
     },
@@ -1081,25 +1081,6 @@
       "n": 45
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=105070&mode=view",
-      "description": "Leider die Piste hier komplett im Nebel und auch schon etwas zerfahren",
-      "geo": {
-        "latitude": 46.52334722222222,
-        "longitude": 12.014102777777778,
-        "elevation_m": 2254,
-        "captured_at": "2026-03-02T16:03:51"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "Lagazuoi",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 4
-      },
-      "n": 46
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=105071&mode=view",
       "description": null,
       "geo": {
@@ -1115,6 +1096,25 @@
         "diff": "intermediate",
         "ptype": "downhill",
         "dist": 5
+      },
+      "n": 46
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=105070&mode=view",
+      "description": "Leider die Piste hier komplett im Nebel und auch schon etwas zerfahren",
+      "geo": {
+        "latitude": 46.52334722222222,
+        "longitude": 12.014102777777778,
+        "elevation_m": 2254,
+        "captured_at": "2026-03-02T16:03:51"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "Lagazuoi",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 4
       },
       "n": 47
     },
@@ -1143,25 +1143,6 @@
       "n": 48
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=105083&mode=view",
-      "description": null,
-      "geo": {
-        "latitude": 46.551763888888885,
-        "longitude": 11.995016666666666,
-        "elevation_m": 2144,
-        "captured_at": "2026-03-02T16:19:10"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "Armentarola",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 0
-      },
-      "n": 49
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=105084&mode=view",
       "description": "Oben ist die Abfahrt noch im Nebel gelegen, aber unten heraus kommen die spektakulären Felsen gut zur Geltung!",
       "geo": {
@@ -1178,16 +1159,16 @@
         "ptype": "downhill",
         "dist": 5
       },
-      "n": 50
+      "n": 49
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=105085&mode=view",
+      "url": "https://alpinfans.com/download/file.php?id=105083&mode=view",
       "description": null,
       "geo": {
-        "latitude": 46.55217222222222,
-        "longitude": 11.998824999999998,
-        "elevation_m": 2048,
-        "captured_at": "2026-03-02T16:20:16"
+        "latitude": 46.551763888888885,
+        "longitude": 11.995016666666666,
+        "elevation_m": 2144,
+        "captured_at": "2026-03-02T16:19:10"
       },
       "placed": true,
       "lift": null,
@@ -1195,9 +1176,9 @@
         "name": "Armentarola",
         "diff": "intermediate",
         "ptype": "downhill",
-        "dist": 6
+        "dist": 0
       },
-      "n": 51
+      "n": 50
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=105086&mode=view",
@@ -1215,6 +1196,25 @@
         "diff": "intermediate",
         "ptype": "downhill",
         "dist": 2
+      },
+      "n": 51
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=105085&mode=view",
+      "description": null,
+      "geo": {
+        "latitude": 46.55217222222222,
+        "longitude": 11.998824999999998,
+        "elevation_m": 2048,
+        "captured_at": "2026-03-02T16:20:16"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "Armentarola",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 6
       },
       "n": 52
     },

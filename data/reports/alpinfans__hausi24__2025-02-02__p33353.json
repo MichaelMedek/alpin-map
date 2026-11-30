@@ -113,25 +113,6 @@
       "n": 3
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=53864&mode=view",
-      "description": "Weitläufiger Gletscher und Schnee richtig schön griffig, perfekt!",
-      "geo": {
-        "latitude": 46.323325000000004,
-        "longitude": 7.223427777777778,
-        "elevation_m": 2805.43,
-        "captured_at": "2025-02-02T09:20:15"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "Combe d'Audon",
-        "diff": "advanced",
-        "ptype": "downhill",
-        "dist": 28
-      },
-      "n": 4
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=53866&mode=view",
       "description": null,
       "geo": {
@@ -148,16 +129,16 @@
         "ptype": "downhill",
         "dist": 19
       },
-      "n": 5
+      "n": 4
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=53867&mode=view",
-      "description": "Rückblick aufs Gletscher Platteau, optisch wunderschön!",
+      "url": "https://alpinfans.com/download/file.php?id=53864&mode=view",
+      "description": "Weitläufiger Gletscher und Schnee richtig schön griffig, perfekt!",
       "geo": {
-        "latitude": 46.32674444444445,
-        "longitude": 7.230816666666667,
-        "elevation_m": 2779.87,
-        "captured_at": "2025-02-02T09:23:21"
+        "latitude": 46.323325000000004,
+        "longitude": 7.223427777777778,
+        "elevation_m": 2805.43,
+        "captured_at": "2025-02-02T09:20:15"
       },
       "placed": true,
       "lift": null,
@@ -165,9 +146,9 @@
         "name": "Combe d'Audon",
         "diff": "advanced",
         "ptype": "downhill",
-        "dist": 3
+        "dist": 28
       },
-      "n": 6
+      "n": 5
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=53868&mode=view",
@@ -185,6 +166,25 @@
         "diff": "advanced",
         "ptype": "downhill",
         "dist": 5
+      },
+      "n": 6
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=53867&mode=view",
+      "description": "Rückblick aufs Gletscher Platteau, optisch wunderschön!",
+      "geo": {
+        "latitude": 46.32674444444445,
+        "longitude": 7.230816666666667,
+        "elevation_m": 2779.87,
+        "captured_at": "2025-02-02T09:23:21"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "Combe d'Audon",
+        "diff": "advanced",
+        "ptype": "downhill",
+        "dist": 3
       },
       "n": 7
     },
@@ -323,30 +323,6 @@
       "n": 13
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=53891&mode=view",
-      "description": "Pisten am zweiten langen Schlepplift",
-      "geo": {
-        "latitude": 46.316377777777774,
-        "longitude": 7.229694444444444,
-        "elevation_m": 2745.96,
-        "captured_at": "2025-02-02T10:06:50"
-      },
-      "placed": true,
-      "lift": {
-        "id": 24244651,
-        "name": "Tsanfleuron",
-        "cat": "SL",
-        "dist": 80
-      },
-      "piste": {
-        "name": "Dôme - Tsanfleuron",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 1
-      },
-      "n": 14
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=53892&mode=view",
       "description": "Super schön zu fahren mit Blick ins Wallis. Auch hier könnte gut eine Seilbahn aus Richtung Wallis hoch kommen!",
       "geo": {
@@ -368,7 +344,7 @@
         "ptype": "downhill",
         "dist": 28
       },
-      "n": 15
+      "n": 14
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=53893&mode=view",
@@ -378,6 +354,30 @@
         "longitude": 7.229694444444444,
         "elevation_m": 2745.96,
         "captured_at": "2025-02-02T10:06:42"
+      },
+      "placed": true,
+      "lift": {
+        "id": 24244651,
+        "name": "Tsanfleuron",
+        "cat": "SL",
+        "dist": 80
+      },
+      "piste": {
+        "name": "Dôme - Tsanfleuron",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 1
+      },
+      "n": 15
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=53891&mode=view",
+      "description": "Pisten am zweiten langen Schlepplift",
+      "geo": {
+        "latitude": 46.316377777777774,
+        "longitude": 7.229694444444444,
+        "elevation_m": 2745.96,
+        "captured_at": "2025-02-02T10:06:50"
       },
       "placed": true,
       "lift": {

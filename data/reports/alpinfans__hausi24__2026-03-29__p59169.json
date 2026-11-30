@@ -108,30 +108,6 @@
       "n": 3
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=111646&mode=view",
-      "description": "In Avoriaz wird's langsam sonniger!",
-      "geo": {
-        "latitude": 46.19761666666666,
-        "longitude": 6.743763888888889,
-        "elevation_m": 1742,
-        "captured_at": "2026-03-29T10:20:29"
-      },
-      "placed": true,
-      "lift": {
-        "id": 24916420,
-        "name": "Séraussaix",
-        "cat": "SB",
-        "dist": 2
-      },
-      "piste": {
-        "name": "Serraussaix",
-        "diff": "novice",
-        "ptype": "downhill",
-        "dist": 63
-      },
-      "n": 4
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=111647&mode=view",
       "description": null,
       "geo": {
@@ -152,6 +128,30 @@
         "diff": "easy",
         "ptype": "downhill",
         "dist": 6
+      },
+      "n": 4
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=111646&mode=view",
+      "description": "In Avoriaz wird's langsam sonniger!",
+      "geo": {
+        "latitude": 46.19761666666666,
+        "longitude": 6.743763888888889,
+        "elevation_m": 1742,
+        "captured_at": "2026-03-29T10:20:29"
+      },
+      "placed": true,
+      "lift": {
+        "id": 24916420,
+        "name": "Séraussaix",
+        "cat": "SB",
+        "dist": 2
+      },
+      "piste": {
+        "name": "Serraussaix",
+        "diff": "novice",
+        "ptype": "downhill",
+        "dist": 63
       },
       "n": 5
     },
@@ -300,30 +300,6 @@
       "n": 11
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=111663&mode=view",
-      "description": "Pralle Sonne am Mont Cherry und nichts los!",
-      "geo": {
-        "latitude": 46.16641666666666,
-        "longitude": 6.652394444444445,
-        "elevation_m": 1731,
-        "captured_at": "2026-03-29T11:55:33"
-      },
-      "placed": true,
-      "lift": {
-        "id": 49511439,
-        "name": "La Pointe",
-        "cat": "SB",
-        "dist": 2
-      },
-      "piste": {
-        "name": "Stade de la Pointe",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 2
-      },
-      "n": 12
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=111664&mode=view",
       "description": null,
       "geo": {
@@ -345,31 +321,31 @@
         "ptype": "downhill",
         "dist": 3
       },
-      "n": 13
+      "n": 12
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=111666&mode=view",
-      "description": null,
+      "url": "https://alpinfans.com/download/file.php?id=111663&mode=view",
+      "description": "Pralle Sonne am Mont Cherry und nichts los!",
       "geo": {
-        "latitude": 46.16848888888889,
-        "longitude": 6.648888888888888,
-        "elevation_m": 1861,
-        "captured_at": "2026-03-29T12:13:12"
+        "latitude": 46.16641666666666,
+        "longitude": 6.652394444444445,
+        "elevation_m": 1731,
+        "captured_at": "2026-03-29T11:55:33"
       },
       "placed": true,
       "lift": {
-        "id": 1582367206,
-        "name": "Pointe Chery Express",
+        "id": 49511439,
+        "name": "La Pointe",
         "cat": "SB",
-        "dist": 21
+        "dist": 2
       },
       "piste": {
-        "name": "Chamois",
+        "name": "Stade de la Pointe",
         "diff": "intermediate",
         "ptype": "downhill",
-        "dist": 12
+        "dist": 2
       },
-      "n": 14
+      "n": 13
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=111667&mode=view",
@@ -393,26 +369,31 @@
         "ptype": "downhill",
         "dist": 3
       },
-      "n": 15
+      "n": 14
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=111668&mode=view",
-      "description": "Nostalgische 2er Sessel mit toller Piste! Dafür reichlich unbequem der Lift leider.",
+      "url": "https://alpinfans.com/download/file.php?id=111666&mode=view",
+      "description": null,
       "geo": {
-        "latitude": 46.17013055555555,
-        "longitude": 6.663783333333334,
-        "elevation_m": 1527,
-        "captured_at": "2026-03-29T12:24:23"
+        "latitude": 46.16848888888889,
+        "longitude": 6.648888888888888,
+        "elevation_m": 1861,
+        "captured_at": "2026-03-29T12:13:12"
       },
       "placed": true,
-      "lift": null,
+      "lift": {
+        "id": 1582367206,
+        "name": "Pointe Chery Express",
+        "cat": "SB",
+        "dist": 21
+      },
       "piste": {
-        "name": "Lièvre",
+        "name": "Chamois",
         "diff": "intermediate",
         "ptype": "downhill",
-        "dist": 5
+        "dist": 12
       },
-      "n": 16
+      "n": 15
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=111669&mode=view",
@@ -435,6 +416,25 @@
         "diff": "easy",
         "ptype": "downhill",
         "dist": 2
+      },
+      "n": 16
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=111668&mode=view",
+      "description": "Nostalgische 2er Sessel mit toller Piste! Dafür reichlich unbequem der Lift leider.",
+      "geo": {
+        "latitude": 46.17013055555555,
+        "longitude": 6.663783333333334,
+        "elevation_m": 1527,
+        "captured_at": "2026-03-29T12:24:23"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "Lièvre",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 5
       },
       "n": 17
     },

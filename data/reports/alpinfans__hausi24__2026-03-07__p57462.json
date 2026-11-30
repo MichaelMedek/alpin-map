@@ -113,30 +113,6 @@
       "n": 3
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=106130&mode=view",
-      "description": "Bergfahrt mit Blick auf den modernen 6er Sessellift im Skigebiet das ist wichtig eine moderne bequeme Sesselbahn als Beschäftigungsanlage zu haben!",
-      "geo": {
-        "latitude": 46.300124999999994,
-        "longitude": 5.950644444444444,
-        "elevation_m": 1261,
-        "captured_at": "2026-03-07T08:54:34"
-      },
-      "placed": true,
-      "lift": {
-        "id": 19091762,
-        "name": "Catheline",
-        "cat": "EUB",
-        "dist": 1
-      },
-      "piste": {
-        "name": "Rodhos",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 23
-      },
-      "n": 4
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=106131&mode=view",
       "description": null,
       "geo": {
@@ -157,6 +133,30 @@
         "diff": "novice",
         "ptype": "downhill",
         "dist": 13
+      },
+      "n": 4
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=106130&mode=view",
+      "description": "Bergfahrt mit Blick auf den modernen 6er Sessellift im Skigebiet das ist wichtig eine moderne bequeme Sesselbahn als Beschäftigungsanlage zu haben!",
+      "geo": {
+        "latitude": 46.300124999999994,
+        "longitude": 5.950644444444444,
+        "elevation_m": 1261,
+        "captured_at": "2026-03-07T08:54:34"
+      },
+      "placed": true,
+      "lift": {
+        "id": 19091762,
+        "name": "Catheline",
+        "cat": "EUB",
+        "dist": 1
+      },
+      "piste": {
+        "name": "Rodhos",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 23
       },
       "n": 5
     },
@@ -324,6 +324,25 @@
       "n": 12
     },
     {
+      "url": "https://alpinfans.com/download/file.php?id=106166&mode=view",
+      "description": "Hier ist der Schnee schon weicher, aber da nicht so viele los ist alles super zu fahren!",
+      "geo": {
+        "latitude": 46.29081111111111,
+        "longitude": 5.972316666666667,
+        "elevation_m": 1496,
+        "captured_at": "2026-03-07T09:45:24"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "Prés",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 1
+      },
+      "n": 13
+    },
+    {
       "url": "https://alpinfans.com/download/file.php?id=106165&mode=view",
       "description": "Abfahrt auf der Südseite in Richtung Genfer See",
       "geo": {
@@ -344,25 +363,6 @@
         "diff": "easy",
         "ptype": "downhill",
         "dist": 13
-      },
-      "n": 13
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=106166&mode=view",
-      "description": "Hier ist der Schnee schon weicher, aber da nicht so viele los ist alles super zu fahren!",
-      "geo": {
-        "latitude": 46.29081111111111,
-        "longitude": 5.972316666666667,
-        "elevation_m": 1496,
-        "captured_at": "2026-03-07T09:45:24"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "Prés",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 1
       },
       "n": 14
     },
@@ -439,25 +439,6 @@
       "n": 17
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=106209&mode=view",
-      "description": "Es gibt sogar einigermaßen genug Schnee um auch ein bisschen off piste zu gehen",
-      "geo": {
-        "latitude": 46.290163888888884,
-        "longitude": 5.968405555555556,
-        "elevation_m": 1575,
-        "captured_at": "2026-03-07T10:06:47"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "Prés",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 69
-      },
-      "n": 18
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=106210&mode=view",
       "description": null,
       "geo": {
@@ -473,6 +454,25 @@
         "diff": "easy",
         "ptype": "downhill",
         "dist": 73
+      },
+      "n": 18
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=106209&mode=view",
+      "description": "Es gibt sogar einigermaßen genug Schnee um auch ein bisschen off piste zu gehen",
+      "geo": {
+        "latitude": 46.290163888888884,
+        "longitude": 5.968405555555556,
+        "elevation_m": 1575,
+        "captured_at": "2026-03-07T10:06:47"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "Prés",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 69
       },
       "n": 19
     },
@@ -539,30 +539,6 @@
       "n": 22
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=106228&mode=view",
-      "description": "Und dann gibt es noch einen gemütlichen Schlepplift der durch den Wald führt hier",
-      "geo": {
-        "latitude": 46.301713888888884,
-        "longitude": 5.9534722222222225,
-        "elevation_m": 1268,
-        "captured_at": "2026-03-07T11:05:36"
-      },
-      "placed": true,
-      "lift": {
-        "id": 19104418,
-        "name": "Babette",
-        "cat": "SL",
-        "dist": 6
-      },
-      "piste": {
-        "name": "Lys",
-        "diff": "novice",
-        "ptype": "downhill",
-        "dist": 21
-      },
-      "n": 23
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=106229&mode=view",
       "description": null,
       "geo": {
@@ -583,6 +559,30 @@
         "diff": "novice",
         "ptype": "downhill",
         "dist": 13
+      },
+      "n": 23
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=106228&mode=view",
+      "description": "Und dann gibt es noch einen gemütlichen Schlepplift der durch den Wald führt hier",
+      "geo": {
+        "latitude": 46.301713888888884,
+        "longitude": 5.9534722222222225,
+        "elevation_m": 1268,
+        "captured_at": "2026-03-07T11:05:36"
+      },
+      "placed": true,
+      "lift": {
+        "id": 19104418,
+        "name": "Babette",
+        "cat": "SL",
+        "dist": 6
+      },
+      "piste": {
+        "name": "Lys",
+        "diff": "novice",
+        "ptype": "downhill",
+        "dist": 21
       },
       "n": 24
     },
@@ -740,30 +740,6 @@
       "n": 31
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=106273&mode=view",
-      "description": "An der Kombination gibt's noch eine direkte Off Piste Variante, auch super schön zu fahren am Mittag nachdem es aufgefirnt hat!",
-      "geo": {
-        "latitude": 46.28879722222222,
-        "longitude": 5.9735555555555555,
-        "elevation_m": 1545,
-        "captured_at": "2026-03-07T12:33:13"
-      },
-      "placed": true,
-      "lift": {
-        "id": 670189399,
-        "name": "Bergers",
-        "cat": "EUB",
-        "dist": 24
-      },
-      "piste": {
-        "name": "Clarines haut",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 137
-      },
-      "n": 32
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=106274&mode=view",
       "description": null,
       "geo": {
@@ -784,6 +760,30 @@
         "diff": "intermediate",
         "ptype": "downhill",
         "dist": 141
+      },
+      "n": 32
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=106273&mode=view",
+      "description": "An der Kombination gibt's noch eine direkte Off Piste Variante, auch super schön zu fahren am Mittag nachdem es aufgefirnt hat!",
+      "geo": {
+        "latitude": 46.28879722222222,
+        "longitude": 5.9735555555555555,
+        "elevation_m": 1545,
+        "captured_at": "2026-03-07T12:33:13"
+      },
+      "placed": true,
+      "lift": {
+        "id": 670189399,
+        "name": "Bergers",
+        "cat": "EUB",
+        "dist": 24
+      },
+      "piste": {
+        "name": "Clarines haut",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 137
       },
       "n": 33
     },

@@ -204,30 +204,6 @@
       "n": 7
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=88819&mode=view",
-      "description": "Galzig",
-      "geo": {
-        "latitude": 47.1338,
-        "longitude": 10.22616111111111,
-        "elevation_m": 2229.4,
-        "captured_at": "2025-12-26T08:58:48"
-      },
-      "placed": true,
-      "lift": {
-        "id": 29710452,
-        "name": "Zammermoosbahn",
-        "cat": "SB",
-        "dist": 70
-      },
-      "piste": {
-        "name": "Schwarze Wand",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 5
-      },
-      "n": 8
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=88820&mode=view",
       "description": null,
       "geo": {
@@ -249,7 +225,50 @@
         "ptype": "downhill",
         "dist": 13
       },
+      "n": 8
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=88819&mode=view",
+      "description": "Galzig",
+      "geo": {
+        "latitude": 47.1338,
+        "longitude": 10.22616111111111,
+        "elevation_m": 2229.4,
+        "captured_at": "2025-12-26T08:58:48"
+      },
+      "placed": true,
+      "lift": {
+        "id": 29710452,
+        "name": "Zammermoosbahn",
+        "cat": "SB",
+        "dist": 70
+      },
+      "piste": {
+        "name": "Schwarze Wand",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 5
+      },
       "n": 9
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=88822&mode=view",
+      "description": null,
+      "geo": {
+        "latitude": 47.12895833333334,
+        "longitude": 10.227758333333334,
+        "elevation_m": 2133.5,
+        "captured_at": "2025-12-26T09:00:10"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "St. Christoph",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 5
+      },
+      "n": 10
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=88821&mode=view",
@@ -272,25 +291,6 @@
         "diff": "easy",
         "ptype": "downhill",
         "dist": 9
-      },
-      "n": 10
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=88822&mode=view",
-      "description": null,
-      "geo": {
-        "latitude": 47.12895833333334,
-        "longitude": 10.227758333333334,
-        "elevation_m": 2133.5,
-        "captured_at": "2025-12-26T09:00:10"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "St. Christoph",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 5
       },
       "n": 11
     },
@@ -578,30 +578,6 @@
       "n": 23
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=88866&mode=view",
-      "description": "Einfach schön positiv trashig hier oben am Valluga Grat! Das waren noch Zeiten als man einfach an die schönsten Stellen Seilbahnen bauen durfte!",
-      "geo": {
-        "latitude": 47.15481944444444,
-        "longitude": 10.213208333333332,
-        "elevation_m": 2689,
-        "captured_at": "2025-12-26T11:43:30"
-      },
-      "placed": true,
-      "lift": {
-        "id": 29710812,
-        "name": "Vallugabahn I",
-        "cat": "PB",
-        "dist": 12
-      },
-      "piste": {
-        "name": "",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 2
-      },
-      "n": 24
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=88867&mode=view",
       "description": null,
       "geo": {
@@ -623,7 +599,7 @@
         "ptype": "downhill",
         "dist": 4
       },
-      "n": 25
+      "n": 24
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=88868&mode=view",
@@ -633,6 +609,30 @@
         "longitude": 10.213208333333332,
         "elevation_m": 2689,
         "captured_at": "2025-12-26T11:43:22"
+      },
+      "placed": true,
+      "lift": {
+        "id": 29710812,
+        "name": "Vallugabahn I",
+        "cat": "PB",
+        "dist": 12
+      },
+      "piste": {
+        "name": "",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 2
+      },
+      "n": 25
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=88866&mode=view",
+      "description": "Einfach schön positiv trashig hier oben am Valluga Grat! Das waren noch Zeiten als man einfach an die schönsten Stellen Seilbahnen bauen durfte!",
+      "geo": {
+        "latitude": 47.15481944444444,
+        "longitude": 10.213208333333332,
+        "elevation_m": 2689,
+        "captured_at": "2025-12-26T11:43:30"
       },
       "placed": true,
       "lift": {
@@ -922,30 +922,6 @@
       "n": 39
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=88887&mode=view",
-      "description": "Schön ist es oben bei der Albonabahn 2, leider ist der obere Sessellift in der Sonne geschlossen wegen Schneemangel",
-      "geo": {
-        "latitude": 47.119841666666666,
-        "longitude": 10.174377777777778,
-        "elevation_m": 2355,
-        "captured_at": "2025-12-26T12:35:40"
-      },
-      "placed": true,
-      "lift": {
-        "id": 458106194,
-        "name": "Albonabahn II",
-        "cat": "EUB",
-        "dist": 51
-      },
-      "piste": {
-        "name": "Seelehang",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 5
-      },
-      "n": 40
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=88888&mode=view",
       "description": null,
       "geo": {
@@ -966,6 +942,30 @@
         "diff": "freeride",
         "ptype": "downhill",
         "dist": 4
+      },
+      "n": 40
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=88887&mode=view",
+      "description": "Schön ist es oben bei der Albonabahn 2, leider ist der obere Sessellift in der Sonne geschlossen wegen Schneemangel",
+      "geo": {
+        "latitude": 47.119841666666666,
+        "longitude": 10.174377777777778,
+        "elevation_m": 2355,
+        "captured_at": "2025-12-26T12:35:40"
+      },
+      "placed": true,
+      "lift": {
+        "id": 458106194,
+        "name": "Albonabahn II",
+        "cat": "EUB",
+        "dist": 51
+      },
+      "piste": {
+        "name": "Seelehang",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 5
       },
       "n": 41
     },
@@ -1133,30 +1133,6 @@
       "n": 48
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=88959&mode=view",
-      "description": "Da ich vorher fertig war als gedacht, bin ich noch weiter nach Lech gefahren mit dem Bus. Hier oben am Kriegerhorn. Und übrigens, ich habe bei der schlegelkopfbahn den Mitarbeiter gefragt warum diese nicht ersetzt wird, er meinte Probleme macht das hochwasser überschwemmungsgebiet, indem man nicht so einfach neu bauen kann...",
-      "geo": {
-        "latitude": 47.21495,
-        "longitude": 10.117308333333334,
-        "elevation_m": 2180,
-        "captured_at": "2025-12-26T14:18:14"
-      },
-      "placed": true,
-      "lift": {
-        "id": 46732267,
-        "name": "Kriegerhornbahn",
-        "cat": "SB",
-        "dist": 27
-      },
-      "piste": {
-        "name": "Skiroute - Südhang",
-        "diff": "advanced",
-        "ptype": "downhill",
-        "dist": 40
-      },
-      "n": 49
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=88960&mode=view",
       "description": "Die Skiroute ist geöffnet, allerdings mit sehr schwacher schneedecke, trotzdem ok zu fahren mit guten Kanten",
       "geo": {
@@ -1178,31 +1154,31 @@
         "ptype": "downhill",
         "dist": 2
       },
-      "n": 50
+      "n": 49
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=88961&mode=view",
-      "description": null,
+      "url": "https://alpinfans.com/download/file.php?id=88959&mode=view",
+      "description": "Da ich vorher fertig war als gedacht, bin ich noch weiter nach Lech gefahren mit dem Bus. Hier oben am Kriegerhorn. Und übrigens, ich habe bei der schlegelkopfbahn den Mitarbeiter gefragt warum diese nicht ersetzt wird, er meinte Probleme macht das hochwasser überschwemmungsgebiet, indem man nicht so einfach neu bauen kann...",
       "geo": {
-        "latitude": 47.21554444444445,
-        "longitude": 10.117452777777778,
-        "elevation_m": 2129,
-        "captured_at": "2025-12-26T14:20:11"
+        "latitude": 47.21495,
+        "longitude": 10.117308333333334,
+        "elevation_m": 2180,
+        "captured_at": "2025-12-26T14:18:14"
       },
       "placed": true,
       "lift": {
         "id": 46732267,
         "name": "Kriegerhornbahn",
         "cat": "SB",
-        "dist": 86
+        "dist": 27
       },
       "piste": {
-        "name": "Skiroute - Osthang",
+        "name": "Skiroute - Südhang",
         "diff": "advanced",
         "ptype": "downhill",
-        "dist": 32
+        "dist": 40
       },
-      "n": 51
+      "n": 50
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=88962&mode=view",
@@ -1225,6 +1201,30 @@
         "diff": "advanced",
         "ptype": "downhill",
         "dist": 14
+      },
+      "n": 51
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=88961&mode=view",
+      "description": null,
+      "geo": {
+        "latitude": 47.21554444444445,
+        "longitude": 10.117452777777778,
+        "elevation_m": 2129,
+        "captured_at": "2025-12-26T14:20:11"
+      },
+      "placed": true,
+      "lift": {
+        "id": 46732267,
+        "name": "Kriegerhornbahn",
+        "cat": "SB",
+        "dist": 86
+      },
+      "piste": {
+        "name": "Skiroute - Osthang",
+        "diff": "advanced",
+        "ptype": "downhill",
+        "dist": 32
       },
       "n": 52
     },

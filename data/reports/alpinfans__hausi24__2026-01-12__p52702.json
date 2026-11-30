@@ -16,30 +16,6 @@
   "placed_count": 53,
   "photos": [
     {
-      "url": "https://alpinfans.com/download/file.php?id=93489&mode=view",
-      "description": "Talstation",
-      "geo": {
-        "latitude": 44.93327222222222,
-        "longitude": 6.587425,
-        "elevation_m": 1417.9,
-        "captured_at": "2026-01-12T08:47:19"
-      },
-      "placed": true,
-      "lift": {
-        "id": 220111918,
-        "name": "TCD10 Ratier",
-        "cat": "EUB",
-        "dist": 38
-      },
-      "piste": {
-        "name": "Briance",
-        "diff": "novice",
-        "ptype": "downhill",
-        "dist": 15
-      },
-      "n": 0
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=93490&mode=view",
       "description": "Kostenloses Parkhaus etwa 500 m von der Talstation",
       "geo": {
@@ -60,6 +36,30 @@
         "diff": "",
         "ptype": "ice_skate",
         "dist": 51
+      },
+      "n": 0
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=93489&mode=view",
+      "description": "Talstation",
+      "geo": {
+        "latitude": 44.93327222222222,
+        "longitude": 6.587425,
+        "elevation_m": 1417.9,
+        "captured_at": "2026-01-12T08:47:19"
+      },
+      "placed": true,
+      "lift": {
+        "id": 220111918,
+        "name": "TCD10 Ratier",
+        "cat": "EUB",
+        "dist": 38
+      },
+      "piste": {
+        "name": "Briance",
+        "diff": "novice",
+        "ptype": "downhill",
+        "dist": 15
       },
       "n": 1
     },
@@ -136,30 +136,6 @@
       "n": 4
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=93494&mode=view",
-      "description": null,
-      "geo": {
-        "latitude": 44.91052777777777,
-        "longitude": 6.550319444444444,
-        "elevation_m": 2533,
-        "captured_at": "2026-01-12T09:23:42"
-      },
-      "placed": true,
-      "lift": {
-        "id": 53028298,
-        "name": "Serre Chevalier",
-        "cat": "PB",
-        "dist": 44
-      },
-      "piste": {
-        "name": "Vallons",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 2
-      },
-      "n": 5
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=93495&mode=view",
       "description": null,
       "geo": {
@@ -181,31 +157,31 @@
         "ptype": "downhill",
         "dist": 4
       },
-      "n": 6
+      "n": 5
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=93496&mode=view",
-      "description": "Blick zum schönen Gipfel mit dem Schlepplift Eychauda, der leider geschlossen ist, wahrscheinlich fehlt der Schnee? Schade dass man an diesem Gipfel auf über 2600 Metern nicht investiert in Beschneiung und einen modernen Lift",
+      "url": "https://alpinfans.com/download/file.php?id=93494&mode=view",
+      "description": null,
       "geo": {
-        "latitude": 44.91010833333333,
-        "longitude": 6.550458333333333,
-        "elevation_m": 2528,
-        "captured_at": "2026-01-12T09:24:46"
+        "latitude": 44.91052777777777,
+        "longitude": 6.550319444444444,
+        "elevation_m": 2533,
+        "captured_at": "2026-01-12T09:23:42"
       },
       "placed": true,
       "lift": {
         "id": 53028298,
         "name": "Serre Chevalier",
         "cat": "PB",
-        "dist": 92
+        "dist": 44
       },
       "piste": {
         "name": "Vallons",
         "diff": "easy",
         "ptype": "downhill",
-        "dist": 0
+        "dist": 2
       },
-      "n": 7
+      "n": 6
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=93497&mode=view",
@@ -228,6 +204,30 @@
         "diff": "easy",
         "ptype": "downhill",
         "dist": 2
+      },
+      "n": 7
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=93496&mode=view",
+      "description": "Blick zum schönen Gipfel mit dem Schlepplift Eychauda, der leider geschlossen ist, wahrscheinlich fehlt der Schnee? Schade dass man an diesem Gipfel auf über 2600 Metern nicht investiert in Beschneiung und einen modernen Lift",
+      "geo": {
+        "latitude": 44.91010833333333,
+        "longitude": 6.550458333333333,
+        "elevation_m": 2528,
+        "captured_at": "2026-01-12T09:24:46"
+      },
+      "placed": true,
+      "lift": {
+        "id": 53028298,
+        "name": "Serre Chevalier",
+        "cat": "PB",
+        "dist": 92
+      },
+      "piste": {
+        "name": "Vallons",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 0
       },
       "n": 8
     },
@@ -304,30 +304,6 @@
       "n": 11
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=93501&mode=view",
-      "description": "Die Piste von der Bergstation herab ist richtig gut zu fahren und macht Spaß!",
-      "geo": {
-        "latitude": 44.90038888888889,
-        "longitude": 6.594044444444444,
-        "elevation_m": 2231,
-        "captured_at": "2026-01-12T09:56:19"
-      },
-      "placed": true,
-      "lift": {
-        "id": 22797806,
-        "name": "Prorel 2",
-        "cat": "EUB",
-        "dist": 48
-      },
-      "piste": {
-        "name": "Grande Gargouille",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 2
-      },
-      "n": 12
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=93502&mode=view",
       "description": null,
       "geo": {
@@ -348,6 +324,30 @@
         "diff": "intermediate",
         "ptype": "downhill",
         "dist": 1
+      },
+      "n": 12
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=93501&mode=view",
+      "description": "Die Piste von der Bergstation herab ist richtig gut zu fahren und macht Spaß!",
+      "geo": {
+        "latitude": 44.90038888888889,
+        "longitude": 6.594044444444444,
+        "elevation_m": 2231,
+        "captured_at": "2026-01-12T09:56:19"
+      },
+      "placed": true,
+      "lift": {
+        "id": 22797806,
+        "name": "Prorel 2",
+        "cat": "EUB",
+        "dist": 48
+      },
+      "piste": {
+        "name": "Grande Gargouille",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 2
       },
       "n": 13
     },
@@ -472,25 +472,6 @@
       "n": 18
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=93518&mode=view",
-      "description": null,
-      "geo": {
-        "latitude": 44.91515555555556,
-        "longitude": 6.525511111111111,
-        "elevation_m": 2520,
-        "captured_at": "2026-01-12T11:09:45"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "Sellettes",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 9
-      },
-      "n": 19
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=93519&mode=view",
       "description": "Geschlossener Gipfellift vom Clot Gauthier Sessellift",
       "geo": {
@@ -511,6 +492,25 @@
         "diff": "easy",
         "ptype": "downhill",
         "dist": 1
+      },
+      "n": 19
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=93518&mode=view",
+      "description": null,
+      "geo": {
+        "latitude": 44.91515555555556,
+        "longitude": 6.525511111111111,
+        "elevation_m": 2520,
+        "captured_at": "2026-01-12T11:09:45"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "Sellettes",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 9
       },
       "n": 20
     },
@@ -654,192 +654,6 @@
       "n": 26
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=93562&mode=view",
-      "description": "Und auf ins Freeride Abenteuer! Meine neuen Ski sind dafür auch gemacht :D",
-      "geo": {
-        "latitude": 44.93729166666667,
-        "longitude": 6.493080555555555,
-        "elevation_m": 2748,
-        "captured_at": "2026-01-12T12:48:57"
-      },
-      "placed": true,
-      "lift": {
-        "id": 19652498,
-        "name": "Yret",
-        "cat": "SB",
-        "dist": 15
-      },
-      "piste": {
-        "name": "Col du vent",
-        "diff": "advanced",
-        "ptype": "downhill",
-        "dist": 44
-      },
-      "n": 27
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=93563&mode=view",
-      "description": "Einige sind heute auch schon runter",
-      "geo": {
-        "latitude": 44.937063888888886,
-        "longitude": 6.492405555555556,
-        "elevation_m": 2769,
-        "captured_at": "2026-01-12T12:47:49"
-      },
-      "placed": true,
-      "lift": {
-        "id": 19652498,
-        "name": "Yret",
-        "cat": "SB",
-        "dist": 24
-      },
-      "piste": {
-        "name": "Col du vent",
-        "diff": "advanced",
-        "ptype": "downhill",
-        "dist": 32
-      },
-      "n": 28
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=93564&mode=view",
-      "description": "Das erste Stück nach dem Grat war etwas eisig, oben der Anfang war aber super",
-      "geo": {
-        "latitude": 44.937324999999994,
-        "longitude": 6.492986111111112,
-        "elevation_m": 2751,
-        "captured_at": "2026-01-12T12:48:16"
-      },
-      "placed": true,
-      "lift": {
-        "id": 19652498,
-        "name": "Yret",
-        "cat": "SB",
-        "dist": 7
-      },
-      "piste": {
-        "name": "Col du vent",
-        "diff": "advanced",
-        "ptype": "downhill",
-        "dist": 49
-      },
-      "n": 29
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=93565&mode=view",
-      "description": "Der unmittelbare Einstieg ist etwas schwieriger, da sind viele Steine die man umfahren muss",
-      "geo": {
-        "latitude": 44.938741666666665,
-        "longitude": 6.494841666666667,
-        "elevation_m": 2662,
-        "captured_at": "2026-01-12T12:51:11"
-      },
-      "placed": true,
-      "lift": {
-        "id": 19652498,
-        "name": "Yret",
-        "cat": "SB",
-        "dist": 83
-      },
-      "piste": null,
-      "n": 30
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=93566&mode=view",
-      "description": null,
-      "geo": {
-        "latitude": 44.939055555555555,
-        "longitude": 6.495175,
-        "elevation_m": 2636,
-        "captured_at": "2026-01-12T12:51:59"
-      },
-      "placed": true,
-      "lift": {
-        "id": 19652498,
-        "name": "Yret",
-        "cat": "SB",
-        "dist": 94
-      },
-      "piste": null,
-      "n": 31
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=93567&mode=view",
-      "description": "Unten heraus dann richtig schöner frischer Schnee, man merkt aber trotzdem dass er schon einen Tag alt ist an manchen Stellen ist er bisschen härter an manchen noch ganz weich",
-      "geo": {
-        "latitude": 44.940236111111105,
-        "longitude": 6.4958833333333335,
-        "elevation_m": 2542,
-        "captured_at": "2026-01-12T12:54:31"
-      },
-      "placed": true,
-      "lift": {
-        "id": 19652498,
-        "name": "Yret",
-        "cat": "SB",
-        "dist": 96
-      },
-      "piste": null,
-      "n": 32
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=93568&mode=view",
-      "description": null,
-      "geo": {
-        "latitude": 44.93906944444444,
-        "longitude": 6.495166666666667,
-        "elevation_m": 2638,
-        "captured_at": "2026-01-12T12:52:01"
-      },
-      "placed": true,
-      "lift": {
-        "id": 19652498,
-        "name": "Yret",
-        "cat": "SB",
-        "dist": 92
-      },
-      "piste": null,
-      "n": 33
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=93569&mode=view",
-      "description": null,
-      "geo": {
-        "latitude": 44.94081944444444,
-        "longitude": 6.496322222222222,
-        "elevation_m": 2503,
-        "captured_at": "2026-01-12T12:55:44"
-      },
-      "placed": true,
-      "lift": {
-        "id": 19652498,
-        "name": "Yret",
-        "cat": "SB",
-        "dist": 103
-      },
-      "piste": null,
-      "n": 34
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=93570&mode=view",
-      "description": "Hier sieht man mal wie steil es hier wirklich ist. Da nur wenige Meter darunter eine quere blaue Piste verläuft, kann eigentlich ja keine Lawinengefahr an diesem Hang bestehen, sonst hätte die Piste darunter nicht geöffnet sein können.",
-      "geo": {
-        "latitude": 44.94081944444444,
-        "longitude": 6.496322222222222,
-        "elevation_m": 2503,
-        "captured_at": "2026-01-12T12:55:50"
-      },
-      "placed": true,
-      "lift": {
-        "id": 19652498,
-        "name": "Yret",
-        "cat": "SB",
-        "dist": 103
-      },
-      "piste": null,
-      "n": 35
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=93571&mode=view",
       "description": "Erfolgreich unten angekommen, nun geht's noch mal mit dem Lift der ganz rechts ist hoch und der nur ungefähr so halb hoch geht",
       "geo": {
@@ -861,26 +675,7 @@
         "ptype": "downhill",
         "dist": 41
       },
-      "n": 36
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=93572&mode=view",
-      "description": "Von hier aus sieht man auch noch mal den Freeride Hagen von vorher",
-      "geo": {
-        "latitude": 44.94328888888889,
-        "longitude": 6.492516666666667,
-        "elevation_m": 2458,
-        "captured_at": "2026-01-12T12:27:47"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "Cibouït",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 1
-      },
-      "n": 37
+      "n": 27
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=93573&mode=view",
@@ -904,6 +699,211 @@
         "ptype": "downhill",
         "dist": 3
       },
+      "n": 28
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=93572&mode=view",
+      "description": "Von hier aus sieht man auch noch mal den Freeride Hagen von vorher",
+      "geo": {
+        "latitude": 44.94328888888889,
+        "longitude": 6.492516666666667,
+        "elevation_m": 2458,
+        "captured_at": "2026-01-12T12:27:47"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "Cibouït",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 1
+      },
+      "n": 29
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=93563&mode=view",
+      "description": "Einige sind heute auch schon runter",
+      "geo": {
+        "latitude": 44.937063888888886,
+        "longitude": 6.492405555555556,
+        "elevation_m": 2769,
+        "captured_at": "2026-01-12T12:47:49"
+      },
+      "placed": true,
+      "lift": {
+        "id": 19652498,
+        "name": "Yret",
+        "cat": "SB",
+        "dist": 24
+      },
+      "piste": {
+        "name": "Col du vent",
+        "diff": "advanced",
+        "ptype": "downhill",
+        "dist": 32
+      },
+      "n": 30
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=93564&mode=view",
+      "description": "Das erste Stück nach dem Grat war etwas eisig, oben der Anfang war aber super",
+      "geo": {
+        "latitude": 44.937324999999994,
+        "longitude": 6.492986111111112,
+        "elevation_m": 2751,
+        "captured_at": "2026-01-12T12:48:16"
+      },
+      "placed": true,
+      "lift": {
+        "id": 19652498,
+        "name": "Yret",
+        "cat": "SB",
+        "dist": 7
+      },
+      "piste": {
+        "name": "Col du vent",
+        "diff": "advanced",
+        "ptype": "downhill",
+        "dist": 49
+      },
+      "n": 31
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=93562&mode=view",
+      "description": "Und auf ins Freeride Abenteuer! Meine neuen Ski sind dafür auch gemacht :D",
+      "geo": {
+        "latitude": 44.93729166666667,
+        "longitude": 6.493080555555555,
+        "elevation_m": 2748,
+        "captured_at": "2026-01-12T12:48:57"
+      },
+      "placed": true,
+      "lift": {
+        "id": 19652498,
+        "name": "Yret",
+        "cat": "SB",
+        "dist": 15
+      },
+      "piste": {
+        "name": "Col du vent",
+        "diff": "advanced",
+        "ptype": "downhill",
+        "dist": 44
+      },
+      "n": 32
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=93565&mode=view",
+      "description": "Der unmittelbare Einstieg ist etwas schwieriger, da sind viele Steine die man umfahren muss",
+      "geo": {
+        "latitude": 44.938741666666665,
+        "longitude": 6.494841666666667,
+        "elevation_m": 2662,
+        "captured_at": "2026-01-12T12:51:11"
+      },
+      "placed": true,
+      "lift": {
+        "id": 19652498,
+        "name": "Yret",
+        "cat": "SB",
+        "dist": 83
+      },
+      "piste": null,
+      "n": 33
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=93566&mode=view",
+      "description": null,
+      "geo": {
+        "latitude": 44.939055555555555,
+        "longitude": 6.495175,
+        "elevation_m": 2636,
+        "captured_at": "2026-01-12T12:51:59"
+      },
+      "placed": true,
+      "lift": {
+        "id": 19652498,
+        "name": "Yret",
+        "cat": "SB",
+        "dist": 94
+      },
+      "piste": null,
+      "n": 34
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=93568&mode=view",
+      "description": null,
+      "geo": {
+        "latitude": 44.93906944444444,
+        "longitude": 6.495166666666667,
+        "elevation_m": 2638,
+        "captured_at": "2026-01-12T12:52:01"
+      },
+      "placed": true,
+      "lift": {
+        "id": 19652498,
+        "name": "Yret",
+        "cat": "SB",
+        "dist": 92
+      },
+      "piste": null,
+      "n": 35
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=93567&mode=view",
+      "description": "Unten heraus dann richtig schöner frischer Schnee, man merkt aber trotzdem dass er schon einen Tag alt ist an manchen Stellen ist er bisschen härter an manchen noch ganz weich",
+      "geo": {
+        "latitude": 44.940236111111105,
+        "longitude": 6.4958833333333335,
+        "elevation_m": 2542,
+        "captured_at": "2026-01-12T12:54:31"
+      },
+      "placed": true,
+      "lift": {
+        "id": 19652498,
+        "name": "Yret",
+        "cat": "SB",
+        "dist": 96
+      },
+      "piste": null,
+      "n": 36
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=93569&mode=view",
+      "description": null,
+      "geo": {
+        "latitude": 44.94081944444444,
+        "longitude": 6.496322222222222,
+        "elevation_m": 2503,
+        "captured_at": "2026-01-12T12:55:44"
+      },
+      "placed": true,
+      "lift": {
+        "id": 19652498,
+        "name": "Yret",
+        "cat": "SB",
+        "dist": 103
+      },
+      "piste": null,
+      "n": 37
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=93570&mode=view",
+      "description": "Hier sieht man mal wie steil es hier wirklich ist. Da nur wenige Meter darunter eine quere blaue Piste verläuft, kann eigentlich ja keine Lawinengefahr an diesem Hang bestehen, sonst hätte die Piste darunter nicht geöffnet sein können.",
+      "geo": {
+        "latitude": 44.94081944444444,
+        "longitude": 6.496322222222222,
+        "elevation_m": 2503,
+        "captured_at": "2026-01-12T12:55:50"
+      },
+      "placed": true,
+      "lift": {
+        "id": 19652498,
+        "name": "Yret",
+        "cat": "SB",
+        "dist": 103
+      },
+      "piste": null,
       "n": 38
     },
     {
@@ -974,30 +974,6 @@
       "n": 41
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=93577&mode=view",
-      "description": "Und jetzt ist auch noch der Oldtimer von 1975 dran!",
-      "geo": {
-        "latitude": 44.94181388888889,
-        "longitude": 6.562791666666667,
-        "elevation_m": 1470,
-        "captured_at": "2026-01-12T14:25:53"
-      },
-      "placed": true,
-      "lift": {
-        "id": 236250560,
-        "name": "TKE Mickey",
-        "cat": "SL",
-        "dist": 19
-      },
-      "piste": {
-        "name": "Mickey",
-        "diff": "novice",
-        "ptype": "downhill",
-        "dist": 11
-      },
-      "n": 42
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=93578&mode=view",
       "description": null,
       "geo": {
@@ -1019,29 +995,53 @@
         "ptype": "downhill",
         "dist": 11
       },
+      "n": 42
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=93577&mode=view",
+      "description": "Und jetzt ist auch noch der Oldtimer von 1975 dran!",
+      "geo": {
+        "latitude": 44.94181388888889,
+        "longitude": 6.562791666666667,
+        "elevation_m": 1470,
+        "captured_at": "2026-01-12T14:25:53"
+      },
+      "placed": true,
+      "lift": {
+        "id": 236250560,
+        "name": "TKE Mickey",
+        "cat": "SL",
+        "dist": 19
+      },
+      "piste": {
+        "name": "Mickey",
+        "diff": "novice",
+        "ptype": "downhill",
+        "dist": 11
+      },
       "n": 43
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=93579&mode=view",
-      "description": "Es rumpelt und klappert, aber man ist schneller oben als mit einer modernen Bahn die auf Sparbetrieb fährt!",
+      "url": "https://alpinfans.com/download/file.php?id=93581&mode=view",
+      "description": null,
       "geo": {
-        "latitude": 44.94004444444444,
-        "longitude": 6.563680555555555,
-        "elevation_m": 1504,
-        "captured_at": "2026-01-12T14:30:08"
+        "latitude": 44.943130555555555,
+        "longitude": 6.564305555555555,
+        "elevation_m": 1448.5,
+        "captured_at": "2026-01-12T14:27:40"
       },
       "placed": true,
       "lift": {
         "id": 33130933,
         "name": "TCD4 Aravet",
         "cat": "EUB",
-        "dist": 3
+        "dist": 14
       },
       "piste": {
-        "name": "Deval’ Bob",
-        "diff": "easy",
-        "ptype": "sled",
-        "dist": 27
+        "name": "Mickey",
+        "diff": "novice",
+        "ptype": "downhill",
+        "dist": 14
       },
       "n": 44
     },
@@ -1070,26 +1070,26 @@
       "n": 45
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=93581&mode=view",
-      "description": null,
+      "url": "https://alpinfans.com/download/file.php?id=93579&mode=view",
+      "description": "Es rumpelt und klappert, aber man ist schneller oben als mit einer modernen Bahn die auf Sparbetrieb fährt!",
       "geo": {
-        "latitude": 44.943130555555555,
-        "longitude": 6.564305555555555,
-        "elevation_m": 1448.5,
-        "captured_at": "2026-01-12T14:27:40"
+        "latitude": 44.94004444444444,
+        "longitude": 6.563680555555555,
+        "elevation_m": 1504,
+        "captured_at": "2026-01-12T14:30:08"
       },
       "placed": true,
       "lift": {
         "id": 33130933,
         "name": "TCD4 Aravet",
         "cat": "EUB",
-        "dist": 14
+        "dist": 3
       },
       "piste": {
-        "name": "Mickey",
-        "diff": "novice",
-        "ptype": "downhill",
-        "dist": 14
+        "name": "Deval’ Bob",
+        "diff": "easy",
+        "ptype": "sled",
+        "dist": 27
       },
       "n": 46
     },

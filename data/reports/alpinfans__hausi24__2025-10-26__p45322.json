@@ -41,49 +41,6 @@
       "n": 0
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=78576&mode=view",
-      "description": null,
-      "geo": {
-        "latitude": 46.98919444444444,
-        "longitude": 11.111916666666666,
-        "elevation_m": 2837,
-        "captured_at": "2025-10-26T08:42:56"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "Seeblick",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 9
-      },
-      "n": 1
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=78577&mode=view",
-      "description": null,
-      "geo": {
-        "latitude": 46.986247222222225,
-        "longitude": 11.111936111111111,
-        "elevation_m": 2928,
-        "captured_at": "2025-10-26T08:41:13"
-      },
-      "placed": true,
-      "lift": {
-        "id": 27174768,
-        "name": "6er Sesselbahn Eisjoch",
-        "cat": "SB",
-        "dist": 96
-      },
-      "piste": {
-        "name": "Seeblick",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 17
-      },
-      "n": 2
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=78578&mode=view",
       "description": null,
       "geo": {
@@ -105,7 +62,7 @@
         "ptype": "downhill",
         "dist": 5
       },
-      "n": 3
+      "n": 1
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=78579&mode=view",
@@ -129,7 +86,7 @@
         "ptype": "downhill",
         "dist": 31
       },
-      "n": 4
+      "n": 2
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=78580&mode=view",
@@ -153,26 +110,50 @@
         "ptype": "downhill",
         "dist": 58
       },
-      "n": 5
+      "n": 3
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=78584&mode=view",
+      "url": "https://alpinfans.com/download/file.php?id=78577&mode=view",
       "description": null,
       "geo": {
-        "latitude": 46.99648055555556,
-        "longitude": 11.107427777777778,
-        "elevation_m": 2799,
-        "captured_at": "2025-10-26T09:08:00"
+        "latitude": 46.986247222222225,
+        "longitude": 11.111936111111111,
+        "elevation_m": 2928,
+        "captured_at": "2025-10-26T08:41:13"
+      },
+      "placed": true,
+      "lift": {
+        "id": 27174768,
+        "name": "6er Sesselbahn Eisjoch",
+        "cat": "SB",
+        "dist": 96
+      },
+      "piste": {
+        "name": "Seeblick",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 17
+      },
+      "n": 4
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=78576&mode=view",
+      "description": null,
+      "geo": {
+        "latitude": 46.98919444444444,
+        "longitude": 11.111916666666666,
+        "elevation_m": 2837,
+        "captured_at": "2025-10-26T08:42:56"
       },
       "placed": true,
       "lift": null,
       "piste": {
-        "name": "",
+        "name": "Seeblick",
         "diff": "easy",
         "ptype": "downhill",
-        "dist": 12
+        "dist": 9
       },
-      "n": 6
+      "n": 5
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=78585&mode=view",
@@ -195,6 +176,25 @@
         "diff": "easy",
         "ptype": "downhill",
         "dist": 31
+      },
+      "n": 6
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=78584&mode=view",
+      "description": null,
+      "geo": {
+        "latitude": 46.99648055555556,
+        "longitude": 11.107427777777778,
+        "elevation_m": 2799,
+        "captured_at": "2025-10-26T09:08:00"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 12
       },
       "n": 7
     },

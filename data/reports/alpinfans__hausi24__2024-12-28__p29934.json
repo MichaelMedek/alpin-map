@@ -17,30 +17,6 @@
   "placed_count": 13,
   "photos": [
     {
-      "url": "https://alpinfans.com/download/file.php?id=45893&mode=view",
-      "description": null,
-      "geo": {
-        "latitude": 47.10324444444445,
-        "longitude": 9.715316666666666,
-        "elevation_m": 1647.5,
-        "captured_at": "2024-12-28T09:06:36"
-      },
-      "placed": true,
-      "lift": {
-        "id": 30490188,
-        "name": "Glattjochbahn",
-        "cat": "SB",
-        "dist": 132
-      },
-      "piste": {
-        "name": "",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 82
-      },
-      "n": 0
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=45894&mode=view",
       "description": null,
       "geo": {
@@ -61,6 +37,30 @@
         "diff": "easy",
         "ptype": "downhill",
         "dist": 20
+      },
+      "n": 0
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=45893&mode=view",
+      "description": null,
+      "geo": {
+        "latitude": 47.10324444444445,
+        "longitude": 9.715316666666666,
+        "elevation_m": 1647.5,
+        "captured_at": "2024-12-28T09:06:36"
+      },
+      "placed": true,
+      "lift": {
+        "id": 30490188,
+        "name": "Glattjochbahn",
+        "cat": "SB",
+        "dist": 132
+      },
+      "piste": {
+        "name": "",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 82
       },
       "n": 1
     },
@@ -161,25 +161,6 @@
       "n": 5
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=45923&mode=view",
-      "description": "Die beiden Skirouten links der Glatjochbahn sind präpariert und gut zu fahren",
-      "geo": {
-        "latitude": 47.107219444444446,
-        "longitude": 9.693852777777778,
-        "elevation_m": 1969.43,
-        "captured_at": "2024-12-28T09:53:37"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 23
-      },
-      "n": 6
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=45924&mode=view",
       "description": null,
       "geo": {
@@ -200,6 +181,25 @@
         "diff": "intermediate",
         "ptype": "downhill",
         "dist": 1
+      },
+      "n": 6
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=45923&mode=view",
+      "description": "Die beiden Skirouten links der Glatjochbahn sind präpariert und gut zu fahren",
+      "geo": {
+        "latitude": 47.107219444444446,
+        "longitude": 9.693852777777778,
+        "elevation_m": 1969.43,
+        "captured_at": "2024-12-28T09:53:37"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 23
       },
       "n": 7
     },
@@ -247,30 +247,6 @@
       "n": 9
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=45968&mode=view",
-      "description": null,
-      "geo": {
-        "latitude": 47.146163888888886,
-        "longitude": 9.760658333333334,
-        "elevation_m": 1210.3,
-        "captured_at": "2024-12-28T12:19:34"
-      },
-      "placed": true,
-      "lift": {
-        "id": 1445126933,
-        "name": "Loischkopfbahn",
-        "cat": "EUB",
-        "dist": 45
-      },
-      "piste": {
-        "name": "Einhornbahn I Berg - Tal",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 49
-      },
-      "n": 10
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=45969&mode=view",
       "description": "Die Skiroute rechts am Loischkopf ist fahrbar",
       "geo": {
@@ -292,7 +268,7 @@
         "ptype": "downhill",
         "dist": 15
       },
-      "n": 11
+      "n": 10
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=45971&mode=view",
@@ -315,6 +291,30 @@
         "diff": "expert",
         "ptype": "downhill",
         "dist": 15
+      },
+      "n": 11
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=45968&mode=view",
+      "description": null,
+      "geo": {
+        "latitude": 47.146163888888886,
+        "longitude": 9.760658333333334,
+        "elevation_m": 1210.3,
+        "captured_at": "2024-12-28T12:19:34"
+      },
+      "placed": true,
+      "lift": {
+        "id": 1445126933,
+        "name": "Loischkopfbahn",
+        "cat": "EUB",
+        "dist": 45
+      },
+      "piste": {
+        "name": "Einhornbahn I Berg - Tal",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 49
       },
       "n": 12
     }

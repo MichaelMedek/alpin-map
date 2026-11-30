@@ -89,30 +89,6 @@
       "n": 2
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=109065&mode=view",
-      "description": "Oben angekommen, musste man früher immer noch ein ordentliches Stück zum Schlepplift laufen, inzwischen geht's mit dem modernen Achtersessel weiter",
-      "geo": {
-        "latitude": 47.325775,
-        "longitude": 9.886605555555555,
-        "elevation_m": 1514,
-        "captured_at": "2026-03-18T08:50:07"
-      },
-      "placed": true,
-      "lift": {
-        "id": 49224212,
-        "name": "Roßstelle",
-        "cat": "SB",
-        "dist": 6
-      },
-      "piste": {
-        "name": "Rossstelle Links",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 18
-      },
-      "n": 3
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=109066&mode=view",
       "description": null,
       "geo": {
@@ -133,6 +109,30 @@
         "diff": "intermediate",
         "ptype": "downhill",
         "dist": 1
+      },
+      "n": 3
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=109065&mode=view",
+      "description": "Oben angekommen, musste man früher immer noch ein ordentliches Stück zum Schlepplift laufen, inzwischen geht's mit dem modernen Achtersessel weiter",
+      "geo": {
+        "latitude": 47.325775,
+        "longitude": 9.886605555555555,
+        "elevation_m": 1514,
+        "captured_at": "2026-03-18T08:50:07"
+      },
+      "placed": true,
+      "lift": {
+        "id": 49224212,
+        "name": "Roßstelle",
+        "cat": "SB",
+        "dist": 6
+      },
+      "piste": {
+        "name": "Rossstelle Links",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 18
       },
       "n": 4
     },
@@ -204,30 +204,6 @@
       "n": 7
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=109079&mode=view",
-      "description": "Die direkte schwarze Piste sieht super aus! Links neben der aktuellen Trasse verlief früher eine steiler Schlepplift, bei dem ist wohl regelmäßig zu Unfällen kam bei dem ein einzelner Sturz dann die gesamte Reihe abgeräumt hat. Im zweiten Jahr meine skikurses damals gab es dann schon die Sesselbahn.",
-      "geo": {
-        "latitude": 47.32844444444445,
-        "longitude": 9.860722222222222,
-        "elevation_m": 1495,
-        "captured_at": "2026-03-18T09:15:46"
-      },
-      "placed": true,
-      "lift": {
-        "id": 39000266,
-        "name": "Suttis",
-        "cat": "SB",
-        "dist": 3
-      },
-      "piste": {
-        "name": "Seele",
-        "diff": "advanced",
-        "ptype": "downhill",
-        "dist": 26
-      },
-      "n": 8
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=109080&mode=view",
       "description": "Unten bei der Bergstation geht links ab die Talabfahrt, ob die diese Saison schon geöffnet war bezweifle ich mal",
       "geo": {
@@ -248,6 +224,30 @@
         "diff": "expert",
         "ptype": "downhill",
         "dist": 1
+      },
+      "n": 8
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=109079&mode=view",
+      "description": "Die direkte schwarze Piste sieht super aus! Links neben der aktuellen Trasse verlief früher eine steiler Schlepplift, bei dem ist wohl regelmäßig zu Unfällen kam bei dem ein einzelner Sturz dann die gesamte Reihe abgeräumt hat. Im zweiten Jahr meine skikurses damals gab es dann schon die Sesselbahn.",
+      "geo": {
+        "latitude": 47.32844444444445,
+        "longitude": 9.860722222222222,
+        "elevation_m": 1495,
+        "captured_at": "2026-03-18T09:15:46"
+      },
+      "placed": true,
+      "lift": {
+        "id": 39000266,
+        "name": "Suttis",
+        "cat": "SB",
+        "dist": 3
+      },
+      "piste": {
+        "name": "Seele",
+        "diff": "advanced",
+        "ptype": "downhill",
+        "dist": 26
       },
       "n": 9
     },
@@ -679,25 +679,6 @@
       "n": 27
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=109163&mode=view",
-      "description": "Auf der als Piste präparierten Skiroute geht's hinten herum zur Sunegg Bahn",
-      "geo": {
-        "latitude": 47.29926388888889,
-        "longitude": 9.846722222222223,
-        "elevation_m": 1971,
-        "captured_at": "2026-03-18T10:42:16"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "Skiroute Sünserjoch",
-        "diff": "advanced",
-        "ptype": "downhill",
-        "dist": 12
-      },
-      "n": 28
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=109164&mode=view",
       "description": null,
       "geo": {
@@ -718,6 +699,25 @@
         "diff": "advanced",
         "ptype": "downhill",
         "dist": 4
+      },
+      "n": 28
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=109163&mode=view",
+      "description": "Auf der als Piste präparierten Skiroute geht's hinten herum zur Sunegg Bahn",
+      "geo": {
+        "latitude": 47.29926388888889,
+        "longitude": 9.846722222222223,
+        "elevation_m": 1971,
+        "captured_at": "2026-03-18T10:42:16"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "Skiroute Sünserjoch",
+        "diff": "advanced",
+        "ptype": "downhill",
+        "dist": 12
       },
       "n": 29
     },
@@ -986,26 +986,26 @@
       "n": 40
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=109203&mode=view",
-      "description": "Wow, es ist einfach niemand hier die Pisten sind am Mittag noch perfekt in Schuss, das ist der Wahnsinn",
+      "url": "https://alpinfans.com/download/file.php?id=109205&mode=view",
+      "description": null,
       "geo": {
-        "latitude": 47.268988888888885,
-        "longitude": 9.888697222222222,
+        "latitude": 47.269597222222224,
+        "longitude": 9.884008333333332,
         "elevation_m": 1916.19,
-        "captured_at": "2026-03-18T12:11:47"
+        "captured_at": "2026-03-18T12:10:49"
       },
       "placed": true,
       "lift": {
-        "id": 144830931,
-        "name": "Glatthorn",
+        "id": 144830665,
+        "name": "Stafelalpe",
         "cat": "SB",
-        "dist": 42
+        "dist": 54
       },
       "piste": {
-        "name": "Glatthorn 1",
-        "diff": "easy",
+        "name": "Glatthorn 2",
+        "diff": "intermediate",
         "ptype": "downhill",
-        "dist": 10
+        "dist": 14
       },
       "n": 41
     },
@@ -1034,26 +1034,26 @@
       "n": 42
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=109205&mode=view",
-      "description": null,
+      "url": "https://alpinfans.com/download/file.php?id=109203&mode=view",
+      "description": "Wow, es ist einfach niemand hier die Pisten sind am Mittag noch perfekt in Schuss, das ist der Wahnsinn",
       "geo": {
-        "latitude": 47.269597222222224,
-        "longitude": 9.884008333333332,
+        "latitude": 47.268988888888885,
+        "longitude": 9.888697222222222,
         "elevation_m": 1916.19,
-        "captured_at": "2026-03-18T12:10:49"
+        "captured_at": "2026-03-18T12:11:47"
       },
       "placed": true,
       "lift": {
-        "id": 144830665,
-        "name": "Stafelalpe",
+        "id": 144830931,
+        "name": "Glatthorn",
         "cat": "SB",
-        "dist": 54
+        "dist": 42
       },
       "piste": {
-        "name": "Glatthorn 2",
-        "diff": "intermediate",
+        "name": "Glatthorn 1",
+        "diff": "easy",
         "ptype": "downhill",
-        "dist": 14
+        "dist": 10
       },
       "n": 43
     },
@@ -1082,30 +1082,6 @@
       "n": 44
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=109207&mode=view",
-      "description": null,
-      "geo": {
-        "latitude": 47.267963888888886,
-        "longitude": 9.879158333333335,
-        "elevation_m": 1998.19,
-        "captured_at": "2026-03-18T12:21:02"
-      },
-      "placed": true,
-      "lift": {
-        "id": 144830931,
-        "name": "Glatthorn",
-        "cat": "SB",
-        "dist": 128
-      },
-      "piste": {
-        "name": "Glatthorn Familienabfahrt",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 8
-      },
-      "n": 45
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=109208&mode=view",
       "description": "Auch die obere Sesselbahn fährt angenehm zügig für das dass sie nicht kuppelbar ist, dank Förderband Einstieg. Hat sich jetzt schon richtig gelohnt die 2 € Aufpreis zu bezahlen und die 5 Minuten Busfahrt in Kauf zu nehmen!",
       "geo": {
@@ -1126,6 +1102,30 @@
         "diff": "freeride",
         "ptype": "downhill",
         "dist": 12
+      },
+      "n": 45
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=109207&mode=view",
+      "description": null,
+      "geo": {
+        "latitude": 47.267963888888886,
+        "longitude": 9.879158333333335,
+        "elevation_m": 1998.19,
+        "captured_at": "2026-03-18T12:21:02"
+      },
+      "placed": true,
+      "lift": {
+        "id": 144830931,
+        "name": "Glatthorn",
+        "cat": "SB",
+        "dist": 128
+      },
+      "piste": {
+        "name": "Glatthorn Familienabfahrt",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 8
       },
       "n": 46
     },
@@ -1269,30 +1269,6 @@
       "n": 52
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=109231&mode=view",
-      "description": null,
-      "geo": {
-        "latitude": 47.27234444444444,
-        "longitude": 9.899566666666667,
-        "elevation_m": 1806,
-        "captured_at": "2026-03-18T12:54:35"
-      },
-      "placed": true,
-      "lift": {
-        "id": 144830665,
-        "name": "Stafelalpe",
-        "cat": "SB",
-        "dist": 43
-      },
-      "piste": {
-        "name": "Skiroute Hahnenkopf Ost",
-        "diff": "expert",
-        "ptype": "downhill",
-        "dist": 11
-      },
-      "n": 53
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=109232&mode=view",
       "description": "Hier gibt es auch einen schönen Blick zurück nach Damüls und Oberdamüls",
       "geo": {
@@ -1313,6 +1289,30 @@
         "diff": "expert",
         "ptype": "downhill",
         "dist": 13
+      },
+      "n": 53
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=109231&mode=view",
+      "description": null,
+      "geo": {
+        "latitude": 47.27234444444444,
+        "longitude": 9.899566666666667,
+        "elevation_m": 1806,
+        "captured_at": "2026-03-18T12:54:35"
+      },
+      "placed": true,
+      "lift": {
+        "id": 144830665,
+        "name": "Stafelalpe",
+        "cat": "SB",
+        "dist": 43
+      },
+      "piste": {
+        "name": "Skiroute Hahnenkopf Ost",
+        "diff": "expert",
+        "ptype": "downhill",
+        "dist": 11
       },
       "n": 54
     },
@@ -1384,30 +1384,6 @@
       "n": 57
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=109269&mode=view",
-      "description": "Nun geht's noch zur Sunegg Buckel Piste. Leider war die gar nicht schon zu fahren, da die Buckel hart und eisig waren, da wäre ein Südhang besser gewesen",
-      "geo": {
-        "latitude": 47.29128055555555,
-        "longitude": 9.873505555555557,
-        "elevation_m": 1653,
-        "captured_at": "2026-03-18T14:53:10"
-      },
-      "placed": true,
-      "lift": {
-        "id": 328442897,
-        "name": "Sunnegg",
-        "cat": "SB",
-        "dist": 43
-      },
-      "piste": {
-        "name": "Skiroute Sunnegg Steilhang",
-        "diff": "expert",
-        "ptype": "downhill",
-        "dist": 13
-      },
-      "n": 58
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=109270&mode=view",
       "description": null,
       "geo": {
@@ -1428,6 +1404,30 @@
         "diff": "expert",
         "ptype": "downhill",
         "dist": 2
+      },
+      "n": 58
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=109269&mode=view",
+      "description": "Nun geht's noch zur Sunegg Buckel Piste. Leider war die gar nicht schon zu fahren, da die Buckel hart und eisig waren, da wäre ein Südhang besser gewesen",
+      "geo": {
+        "latitude": 47.29128055555555,
+        "longitude": 9.873505555555557,
+        "elevation_m": 1653,
+        "captured_at": "2026-03-18T14:53:10"
+      },
+      "placed": true,
+      "lift": {
+        "id": 328442897,
+        "name": "Sunnegg",
+        "cat": "SB",
+        "dist": 43
+      },
+      "piste": {
+        "name": "Skiroute Sunnegg Steilhang",
+        "diff": "expert",
+        "ptype": "downhill",
+        "dist": 13
       },
       "n": 59
     },

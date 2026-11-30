@@ -175,30 +175,6 @@
       "n": 6
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=12166",
-      "description": "Die recht neue Super Venosc Gondel auf der anderen Talseite, leider fast komplett leer die Gondel. Ich hoffe die wirt nicht wieder abgebaut. Es gibt ja jetzt schon eine neue grüne Piste da hin, ich denke da müsste man nochmal investieren und einige grüne Pisten bauen, und die andere Seite zum top Anfänger Berg in der Sonnen und abgelegen vom Trubel umzubauen!",
-      "geo": {
-        "latitude": 45.00834444444445,
-        "longitude": 6.105391666666666,
-        "elevation_m": 1709.3,
-        "captured_at": "2024-01-21T12:39:34"
-      },
-      "placed": true,
-      "lift": {
-        "id": 930510569,
-        "name": "Super Venosc",
-        "cat": "EUB",
-        "dist": 14
-      },
-      "piste": {
-        "name": "Vallée Blanche",
-        "diff": "novice",
-        "ptype": "downhill",
-        "dist": 0
-      },
-      "n": 7
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=12167",
       "description": "Neue Kombibahn Valle Blanche",
       "geo": {
@@ -219,6 +195,30 @@
         "diff": "easy",
         "ptype": "downhill",
         "dist": 15
+      },
+      "n": 7
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=12166",
+      "description": "Die recht neue Super Venosc Gondel auf der anderen Talseite, leider fast komplett leer die Gondel. Ich hoffe die wirt nicht wieder abgebaut. Es gibt ja jetzt schon eine neue grüne Piste da hin, ich denke da müsste man nochmal investieren und einige grüne Pisten bauen, und die andere Seite zum top Anfänger Berg in der Sonnen und abgelegen vom Trubel umzubauen!",
+      "geo": {
+        "latitude": 45.00834444444445,
+        "longitude": 6.105391666666666,
+        "elevation_m": 1709.3,
+        "captured_at": "2024-01-21T12:39:34"
+      },
+      "placed": true,
+      "lift": {
+        "id": 930510569,
+        "name": "Super Venosc",
+        "cat": "EUB",
+        "dist": 14
+      },
+      "piste": {
+        "name": "Vallée Blanche",
+        "diff": "novice",
+        "ptype": "downhill",
+        "dist": 0
       },
       "n": 8
     },

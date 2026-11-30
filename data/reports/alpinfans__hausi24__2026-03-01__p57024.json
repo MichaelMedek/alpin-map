@@ -17,13 +17,13 @@
   "placed_count": 30,
   "photos": [
     {
-      "url": "https://alpinfans.com/download/file.php?id=104617&mode=view",
-      "description": "Talstation Komplex mit Kassen, und einer Demo Gondel für die neue Zubringerbahn die hier ersetzt werden soll.",
+      "url": "https://alpinfans.com/download/file.php?id=104618&mode=view",
+      "description": "Kostenloser Parkplatz an der Helmissimo Gondelbahn in Vierschach, um kurz vor 8:30 schon fast voll!",
       "geo": {
         "latitude": 46.73137222222223,
         "longitude": 12.328516666666667,
         "elevation_m": 1189.09,
-        "captured_at": "2026-03-01T08:34:18"
+        "captured_at": "2026-03-01T08:34:11"
       },
       "placed": true,
       "lift": {
@@ -41,13 +41,13 @@
       "n": 0
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=104618&mode=view",
-      "description": "Kostenloser Parkplatz an der Helmissimo Gondelbahn in Vierschach, um kurz vor 8:30 schon fast voll!",
+      "url": "https://alpinfans.com/download/file.php?id=104617&mode=view",
+      "description": "Talstation Komplex mit Kassen, und einer Demo Gondel für die neue Zubringerbahn die hier ersetzt werden soll.",
       "geo": {
         "latitude": 46.73137222222223,
         "longitude": 12.328516666666667,
         "elevation_m": 1189.09,
-        "captured_at": "2026-03-01T08:34:11"
+        "captured_at": "2026-03-01T08:34:18"
       },
       "placed": true,
       "lift": {
@@ -137,26 +137,26 @@
       "n": 4
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=104622&mode=view",
-      "description": "Gipfel Bahn in Helm mit super guten Pisten heute morgen!",
+      "url": "https://alpinfans.com/download/file.php?id=104624&mode=view",
+      "description": null,
       "geo": {
-        "latitude": 46.716275,
-        "longitude": 12.371244444444445,
-        "elevation_m": 2272,
-        "captured_at": "2026-03-01T09:07:21"
+        "latitude": 46.717758333333336,
+        "longitude": 12.368,
+        "elevation_m": 2198,
+        "captured_at": "2026-03-01T09:03:48"
       },
       "placed": true,
       "lift": {
-        "id": 54359830,
-        "name": "12 - Hahnspiel - Gallo Cedrone",
-        "cat": "SL",
-        "dist": 95
+        "id": 54359829,
+        "name": "Hasenköpfl",
+        "cat": "SB",
+        "dist": 5
       },
       "piste": {
-        "name": "Helm II",
-        "diff": "intermediate",
+        "name": "",
+        "diff": "easy",
         "ptype": "downhill",
-        "dist": 4
+        "dist": 22
       },
       "n": 5
     },
@@ -185,52 +185,28 @@
       "n": 6
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=104624&mode=view",
-      "description": null,
+      "url": "https://alpinfans.com/download/file.php?id=104622&mode=view",
+      "description": "Gipfel Bahn in Helm mit super guten Pisten heute morgen!",
       "geo": {
-        "latitude": 46.717758333333336,
-        "longitude": 12.368,
-        "elevation_m": 2198,
-        "captured_at": "2026-03-01T09:03:48"
+        "latitude": 46.716275,
+        "longitude": 12.371244444444445,
+        "elevation_m": 2272,
+        "captured_at": "2026-03-01T09:07:21"
       },
       "placed": true,
       "lift": {
-        "id": 54359829,
-        "name": "Hasenköpfl",
-        "cat": "SB",
-        "dist": 5
+        "id": 54359830,
+        "name": "12 - Hahnspiel - Gallo Cedrone",
+        "cat": "SL",
+        "dist": 95
       },
       "piste": {
-        "name": "",
-        "diff": "easy",
+        "name": "Helm II",
+        "diff": "intermediate",
         "ptype": "downhill",
-        "dist": 22
+        "dist": 4
       },
       "n": 7
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=104647&mode=view",
-      "description": "Schwarze Talabfahrt nach Vierschach, gut zu fahren",
-      "geo": {
-        "latitude": 46.72492777777778,
-        "longitude": 12.345444444444444,
-        "elevation_m": 1663,
-        "captured_at": "2026-03-01T09:25:03"
-      },
-      "placed": true,
-      "lift": {
-        "id": 54237930,
-        "name": "Vierschach-Helm - Versciaco-Helmissimo",
-        "cat": "EUB",
-        "dist": 25
-      },
-      "piste": {
-        "name": "",
-        "diff": "advanced",
-        "ptype": "downhill",
-        "dist": 15
-      },
-      "n": 8
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=104648&mode=view",
@@ -253,6 +229,30 @@
         "diff": "intermediate",
         "ptype": "downhill",
         "dist": 3
+      },
+      "n": 8
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=104647&mode=view",
+      "description": "Schwarze Talabfahrt nach Vierschach, gut zu fahren",
+      "geo": {
+        "latitude": 46.72492777777778,
+        "longitude": 12.345444444444444,
+        "elevation_m": 1663,
+        "captured_at": "2026-03-01T09:25:03"
+      },
+      "placed": true,
+      "lift": {
+        "id": 54237930,
+        "name": "Vierschach-Helm - Versciaco-Helmissimo",
+        "cat": "EUB",
+        "dist": 25
+      },
+      "piste": {
+        "name": "",
+        "diff": "advanced",
+        "ptype": "downhill",
+        "dist": 15
       },
       "n": 9
     },
@@ -582,6 +582,25 @@
       "n": 24
     },
     {
+      "url": "https://alpinfans.com/download/file.php?id=104717&mode=view",
+      "description": null,
+      "geo": {
+        "latitude": 46.677863888888886,
+        "longitude": 12.3748,
+        "elevation_m": 1629,
+        "captured_at": "2026-03-01T13:32:52"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 2
+      },
+      "n": 25
+    },
+    {
       "url": "https://alpinfans.com/download/file.php?id=104716&mode=view",
       "description": "Nach 25 Minuten Busfahrt schließlich wieder zurück im Signaue Skigebiet, hier habe ich noch ein paar Pisten zu erledigen, die ich vorher ausgelassen hatte",
       "geo": {
@@ -602,25 +621,6 @@
         "diff": "easy",
         "ptype": "downhill",
         "dist": 1
-      },
-      "n": 25
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=104717&mode=view",
-      "description": null,
-      "geo": {
-        "latitude": 46.677863888888886,
-        "longitude": 12.3748,
-        "elevation_m": 1629,
-        "captured_at": "2026-03-01T13:32:52"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 2
       },
       "n": 26
     },

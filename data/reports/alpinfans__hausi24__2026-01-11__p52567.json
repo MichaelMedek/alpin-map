@@ -289,30 +289,6 @@
       "n": 11
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=93169&mode=view",
-      "description": "Zentraler Dreh- und Angelpunkt in Vars",
-      "geo": {
-        "latitude": 44.56801388888889,
-        "longitude": 6.677397222222223,
-        "elevation_m": 2032,
-        "captured_at": "2026-01-11T09:48:38"
-      },
-      "placed": true,
-      "lift": {
-        "id": 21103735,
-        "name": "Escondus V15",
-        "cat": "SB",
-        "dist": 40
-      },
-      "piste": {
-        "name": "",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 9
-      },
-      "n": 12
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=93170&mode=view",
       "description": "Es ist kalt heute, sogar ich wähle freiwillig die Gondel statt den Sessel",
       "geo": {
@@ -333,6 +309,30 @@
         "diff": "easy",
         "ptype": "downhill",
         "dist": 4
+      },
+      "n": 12
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=93169&mode=view",
+      "description": "Zentraler Dreh- und Angelpunkt in Vars",
+      "geo": {
+        "latitude": 44.56801388888889,
+        "longitude": 6.677397222222223,
+        "elevation_m": 2032,
+        "captured_at": "2026-01-11T09:48:38"
+      },
+      "placed": true,
+      "lift": {
+        "id": 21103735,
+        "name": "Escondus V15",
+        "cat": "SB",
+        "dist": 40
+      },
+      "piste": {
+        "name": "",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 9
       },
       "n": 13
     },
@@ -500,6 +500,25 @@
       "n": 20
     },
     {
+      "url": "https://alpinfans.com/download/file.php?id=93199&mode=view",
+      "description": "Der Verbindungslift der ein wieder zurück bringt von der gegenüberliegenden Talseite",
+      "geo": {
+        "latitude": 44.574402777777784,
+        "longitude": 6.671413888888889,
+        "elevation_m": 2116,
+        "captured_at": "2026-01-11T11:08:35"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "Les Cabris",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 5
+      },
+      "n": 21
+    },
+    {
       "url": "https://alpinfans.com/download/file.php?id=93198&mode=view",
       "description": "Schöne Pisten und wenig los auf der gegenüberliegenden Talseite",
       "geo": {
@@ -520,25 +539,6 @@
         "diff": "easy",
         "ptype": "downhill",
         "dist": 0
-      },
-      "n": 21
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=93199&mode=view",
-      "description": "Der Verbindungslift der ein wieder zurück bringt von der gegenüberliegenden Talseite",
-      "geo": {
-        "latitude": 44.574402777777784,
-        "longitude": 6.671413888888889,
-        "elevation_m": 2116,
-        "captured_at": "2026-01-11T11:08:35"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "Les Cabris",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 5
       },
       "n": 22
     },
@@ -586,6 +586,30 @@
       "n": 24
     },
     {
+      "url": "https://alpinfans.com/download/file.php?id=93241&mode=view",
+      "description": null,
+      "geo": {
+        "latitude": 44.57829166666667,
+        "longitude": 6.632669444444445,
+        "elevation_m": 2579,
+        "captured_at": "2026-01-11T12:50:56"
+      },
+      "placed": true,
+      "lift": {
+        "id": 30099874,
+        "name": "Clos Chardon R9",
+        "cat": "SB",
+        "dist": 2
+      },
+      "piste": {
+        "name": "Pra Rond",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 63
+      },
+      "n": 25
+    },
+    {
       "url": "https://alpinfans.com/download/file.php?id=93238&mode=view",
       "description": "Der Lift hat gerade erst geöffnet, weil er vorher wegen Pistensicherungsarbeiten geschlossen war. Damit gibt es um 13 Uhr perfekt präparierte unberührte Pisten!",
       "geo": {
@@ -606,25 +630,6 @@
         "diff": "easy",
         "ptype": "downhill",
         "dist": 7
-      },
-      "n": 25
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=93239&mode=view",
-      "description": null,
-      "geo": {
-        "latitude": 44.586311111111115,
-        "longitude": 6.635174999999999,
-        "elevation_m": 2336,
-        "captured_at": "2026-01-11T12:52:59"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 2
       },
       "n": 26
     },
@@ -648,26 +653,21 @@
       "n": 27
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=93241&mode=view",
+      "url": "https://alpinfans.com/download/file.php?id=93239&mode=view",
       "description": null,
       "geo": {
-        "latitude": 44.57829166666667,
-        "longitude": 6.632669444444445,
-        "elevation_m": 2579,
-        "captured_at": "2026-01-11T12:50:56"
+        "latitude": 44.586311111111115,
+        "longitude": 6.635174999999999,
+        "elevation_m": 2336,
+        "captured_at": "2026-01-11T12:52:59"
       },
       "placed": true,
-      "lift": {
-        "id": 30099874,
-        "name": "Clos Chardon R9",
-        "cat": "SB",
-        "dist": 2
-      },
+      "lift": null,
       "piste": {
-        "name": "Pra Rond",
-        "diff": "easy",
+        "name": "",
+        "diff": "intermediate",
         "ptype": "downhill",
-        "dist": 63
+        "dist": 2
       },
       "n": 28
     },
@@ -811,30 +811,6 @@
       "n": 34
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=93298&mode=view",
-      "description": "Schöner abgelegener Bereich ganz rechts auf dem Pistenplan",
-      "geo": {
-        "latitude": 44.616169444444445,
-        "longitude": 6.608913888888889,
-        "elevation_m": 2284,
-        "captured_at": "2026-01-11T14:35:45"
-      },
-      "placed": true,
-      "lift": {
-        "id": 30136474,
-        "name": "Combals R15",
-        "cat": "SL",
-        "dist": 1
-      },
-      "piste": {
-        "name": "Clos des Alpes",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 131
-      },
-      "n": 35
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=93299&mode=view",
       "description": null,
       "geo": {
@@ -855,6 +831,30 @@
         "diff": "easy",
         "ptype": "downhill",
         "dist": 1
+      },
+      "n": 35
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=93298&mode=view",
+      "description": "Schöner abgelegener Bereich ganz rechts auf dem Pistenplan",
+      "geo": {
+        "latitude": 44.616169444444445,
+        "longitude": 6.608913888888889,
+        "elevation_m": 2284,
+        "captured_at": "2026-01-11T14:35:45"
+      },
+      "placed": true,
+      "lift": {
+        "id": 30136474,
+        "name": "Combals R15",
+        "cat": "SL",
+        "dist": 1
+      },
+      "piste": {
+        "name": "Clos des Alpes",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 131
       },
       "n": 36
     },

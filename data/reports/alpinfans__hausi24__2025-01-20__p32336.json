@@ -686,25 +686,6 @@
       "n": 29
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=51890&mode=view",
-      "description": "La Mur mit TSD Frene und TSD Madeleine",
-      "geo": {
-        "latitude": 45.42585,
-        "longitude": 6.399675,
-        "elevation_m": 2299.46,
-        "captured_at": "2025-01-20T12:05:12"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "Le Renard",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 5
-      },
-      "n": 30
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=51891&mode=view",
       "description": "TK Cote 2305 - nächstes Ziel von oben aus via der roten Mur und dem Col Madeleine zur TSF Lauziere zum höchsten Punkt des gesamten Gebietes",
       "geo": {
@@ -721,6 +702,25 @@
         "dist": 0
       },
       "piste": null,
+      "n": 30
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=51890&mode=view",
+      "description": "La Mur mit TSD Frene und TSD Madeleine",
+      "geo": {
+        "latitude": 45.42585,
+        "longitude": 6.399675,
+        "elevation_m": 2299.46,
+        "captured_at": "2025-01-20T12:05:12"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "Le Renard",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 5
+      },
       "n": 31
     },
     {
@@ -963,30 +963,6 @@
       "n": 42
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=51904&mode=view",
-      "description": "Carving Traum!",
-      "geo": {
-        "latitude": 45.425355555555555,
-        "longitude": 6.382641666666666,
-        "elevation_m": 1961.21,
-        "captured_at": "2025-01-20T13:14:05"
-      },
-      "placed": true,
-      "lift": {
-        "id": 47497821,
-        "name": "Frêne",
-        "cat": "SB",
-        "dist": 41
-      },
-      "piste": {
-        "name": "Le Frêne",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 27
-      },
-      "n": 43
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=51905&mode=view",
       "description": null,
       "geo": {
@@ -1008,7 +984,7 @@
         "ptype": "downhill",
         "dist": 5
       },
-      "n": 44
+      "n": 43
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=51906&mode=view",
@@ -1031,6 +1007,30 @@
         "diff": "easy",
         "ptype": "downhill",
         "dist": 9
+      },
+      "n": 44
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=51904&mode=view",
+      "description": "Carving Traum!",
+      "geo": {
+        "latitude": 45.425355555555555,
+        "longitude": 6.382641666666666,
+        "elevation_m": 1961.21,
+        "captured_at": "2025-01-20T13:14:05"
+      },
+      "placed": true,
+      "lift": {
+        "id": 47497821,
+        "name": "Frêne",
+        "cat": "SB",
+        "dist": 41
+      },
+      "piste": {
+        "name": "Le Frêne",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 27
       },
       "n": 45
     },

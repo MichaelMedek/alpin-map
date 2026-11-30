@@ -113,28 +113,66 @@
       "n": 3
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=98732&mode=view",
-      "description": "Tolle Pisten am ersten 6er Sessel!",
+      "url": "https://alpinfans.com/download/file.php?id=98735&mode=view",
+      "description": null,
       "geo": {
-        "latitude": 47.314027777777774,
-        "longitude": 12.370266666666668,
-        "elevation_m": 1976,
-        "captured_at": "2026-02-02T08:54:08"
+        "latitude": 47.30715277777777,
+        "longitude": 12.382497222222222,
+        "elevation_m": 1758.05,
+        "captured_at": "2026-02-02T08:45:24"
       },
       "placed": true,
       "lift": {
-        "id": 30856931,
-        "name": "Hanglalm",
+        "id": 30857579,
+        "name": "Resterkogel",
         "cat": "SB",
-        "dist": 44
+        "dist": 31
       },
       "piste": {
-        "name": "Hanglalm",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 5
+        "name": "",
+        "diff": "",
+        "ptype": "connection",
+        "dist": 3
       },
       "n": 4
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=98734&mode=view",
+      "description": null,
+      "geo": {
+        "latitude": 47.31646666666666,
+        "longitude": 12.377622222222223,
+        "elevation_m": 1755.21,
+        "captured_at": "2026-02-02T08:46:01"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "Resterkogel-Hanglalm",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 1
+      },
+      "n": 5
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=98736&mode=view",
+      "description": null,
+      "geo": {
+        "latitude": 47.31646666666666,
+        "longitude": 12.377622222222223,
+        "elevation_m": 1755.21,
+        "captured_at": "2026-02-02T08:46:08"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "Resterkogel-Hanglalm",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 1
+      },
+      "n": 6
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=98733&mode=view",
@@ -158,67 +196,29 @@
         "ptype": "connection",
         "dist": 3
       },
-      "n": 5
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=98734&mode=view",
-      "description": null,
-      "geo": {
-        "latitude": 47.31646666666666,
-        "longitude": 12.377622222222223,
-        "elevation_m": 1755.21,
-        "captured_at": "2026-02-02T08:46:01"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "Resterkogel-Hanglalm",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 1
-      },
-      "n": 6
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=98735&mode=view",
-      "description": null,
-      "geo": {
-        "latitude": 47.30715277777777,
-        "longitude": 12.382497222222222,
-        "elevation_m": 1758.05,
-        "captured_at": "2026-02-02T08:45:24"
-      },
-      "placed": true,
-      "lift": {
-        "id": 30857579,
-        "name": "Resterkogel",
-        "cat": "SB",
-        "dist": 31
-      },
-      "piste": {
-        "name": "",
-        "diff": "",
-        "ptype": "connection",
-        "dist": 3
-      },
       "n": 7
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=98736&mode=view",
-      "description": null,
+      "url": "https://alpinfans.com/download/file.php?id=98732&mode=view",
+      "description": "Tolle Pisten am ersten 6er Sessel!",
       "geo": {
-        "latitude": 47.31646666666666,
-        "longitude": 12.377622222222223,
-        "elevation_m": 1755.21,
-        "captured_at": "2026-02-02T08:46:08"
+        "latitude": 47.314027777777774,
+        "longitude": 12.370266666666668,
+        "elevation_m": 1976,
+        "captured_at": "2026-02-02T08:54:08"
       },
       "placed": true,
-      "lift": null,
+      "lift": {
+        "id": 30856931,
+        "name": "Hanglalm",
+        "cat": "SB",
+        "dist": 44
+      },
       "piste": {
-        "name": "Resterkogel-Hanglalm",
-        "diff": "easy",
+        "name": "Hanglalm",
+        "diff": "intermediate",
         "ptype": "downhill",
-        "dist": 1
+        "dist": 5
       },
       "n": 8
     },
@@ -271,21 +271,26 @@
       "n": 10
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=98741&mode=view",
+      "url": "https://alpinfans.com/download/file.php?id=98743&mode=view",
       "description": null,
       "geo": {
-        "latitude": 47.32195277777778,
-        "longitude": 12.352313888888888,
-        "elevation_m": 1981,
-        "captured_at": "2026-02-02T09:34:52"
+        "latitude": 47.32071388888889,
+        "longitude": 12.348325,
+        "elevation_m": 2040,
+        "captured_at": "2026-02-02T09:33:28"
       },
       "placed": true,
-      "lift": null,
+      "lift": {
+        "id": 30856221,
+        "name": "Zweitausender",
+        "cat": "SB",
+        "dist": 21
+      },
       "piste": {
         "name": "",
-        "diff": "intermediate",
+        "diff": "easy",
         "ptype": "downhill",
-        "dist": 0
+        "dist": 1
       },
       "n": 11
     },
@@ -314,26 +319,21 @@
       "n": 12
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=98743&mode=view",
+      "url": "https://alpinfans.com/download/file.php?id=98741&mode=view",
       "description": null,
       "geo": {
-        "latitude": 47.32071388888889,
-        "longitude": 12.348325,
-        "elevation_m": 2040,
-        "captured_at": "2026-02-02T09:33:28"
+        "latitude": 47.32195277777778,
+        "longitude": 12.352313888888888,
+        "elevation_m": 1981,
+        "captured_at": "2026-02-02T09:34:52"
       },
       "placed": true,
-      "lift": {
-        "id": 30856221,
-        "name": "Zweitausender",
-        "cat": "SB",
-        "dist": 21
-      },
+      "lift": null,
       "piste": {
         "name": "",
-        "diff": "easy",
+        "diff": "intermediate",
         "ptype": "downhill",
-        "dist": 1
+        "dist": 0
       },
       "n": 13
     },
@@ -688,6 +688,25 @@
       "n": 28
     },
     {
+      "url": "https://alpinfans.com/download/file.php?id=98873&mode=view",
+      "description": null,
+      "geo": {
+        "latitude": 47.42509166666667,
+        "longitude": 12.357161111111111,
+        "elevation_m": 1659.96,
+        "captured_at": "2026-02-02T13:05:42"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "Fleck",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 2
+      },
+      "n": 29
+    },
+    {
       "url": "https://alpinfans.com/download/file.php?id=98872&mode=view",
       "description": "Fleckalm Abfahrt auch schon abgerutscht und eisig",
       "geo": {
@@ -708,25 +727,6 @@
         "diff": "easy",
         "ptype": "downhill",
         "dist": 1
-      },
-      "n": 29
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=98873&mode=view",
-      "description": null,
-      "geo": {
-        "latitude": 47.42509166666667,
-        "longitude": 12.357161111111111,
-        "elevation_m": 1659.96,
-        "captured_at": "2026-02-02T13:05:42"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "Fleck",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 2
       },
       "n": 30
     },
@@ -755,6 +755,25 @@
       "n": 31
     },
     {
+      "url": "https://alpinfans.com/download/file.php?id=98897&mode=view",
+      "description": null,
+      "geo": {
+        "latitude": 47.43770277777777,
+        "longitude": 12.33025,
+        "elevation_m": 1111.9,
+        "captured_at": "2026-02-02T14:10:15"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "Kaser",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 11
+      },
+      "n": 32
+    },
+    {
       "url": "https://alpinfans.com/download/file.php?id=98896&mode=view",
       "description": "Pisten inzwischen alle sehr zerfahren",
       "geo": {
@@ -776,48 +795,29 @@
         "ptype": "downhill",
         "dist": 13
       },
-      "n": 32
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=98897&mode=view",
-      "description": null,
-      "geo": {
-        "latitude": 47.43770277777777,
-        "longitude": 12.33025,
-        "elevation_m": 1111.9,
-        "captured_at": "2026-02-02T14:10:15"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "Kaser",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 11
-      },
       "n": 33
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=98898&mode=view",
-      "description": "Wieder zurück im linken Teil des Skigebiets",
+      "url": "https://alpinfans.com/download/file.php?id=98900&mode=view",
+      "description": null,
       "geo": {
-        "latitude": 47.31798888888889,
-        "longitude": 12.359741666666666,
-        "elevation_m": 2020,
-        "captured_at": "2026-02-02T15:36:06"
+        "latitude": 47.339725,
+        "longitude": 12.38091388888889,
+        "elevation_m": 1923.61,
+        "captured_at": "2026-02-02T15:15:01"
       },
       "placed": true,
       "lift": {
-        "id": 30856928,
-        "name": "Hartkaser",
+        "id": 30854843,
+        "name": "Bärenbadkogel II",
         "cat": "SB",
-        "dist": 1
+        "dist": 3
       },
       "piste": {
-        "name": "Hartkaser",
-        "diff": "easy",
+        "name": "",
+        "diff": "advanced",
         "ptype": "downhill",
-        "dist": 6
+        "dist": 5
       },
       "n": 34
     },
@@ -846,26 +846,26 @@
       "n": 35
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=98900&mode=view",
-      "description": null,
+      "url": "https://alpinfans.com/download/file.php?id=98898&mode=view",
+      "description": "Wieder zurück im linken Teil des Skigebiets",
       "geo": {
-        "latitude": 47.339725,
-        "longitude": 12.38091388888889,
-        "elevation_m": 1923.61,
-        "captured_at": "2026-02-02T15:15:01"
+        "latitude": 47.31798888888889,
+        "longitude": 12.359741666666666,
+        "elevation_m": 2020,
+        "captured_at": "2026-02-02T15:36:06"
       },
       "placed": true,
       "lift": {
-        "id": 30854843,
-        "name": "Bärenbadkogel II",
+        "id": 30856928,
+        "name": "Hartkaser",
         "cat": "SB",
-        "dist": 3
+        "dist": 1
       },
       "piste": {
-        "name": "",
-        "diff": "advanced",
+        "name": "Hartkaser",
+        "diff": "easy",
         "ptype": "downhill",
-        "dist": 5
+        "dist": 6
       },
       "n": 36
     },

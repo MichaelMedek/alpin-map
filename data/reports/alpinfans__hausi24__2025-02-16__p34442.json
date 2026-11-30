@@ -113,52 +113,28 @@
       "n": 3
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=56849&mode=view",
-      "description": "Ferienhäuser a la Frankreich, nur dass man es hier wohl nie eine Woche am Stück aushalten würde :D",
+      "url": "https://alpinfans.com/download/file.php?id=56852&mode=view",
+      "description": "Eingang zur Skisafari vom Laucheren Stöckli, da geht's dann nachher hin wenn hier alle Pisten erledigt sind",
       "geo": {
-        "latitude": 47.01213055555556,
-        "longitude": 8.782247222222223,
-        "elevation_m": 1532.38,
-        "captured_at": "2025-02-16T09:18:13"
+        "latitude": 47.00666388888889,
+        "longitude": 8.767533333333335,
+        "elevation_m": 1791.73,
+        "captured_at": "2025-02-16T09:15:27"
       },
       "placed": true,
       "lift": {
-        "id": 329766519,
-        "name": "Fuederegg",
-        "cat": "SL",
-        "dist": 24
+        "id": 308686014,
+        "name": "Sesselbahn Laucherenstöckli",
+        "cat": "SB",
+        "dist": 106
       },
       "piste": {
         "name": "",
-        "diff": "intermediate",
-        "ptype": "downhill",
+        "diff": "",
+        "ptype": "hike",
         "dist": 1
       },
       "n": 4
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=56850&mode=view",
-      "description": "Blick ins Hauptgebiet von den Ferienhäusern aus",
-      "geo": {
-        "latitude": 47.01242777777778,
-        "longitude": 8.783286111111112,
-        "elevation_m": 1531.78,
-        "captured_at": "2025-02-16T09:18:56"
-      },
-      "placed": true,
-      "lift": {
-        "id": 329766519,
-        "name": "Fuederegg",
-        "cat": "SL",
-        "dist": 53
-      },
-      "piste": {
-        "name": "Fuederegg",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 10
-      },
-      "n": 5
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=56851&mode=view",
@@ -182,29 +158,53 @@
         "ptype": "downhill",
         "dist": 0
       },
-      "n": 6
+      "n": 5
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=56852&mode=view",
-      "description": "Eingang zur Skisafari vom Laucheren Stöckli, da geht's dann nachher hin wenn hier alle Pisten erledigt sind",
+      "url": "https://alpinfans.com/download/file.php?id=56849&mode=view",
+      "description": "Ferienhäuser a la Frankreich, nur dass man es hier wohl nie eine Woche am Stück aushalten würde :D",
       "geo": {
-        "latitude": 47.00666388888889,
-        "longitude": 8.767533333333335,
-        "elevation_m": 1791.73,
-        "captured_at": "2025-02-16T09:15:27"
+        "latitude": 47.01213055555556,
+        "longitude": 8.782247222222223,
+        "elevation_m": 1532.38,
+        "captured_at": "2025-02-16T09:18:13"
       },
       "placed": true,
       "lift": {
-        "id": 308686014,
-        "name": "Sesselbahn Laucherenstöckli",
-        "cat": "SB",
-        "dist": 106
+        "id": 329766519,
+        "name": "Fuederegg",
+        "cat": "SL",
+        "dist": 24
       },
       "piste": {
         "name": "",
-        "diff": "",
-        "ptype": "hike",
+        "diff": "intermediate",
+        "ptype": "downhill",
         "dist": 1
+      },
+      "n": 6
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=56850&mode=view",
+      "description": "Blick ins Hauptgebiet von den Ferienhäusern aus",
+      "geo": {
+        "latitude": 47.01242777777778,
+        "longitude": 8.783286111111112,
+        "elevation_m": 1531.78,
+        "captured_at": "2025-02-16T09:18:56"
+      },
+      "placed": true,
+      "lift": {
+        "id": 329766519,
+        "name": "Fuederegg",
+        "cat": "SL",
+        "dist": 53
+      },
+      "piste": {
+        "name": "Fuederegg",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 10
       },
       "n": 7
     },
@@ -290,25 +290,6 @@
       "n": 11
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=56919&mode=view",
-      "description": null,
-      "geo": {
-        "latitude": 47.005075,
-        "longitude": 8.7495,
-        "elevation_m": 1557.58,
-        "captured_at": "2025-02-16T11:13:39"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "Skisafari Laucherenstöckli-Ibergeregg",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 1
-      },
-      "n": 12
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=56924&mode=view",
       "description": "Rückblick",
       "geo": {
@@ -324,6 +305,25 @@
         "diff": "easy",
         "ptype": "downhill",
         "dist": 0
+      },
+      "n": 12
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=56919&mode=view",
+      "description": null,
+      "geo": {
+        "latitude": 47.005075,
+        "longitude": 8.7495,
+        "elevation_m": 1557.58,
+        "captured_at": "2025-02-16T11:13:39"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "Skisafari Laucherenstöckli-Ibergeregg",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 1
       },
       "n": 13
     },
@@ -371,30 +371,6 @@
       "n": 15
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=56930&mode=view",
-      "description": "Passhöhe Ibergeregg mit zweitem längeren Schlepplift Kulm",
-      "geo": {
-        "latitude": 47.01940555555556,
-        "longitude": 8.733888888888888,
-        "elevation_m": 1456.6,
-        "captured_at": "2025-02-16T13:00:48"
-      },
-      "placed": true,
-      "lift": {
-        "id": 42608904,
-        "name": "Alpstubli Ibergeregg",
-        "cat": "SL",
-        "dist": 0
-      },
-      "piste": {
-        "name": "",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 0
-      },
-      "n": 16
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=56931&mode=view",
       "description": "Tolle Pisten hier oben in der Mythen Region, am Lift höchstens 1 Minute warten und dafür schöne leere gut präparierte Pisten!",
       "geo": {
@@ -416,7 +392,7 @@
         "ptype": "downhill",
         "dist": 1
       },
-      "n": 17
+      "n": 16
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=56932&mode=view",
@@ -435,7 +411,7 @@
         "ptype": "downhill",
         "dist": 13
       },
-      "n": 18
+      "n": 17
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=56933&mode=view",
@@ -454,7 +430,7 @@
         "ptype": "hike",
         "dist": 96
       },
-      "n": 19
+      "n": 18
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=56934&mode=view",
@@ -478,7 +454,7 @@
         "ptype": "downhill",
         "dist": 12
       },
-      "n": 20
+      "n": 19
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=56935&mode=view",
@@ -502,7 +478,7 @@
         "ptype": "downhill",
         "dist": 0
       },
-      "n": 21
+      "n": 20
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=56938&mode=view",
@@ -526,7 +502,7 @@
         "ptype": "downhill",
         "dist": 0
       },
-      "n": 22
+      "n": 21
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=56939&mode=view",
@@ -550,7 +526,7 @@
         "ptype": "downhill",
         "dist": 3
       },
-      "n": 23
+      "n": 22
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=56940&mode=view",
@@ -574,7 +550,7 @@
         "ptype": "downhill",
         "dist": 61
       },
-      "n": 24
+      "n": 23
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=56941&mode=view",
@@ -593,7 +569,7 @@
         "ptype": "hike",
         "dist": 98
       },
-      "n": 25
+      "n": 24
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=56942&mode=view",
@@ -617,7 +593,7 @@
         "ptype": "hike",
         "dist": 24
       },
-      "n": 26
+      "n": 25
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=56943&mode=view",
@@ -640,6 +616,30 @@
         "diff": "intermediate",
         "ptype": "downhill",
         "dist": 54
+      },
+      "n": 26
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=56930&mode=view",
+      "description": "Passhöhe Ibergeregg mit zweitem längeren Schlepplift Kulm",
+      "geo": {
+        "latitude": 47.01940555555556,
+        "longitude": 8.733888888888888,
+        "elevation_m": 1456.6,
+        "captured_at": "2025-02-16T13:00:48"
+      },
+      "placed": true,
+      "lift": {
+        "id": 42608904,
+        "name": "Alpstubli Ibergeregg",
+        "cat": "SL",
+        "dist": 0
+      },
+      "piste": {
+        "name": "",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 0
       },
       "n": 27
     },

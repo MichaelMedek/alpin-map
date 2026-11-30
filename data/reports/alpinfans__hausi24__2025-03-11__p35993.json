@@ -84,30 +84,6 @@
       "n": 2
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=60620&mode=view",
-      "description": "Pisten an der Hochalm Bahn",
-      "geo": {
-        "latitude": 47.265388888888886,
-        "longitude": 13.547761111111111,
-        "elevation_m": 2071.87,
-        "captured_at": "2025-03-11T08:57:59"
-      },
-      "placed": true,
-      "lift": {
-        "id": 23040327,
-        "name": "Hochalmbahn",
-        "cat": "SB",
-        "dist": 83
-      },
-      "piste": {
-        "name": "Panorama",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 6
-      },
-      "n": 3
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=60621&mode=view",
       "description": null,
       "geo": {
@@ -128,6 +104,30 @@
         "diff": "easy",
         "ptype": "downhill",
         "dist": 1
+      },
+      "n": 3
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=60620&mode=view",
+      "description": "Pisten an der Hochalm Bahn",
+      "geo": {
+        "latitude": 47.265388888888886,
+        "longitude": 13.547761111111111,
+        "elevation_m": 2071.87,
+        "captured_at": "2025-03-11T08:57:59"
+      },
+      "placed": true,
+      "lift": {
+        "id": 23040327,
+        "name": "Hochalmbahn",
+        "cat": "SB",
+        "dist": 83
+      },
+      "piste": {
+        "name": "Panorama",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 6
       },
       "n": 4
     },

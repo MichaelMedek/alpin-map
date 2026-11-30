@@ -17,30 +17,6 @@
   "placed_count": 22,
   "photos": [
     {
-      "url": "https://alpinfans.com/download/file.php?id=104289&mode=view",
-      "description": "Harter Schnee am Morgen, wird ordentlich weich werden heute",
-      "geo": {
-        "latitude": 46.846561111111114,
-        "longitude": 11.684697222222223,
-        "elevation_m": 2161,
-        "captured_at": "2026-02-28T08:48:55"
-      },
-      "placed": true,
-      "lift": {
-        "id": 1549430847,
-        "name": "Ski Express II",
-        "cat": "EUB",
-        "dist": 51
-      },
-      "piste": {
-        "name": "",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 5
-      },
-      "n": 0
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=104290&mode=view",
       "description": null,
       "geo": {
@@ -61,6 +37,30 @@
         "diff": "easy",
         "ptype": "downhill",
         "dist": 4
+      },
+      "n": 0
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=104289&mode=view",
+      "description": "Harter Schnee am Morgen, wird ordentlich weich werden heute",
+      "geo": {
+        "latitude": 46.846561111111114,
+        "longitude": 11.684697222222223,
+        "elevation_m": 2161,
+        "captured_at": "2026-02-28T08:48:55"
+      },
+      "placed": true,
+      "lift": {
+        "id": 1549430847,
+        "name": "Ski Express II",
+        "cat": "EUB",
+        "dist": 51
+      },
+      "piste": {
+        "name": "",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 5
       },
       "n": 1
     },
@@ -89,13 +89,13 @@
       "n": 2
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=104292&mode=view",
-      "description": "Ski Express mit schönem Sonnenhang",
+      "url": "https://alpinfans.com/download/file.php?id=104299&mode=view",
+      "description": null,
       "geo": {
         "latitude": 46.83643888888889,
         "longitude": 11.683719444444444,
         "elevation_m": 1787,
-        "captured_at": "2026-02-28T08:50:44"
+        "captured_at": "2026-02-28T08:50:39"
       },
       "placed": true,
       "lift": {
@@ -113,13 +113,13 @@
       "n": 3
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=104299&mode=view",
-      "description": null,
+      "url": "https://alpinfans.com/download/file.php?id=104292&mode=view",
+      "description": "Ski Express mit schönem Sonnenhang",
       "geo": {
         "latitude": 46.83643888888889,
         "longitude": 11.683719444444444,
         "elevation_m": 1787,
-        "captured_at": "2026-02-28T08:50:39"
+        "captured_at": "2026-02-28T08:50:44"
       },
       "placed": true,
       "lift": {
@@ -386,26 +386,26 @@
       "n": 15
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=104392&mode=view",
-      "description": "Schöner Gipfel Bereich am Jochtal mit zwei modernen aber leider kurzen Sesselbahnen. Hier auch Recht voll.",
+      "url": "https://alpinfans.com/download/file.php?id=104394&mode=view",
+      "description": null,
       "geo": {
-        "latitude": 46.84215277777778,
-        "longitude": 11.593469444444445,
-        "elevation_m": 2140,
-        "captured_at": "2026-02-28T10:22:16"
+        "latitude": 46.843872222222224,
+        "longitude": 11.600227777777777,
+        "elevation_m": 2060,
+        "captured_at": "2026-02-28T10:09:39"
       },
       "placed": true,
       "lift": {
-        "id": 97901949,
-        "name": "Hinterberg",
-        "cat": "SB",
-        "dist": 17
+        "id": 101787476,
+        "name": "Manovia Restaurant",
+        "cat": "SL",
+        "dist": 13
       },
       "piste": {
-        "name": "Hinterberg",
-        "diff": "intermediate",
+        "name": "Restaurant",
+        "diff": "easy",
         "ptype": "downhill",
-        "dist": 2
+        "dist": 3
       },
       "n": 16
     },
@@ -434,26 +434,26 @@
       "n": 17
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=104394&mode=view",
-      "description": null,
+      "url": "https://alpinfans.com/download/file.php?id=104392&mode=view",
+      "description": "Schöner Gipfel Bereich am Jochtal mit zwei modernen aber leider kurzen Sesselbahnen. Hier auch Recht voll.",
       "geo": {
-        "latitude": 46.843872222222224,
-        "longitude": 11.600227777777777,
-        "elevation_m": 2060,
-        "captured_at": "2026-02-28T10:09:39"
+        "latitude": 46.84215277777778,
+        "longitude": 11.593469444444445,
+        "elevation_m": 2140,
+        "captured_at": "2026-02-28T10:22:16"
       },
       "placed": true,
       "lift": {
-        "id": 101787476,
-        "name": "Manovia Restaurant",
-        "cat": "SL",
-        "dist": 13
+        "id": 97901949,
+        "name": "Hinterberg",
+        "cat": "SB",
+        "dist": 17
       },
       "piste": {
-        "name": "Restaurant",
-        "diff": "easy",
+        "name": "Hinterberg",
+        "diff": "intermediate",
         "ptype": "downhill",
-        "dist": 3
+        "dist": 2
       },
       "n": 18
     },

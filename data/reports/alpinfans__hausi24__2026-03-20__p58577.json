@@ -17,30 +17,6 @@
   "placed_count": 57,
   "photos": [
     {
-      "url": "https://alpinfans.com/download/file.php?id=109885&mode=view",
-      "description": "Wie es sich gehört direkt in die neue Bahn! Und natürlich erst mal nach Segnes.",
-      "geo": {
-        "latitude": 46.83401388888889,
-        "longitude": 9.281958333333334,
-        "elevation_m": 1150.52,
-        "captured_at": "2026-03-20T08:12:39"
-      },
-      "placed": true,
-      "lift": {
-        "id": 1148032971,
-        "name": "FlemXpress Flims - Foppa",
-        "cat": "EUB",
-        "dist": 39
-      },
-      "piste": {
-        "name": "Vein Flims Talstation",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 58
-      },
-      "n": 0
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=109886&mode=view",
       "description": "Einstieg in Flims",
       "geo": {
@@ -61,6 +37,30 @@
         "diff": "easy",
         "ptype": "downhill",
         "dist": 80
+      },
+      "n": 0
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=109885&mode=view",
+      "description": "Wie es sich gehört direkt in die neue Bahn! Und natürlich erst mal nach Segnes.",
+      "geo": {
+        "latitude": 46.83401388888889,
+        "longitude": 9.281958333333334,
+        "elevation_m": 1150.52,
+        "captured_at": "2026-03-20T08:12:39"
+      },
+      "placed": true,
+      "lift": {
+        "id": 1148032971,
+        "name": "FlemXpress Flims - Foppa",
+        "cat": "EUB",
+        "dist": 39
+      },
+      "piste": {
+        "name": "Vein Flims Talstation",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 58
       },
       "n": 1
     },
@@ -108,30 +108,6 @@
       "n": 3
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=109889&mode=view",
-      "description": "Um 8:50 erreiche ich Segens, die Fahrt verlief ohne Probleme!",
-      "geo": {
-        "latitude": 46.866952777777776,
-        "longitude": 9.240886111111111,
-        "elevation_m": 2139,
-        "captured_at": "2026-03-20T08:50:46"
-      },
-      "placed": true,
-      "lift": {
-        "id": 1148032973,
-        "name": "FlemXpress Startgels - Segnes",
-        "cat": "EUB",
-        "dist": 20
-      },
-      "piste": {
-        "name": "10 Segnes - Startgels",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 23
-      },
-      "n": 4
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=109890&mode=view",
       "description": "Es wartet die frische Segnes Piste. Die aber Recht hart ist.",
       "geo": {
@@ -152,6 +128,30 @@
         "diff": "intermediate",
         "ptype": "downhill",
         "dist": 50
+      },
+      "n": 4
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=109889&mode=view",
+      "description": "Um 8:50 erreiche ich Segens, die Fahrt verlief ohne Probleme!",
+      "geo": {
+        "latitude": 46.866952777777776,
+        "longitude": 9.240886111111111,
+        "elevation_m": 2139,
+        "captured_at": "2026-03-20T08:50:46"
+      },
+      "placed": true,
+      "lift": {
+        "id": 1148032973,
+        "name": "FlemXpress Startgels - Segnes",
+        "cat": "EUB",
+        "dist": 20
+      },
+      "piste": {
+        "name": "10 Segnes - Startgels",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 23
       },
       "n": 5
     },
@@ -223,6 +223,25 @@
       "n": 8
     },
     {
+      "url": "https://alpinfans.com/download/file.php?id=109897&mode=view",
+      "description": null,
+      "geo": {
+        "latitude": 46.86386111111111,
+        "longitude": 9.234819444444444,
+        "elevation_m": 2218,
+        "captured_at": "2026-03-20T09:05:25"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "12 Nagens Sura - Nagens",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 14
+      },
+      "n": 9
+    },
+    {
       "url": "https://alpinfans.com/download/file.php?id=109896&mode=view",
       "description": "Auf Nagens sind die Pisten wieder super gut!",
       "geo": {
@@ -243,25 +262,6 @@
         "diff": "easy",
         "ptype": "downhill",
         "dist": 19
-      },
-      "n": 9
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=109897&mode=view",
-      "description": null,
-      "geo": {
-        "latitude": 46.86386111111111,
-        "longitude": 9.234819444444444,
-        "elevation_m": 2218,
-        "captured_at": "2026-03-20T09:05:25"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "12 Nagens Sura - Nagens",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 14
       },
       "n": 10
     },
@@ -309,25 +309,6 @@
       "n": 12
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=109912&mode=view",
-      "description": "Tolle schwarze Piste an der La Sialla, und angenehm wenig los heute!",
-      "geo": {
-        "latitude": 46.88045833333334,
-        "longitude": 9.202124999999999,
-        "elevation_m": 2851,
-        "captured_at": "2026-03-20T09:45:35"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "La Siala - Vorab",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 2
-      },
-      "n": 13
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=109913&mode=view",
       "description": null,
       "geo": {
@@ -348,6 +329,25 @@
         "diff": "easy",
         "ptype": "downhill",
         "dist": 0
+      },
+      "n": 13
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=109912&mode=view",
+      "description": "Tolle schwarze Piste an der La Sialla, und angenehm wenig los heute!",
+      "geo": {
+        "latitude": 46.88045833333334,
+        "longitude": 9.202124999999999,
+        "elevation_m": 2851,
+        "captured_at": "2026-03-20T09:45:35"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "La Siala - Vorab",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 2
       },
       "n": 14
     },
@@ -730,6 +730,25 @@
       "n": 31
     },
     {
+      "url": "https://alpinfans.com/download/file.php?id=109976&mode=view",
+      "description": null,
+      "geo": {
+        "latitude": 46.87162222222222,
+        "longitude": 9.234399999999999,
+        "elevation_m": 2259,
+        "captured_at": "2026-03-20T13:08:25"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "Verbindung La Siala Ost - Grauberg",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 2
+      },
+      "n": 32
+    },
+    {
       "url": "https://alpinfans.com/download/file.php?id=109975&mode=view",
       "description": "Segnes Hütte - mit dem Aufzug von oben kommt man zum FlemX",
       "geo": {
@@ -745,25 +764,6 @@
         "cat": "EUB",
         "dist": 65
       },
-      "piste": {
-        "name": "Verbindung La Siala Ost - Grauberg",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 2
-      },
-      "n": 32
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=109976&mode=view",
-      "description": null,
-      "geo": {
-        "latitude": 46.87162222222222,
-        "longitude": 9.234399999999999,
-        "elevation_m": 2259,
-        "captured_at": "2026-03-20T13:08:25"
-      },
-      "placed": true,
-      "lift": null,
       "piste": {
         "name": "Verbindung La Siala Ost - Grauberg",
         "diff": "intermediate",
@@ -888,30 +888,6 @@
       "n": 38
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=109984&mode=view",
-      "description": "Es geht in die Skiroute, eine führt wieder zurück nach Segnes, da muss man aber unten ordentlich laufen, daher soll es zur anderen Route nach Startgels gehen.",
-      "geo": {
-        "latitude": 46.87862222222222,
-        "longitude": 9.255169444444444,
-        "elevation_m": 2551,
-        "captured_at": "2026-03-20T13:24:40"
-      },
-      "placed": true,
-      "lift": {
-        "id": 1148032972,
-        "name": "FlemXpress Segnes - Cassons",
-        "cat": "EUB",
-        "dist": 32
-      },
-      "piste": {
-        "name": "Vivorak",
-        "diff": "freeride",
-        "ptype": "downhill",
-        "dist": 5
-      },
-      "n": 39
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=109985&mode=view",
       "description": null,
       "geo": {
@@ -932,6 +908,30 @@
         "diff": "freeride",
         "ptype": "downhill",
         "dist": 16
+      },
+      "n": 39
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=109984&mode=view",
+      "description": "Es geht in die Skiroute, eine führt wieder zurück nach Segnes, da muss man aber unten ordentlich laufen, daher soll es zur anderen Route nach Startgels gehen.",
+      "geo": {
+        "latitude": 46.87862222222222,
+        "longitude": 9.255169444444444,
+        "elevation_m": 2551,
+        "captured_at": "2026-03-20T13:24:40"
+      },
+      "placed": true,
+      "lift": {
+        "id": 1148032972,
+        "name": "FlemXpress Segnes - Cassons",
+        "cat": "EUB",
+        "dist": 32
+      },
+      "piste": {
+        "name": "Vivorak",
+        "diff": "freeride",
+        "ptype": "downhill",
+        "dist": 5
       },
       "n": 40
     },

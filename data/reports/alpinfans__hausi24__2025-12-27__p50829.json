@@ -400,25 +400,6 @@
       "n": 16
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=89227&mode=view",
-      "description": "Perfekt! Die letzte Fahrt mit der höllenbodenbahn erwischt, und jetzt um 16:35 Uhr zur Talabfahrt ansetzen! Sonne ist schon weg und Flutlicht ist an!",
-      "geo": {
-        "latitude": 46.98422222222222,
-        "longitude": 10.312561111111112,
-        "elevation_m": 2283,
-        "captured_at": "2025-12-27T16:35:11"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 1
-      },
-      "n": 17
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=89228&mode=view",
       "description": null,
       "geo": {
@@ -439,6 +420,25 @@
         "diff": "intermediate",
         "ptype": "downhill",
         "dist": 3
+      },
+      "n": 17
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=89227&mode=view",
+      "description": "Perfekt! Die letzte Fahrt mit der höllenbodenbahn erwischt, und jetzt um 16:35 Uhr zur Talabfahrt ansetzen! Sonne ist schon weg und Flutlicht ist an!",
+      "geo": {
+        "latitude": 46.98422222222222,
+        "longitude": 10.312561111111112,
+        "elevation_m": 2283,
+        "captured_at": "2025-12-27T16:35:11"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 1
       },
       "n": 18
     },

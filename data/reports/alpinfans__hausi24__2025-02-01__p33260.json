@@ -300,25 +300,6 @@
       "n": 11
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=53565&mode=view",
-      "description": null,
-      "geo": {
-        "latitude": 46.45579444444445,
-        "longitude": 7.498569444444445,
-        "elevation_m": 1965.39,
-        "captured_at": "2025-02-01T10:51:05"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "Hahnenmoos - Geils",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 8
-      },
-      "n": 12
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=53566&mode=view",
       "description": "Brenggen",
       "geo": {
@@ -339,6 +320,25 @@
         "diff": "easy",
         "ptype": "downhill",
         "dist": 7
+      },
+      "n": 12
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=53565&mode=view",
+      "description": null,
+      "geo": {
+        "latitude": 46.45579444444445,
+        "longitude": 7.498569444444445,
+        "elevation_m": 1965.39,
+        "captured_at": "2025-02-01T10:51:05"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "Hahnenmoos - Geils",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 8
       },
       "n": 13
     },
@@ -544,54 +544,6 @@
       "n": 22
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=53637&mode=view",
-      "description": "Pisten oben am Doppelschlepplift, dem Hauptlift im Gebiet",
-      "geo": {
-        "latitude": 46.43116388888889,
-        "longitude": 7.579919444444444,
-        "elevation_m": 2399.13,
-        "captured_at": "2025-02-01T13:19:22"
-      },
-      "placed": true,
-      "lift": {
-        "id": 332349995,
-        "name": "Dossen 1",
-        "cat": "SL",
-        "dist": 32
-      },
-      "piste": {
-        "name": "Gollet",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 4
-      },
-      "n": 23
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=53638&mode=view",
-      "description": null,
-      "geo": {
-        "latitude": 46.43166111111111,
-        "longitude": 7.5801694444444445,
-        "elevation_m": 2395.75,
-        "captured_at": "2025-02-01T13:19:35"
-      },
-      "placed": true,
-      "lift": {
-        "id": 332349995,
-        "name": "Dossen 1",
-        "cat": "SL",
-        "dist": 85
-      },
-      "piste": {
-        "name": "Gollet",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 0
-      },
-      "n": 24
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=53639&mode=view",
       "description": null,
       "geo": {
@@ -613,26 +565,7 @@
         "ptype": "downhill",
         "dist": 17
       },
-      "n": 25
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=53640&mode=view",
-      "description": "Pisten fast alle leer und noch gut präpariert! Leider etwas vom Wind verblasen",
-      "geo": {
-        "latitude": 46.43680277777777,
-        "longitude": 7.580688888888889,
-        "elevation_m": 2331.24,
-        "captured_at": "2025-02-01T13:22:21"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "Gollet",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 3
-      },
-      "n": 26
+      "n": 23
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=53641&mode=view",
@@ -656,7 +589,7 @@
         "ptype": "downhill",
         "dist": 7
       },
-      "n": 27
+      "n": 24
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=53642&mode=view",
@@ -680,31 +613,74 @@
         "ptype": "downhill",
         "dist": 10
       },
-      "n": 28
+      "n": 25
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=53643&mode=view",
-      "description": "Blick Richtung Süden zum Wildstrubel und co, dahinter Grand Montana - auch hier könnte man eine gute Verbindung bauen!",
+      "url": "https://alpinfans.com/download/file.php?id=53637&mode=view",
+      "description": "Pisten oben am Doppelschlepplift, dem Hauptlift im Gebiet",
       "geo": {
-        "latitude": 46.442924999999995,
-        "longitude": 7.572977777777777,
-        "elevation_m": 2058.97,
-        "captured_at": "2025-02-01T13:47:15"
+        "latitude": 46.43116388888889,
+        "longitude": 7.579919444444444,
+        "elevation_m": 2399.13,
+        "captured_at": "2025-02-01T13:19:22"
       },
       "placed": true,
       "lift": {
-        "id": 33127857,
-        "name": "Bockmatti",
+        "id": 332349995,
+        "name": "Dossen 1",
         "cat": "SL",
-        "dist": 1
+        "dist": 32
       },
       "piste": {
-        "name": "Globis Rennpiste",
+        "name": "Gollet",
         "diff": "intermediate",
         "ptype": "downhill",
-        "dist": 35
+        "dist": 4
       },
-      "n": 29
+      "n": 26
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=53638&mode=view",
+      "description": null,
+      "geo": {
+        "latitude": 46.43166111111111,
+        "longitude": 7.5801694444444445,
+        "elevation_m": 2395.75,
+        "captured_at": "2025-02-01T13:19:35"
+      },
+      "placed": true,
+      "lift": {
+        "id": 332349995,
+        "name": "Dossen 1",
+        "cat": "SL",
+        "dist": 85
+      },
+      "piste": {
+        "name": "Gollet",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 0
+      },
+      "n": 27
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=53640&mode=view",
+      "description": "Pisten fast alle leer und noch gut präpariert! Leider etwas vom Wind verblasen",
+      "geo": {
+        "latitude": 46.43680277777777,
+        "longitude": 7.580688888888889,
+        "elevation_m": 2331.24,
+        "captured_at": "2025-02-01T13:22:21"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "Gollet",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 3
+      },
+      "n": 28
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=53644&mode=view",
@@ -727,6 +703,30 @@
         "diff": "easy",
         "ptype": "downhill",
         "dist": 22
+      },
+      "n": 29
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=53643&mode=view",
+      "description": "Blick Richtung Süden zum Wildstrubel und co, dahinter Grand Montana - auch hier könnte man eine gute Verbindung bauen!",
+      "geo": {
+        "latitude": 46.442924999999995,
+        "longitude": 7.572977777777777,
+        "elevation_m": 2058.97,
+        "captured_at": "2025-02-01T13:47:15"
+      },
+      "placed": true,
+      "lift": {
+        "id": 33127857,
+        "name": "Bockmatti",
+        "cat": "SL",
+        "dist": 1
+      },
+      "piste": {
+        "name": "Globis Rennpiste",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 35
       },
       "n": 30
     },

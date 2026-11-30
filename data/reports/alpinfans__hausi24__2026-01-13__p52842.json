@@ -280,30 +280,6 @@
       "n": 10
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=93685&mode=view",
-      "description": "Zwei langsame fixe geklemmte Sesselbahnen, die die hauptpisten hier erschließen...",
-      "geo": {
-        "latitude": 44.98997222222222,
-        "longitude": 6.857172222222222,
-        "elevation_m": 2251,
-        "captured_at": "2026-01-13T09:43:16"
-      },
-      "placed": true,
-      "lift": {
-        "id": 54611751,
-        "name": "Colò",
-        "cat": "SB",
-        "dist": 11
-      },
-      "piste": {
-        "name": "Boulevard",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 0
-      },
-      "n": 11
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=93686&mode=view",
       "description": "Und an der zweiersesselbahn sind auch noch lange Wartezeiten, obwohl man hier so gut mit einer modernen Bahn fahren könnte",
       "geo": {
@@ -325,31 +301,31 @@
         "ptype": "downhill",
         "dist": 1
       },
-      "n": 12
+      "n": 11
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=93692&mode=view",
-      "description": "Rocce Nere, hier ist auch gut was los, kann man nicht sagen dass das Skigebiet leer wäre und kein Geld fließen würde",
+      "url": "https://alpinfans.com/download/file.php?id=93685&mode=view",
+      "description": "Zwei langsame fixe geklemmte Sesselbahnen, die die hauptpisten hier erschließen...",
       "geo": {
-        "latitude": 45.00335833333333,
-        "longitude": 6.864455555555555,
-        "elevation_m": 2232,
-        "captured_at": "2026-01-13T10:05:18"
+        "latitude": 44.98997222222222,
+        "longitude": 6.857172222222222,
+        "elevation_m": 2251,
+        "captured_at": "2026-01-13T09:43:16"
       },
       "placed": true,
       "lift": {
-        "id": 1258678036,
-        "name": "Jouvenceaux - Sportinia 2",
+        "id": 54611751,
+        "name": "Colò",
         "cat": "SB",
-        "dist": 89
+        "dist": 11
       },
       "piste": {
-        "name": "",
+        "name": "Boulevard",
         "diff": "easy",
         "ptype": "downhill",
-        "dist": 5
+        "dist": 0
       },
-      "n": 13
+      "n": 12
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=93693&mode=view",
@@ -373,7 +349,7 @@
         "ptype": "downhill",
         "dist": 3
       },
-      "n": 14
+      "n": 13
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=93694&mode=view",
@@ -388,6 +364,30 @@
       "lift": null,
       "piste": {
         "name": "13",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 5
+      },
+      "n": 14
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=93692&mode=view",
+      "description": "Rocce Nere, hier ist auch gut was los, kann man nicht sagen dass das Skigebiet leer wäre und kein Geld fließen würde",
+      "geo": {
+        "latitude": 45.00335833333333,
+        "longitude": 6.864455555555555,
+        "elevation_m": 2232,
+        "captured_at": "2026-01-13T10:05:18"
+      },
+      "placed": true,
+      "lift": {
+        "id": 1258678036,
+        "name": "Jouvenceaux - Sportinia 2",
+        "cat": "SB",
+        "dist": 89
+      },
+      "piste": {
+        "name": "",
         "diff": "easy",
         "ptype": "downhill",
         "dist": 5
@@ -462,25 +462,6 @@
       "n": 18
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=93701&mode=view",
-      "description": "Leider ist der Sektor ganz links außen im Pistenplan mit diesem Sessellift hier geschlossen, wahrscheinlich auch wegen Schneemangel",
-      "geo": {
-        "latitude": 45.006683333333335,
-        "longitude": 6.886352777777777,
-        "elevation_m": 2225,
-        "captured_at": "2026-01-13T10:58:01"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "41",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 1
-      },
-      "n": 19
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=93702&mode=view",
       "description": null,
       "geo": {
@@ -497,7 +478,7 @@
         "ptype": "downhill",
         "dist": 5
       },
-      "n": 20
+      "n": 19
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=93703&mode=view",
@@ -521,26 +502,7 @@
         "ptype": "downhill",
         "dist": 1
       },
-      "n": 21
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=93704&mode=view",
-      "description": null,
-      "geo": {
-        "latitude": 45.005025,
-        "longitude": 6.8893555555555555,
-        "elevation_m": 2347,
-        "captured_at": "2026-01-13T10:56:36"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "41",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 6
-      },
-      "n": 22
+      "n": 20
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=93705&mode=view",
@@ -564,31 +526,45 @@
         "ptype": "downhill",
         "dist": 0
       },
-      "n": 23
+      "n": 21
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=93706&mode=view",
-      "description": "Es geht wieder zurück in Richtung dem 2700 m hohen Gipfel, der trotz seiner ultimativ-zentrale Lage nur mit einer zweiersesselbahn erschlossen ist! Von dort aus soll es dann weitergehen nach Sestriere, mal schauen ob sich die gesperrte Piste bis zur Mittelstation fahren lässt, oder ob eine böse Überraschung wartet, im schlimmsten Fall dass die Mittelstation nicht besetzt ist und man nicht einsteigen kann, mal schauen",
+      "url": "https://alpinfans.com/download/file.php?id=93704&mode=view",
+      "description": null,
       "geo": {
-        "latitude": 44.99398611111111,
-        "longitude": 6.867608333333334,
-        "elevation_m": 2492.71,
-        "captured_at": "2026-01-13T11:25:02"
+        "latitude": 45.005025,
+        "longitude": 6.8893555555555555,
+        "elevation_m": 2347,
+        "captured_at": "2026-01-13T10:56:36"
       },
       "placed": true,
-      "lift": {
-        "id": 54611758,
-        "name": "Chamonier",
-        "cat": "SB",
-        "dist": 125
-      },
+      "lift": null,
       "piste": {
-        "name": "Boulevard",
-        "diff": "easy",
+        "name": "41",
+        "diff": "intermediate",
         "ptype": "downhill",
-        "dist": 2
+        "dist": 6
       },
-      "n": 24
+      "n": 22
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=93701&mode=view",
+      "description": "Leider ist der Sektor ganz links außen im Pistenplan mit diesem Sessellift hier geschlossen, wahrscheinlich auch wegen Schneemangel",
+      "geo": {
+        "latitude": 45.006683333333335,
+        "longitude": 6.886352777777777,
+        "elevation_m": 2225,
+        "captured_at": "2026-01-13T10:58:01"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "41",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 1
+      },
+      "n": 23
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=93707&mode=view",
@@ -611,6 +587,30 @@
         "diff": "easy",
         "ptype": "downhill",
         "dist": 18
+      },
+      "n": 24
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=93706&mode=view",
+      "description": "Es geht wieder zurück in Richtung dem 2700 m hohen Gipfel, der trotz seiner ultimativ-zentrale Lage nur mit einer zweiersesselbahn erschlossen ist! Von dort aus soll es dann weitergehen nach Sestriere, mal schauen ob sich die gesperrte Piste bis zur Mittelstation fahren lässt, oder ob eine böse Überraschung wartet, im schlimmsten Fall dass die Mittelstation nicht besetzt ist und man nicht einsteigen kann, mal schauen",
+      "geo": {
+        "latitude": 44.99398611111111,
+        "longitude": 6.867608333333334,
+        "elevation_m": 2492.71,
+        "captured_at": "2026-01-13T11:25:02"
+      },
+      "placed": true,
+      "lift": {
+        "id": 54611758,
+        "name": "Chamonier",
+        "cat": "SB",
+        "dist": 125
+      },
+      "piste": {
+        "name": "Boulevard",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 2
       },
       "n": 25
     },
@@ -687,30 +687,6 @@
       "n": 28
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=93720&mode=view",
-      "description": "Nun die gesperrte Piste nach Sestriere, super zu fahren!",
-      "geo": {
-        "latitude": 44.97108333333333,
-        "longitude": 6.854925,
-        "elevation_m": 2595.35,
-        "captured_at": "2026-01-13T11:42:41"
-      },
-      "placed": true,
-      "lift": {
-        "id": 44394880,
-        "name": "Fraiteve 2",
-        "cat": "SL",
-        "dist": 134
-      },
-      "piste": {
-        "name": "82 alta",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 3
-      },
-      "n": 29
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=93721&mode=view",
       "description": "Keine Ahnung warum die geschlossen ist, Schnee ist genug da, sind die einfach faul hier?",
       "geo": {
@@ -728,6 +704,30 @@
       },
       "piste": {
         "name": "",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 3
+      },
+      "n": 29
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=93720&mode=view",
+      "description": "Nun die gesperrte Piste nach Sestriere, super zu fahren!",
+      "geo": {
+        "latitude": 44.97108333333333,
+        "longitude": 6.854925,
+        "elevation_m": 2595.35,
+        "captured_at": "2026-01-13T11:42:41"
+      },
+      "placed": true,
+      "lift": {
+        "id": 44394880,
+        "name": "Fraiteve 2",
+        "cat": "SL",
+        "dist": 134
+      },
+      "piste": {
+        "name": "82 alta",
         "diff": "intermediate",
         "ptype": "downhill",
         "dist": 3
@@ -821,25 +821,6 @@
       "n": 34
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=93726&mode=view",
-      "description": "Wirklich super zu fahren bis unten raus an den Lift, die 100 Prozent richtige Entscheidung die Piste zu nehmen statt die Gondel!",
-      "geo": {
-        "latitude": 44.97164166666667,
-        "longitude": 6.889269444444444,
-        "elevation_m": 1983,
-        "captured_at": "2026-01-13T11:53:33"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "La Ciclabile bassa",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 2
-      },
-      "n": 35
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=93727&mode=view",
       "description": null,
       "geo": {
@@ -855,6 +836,25 @@
         "diff": "easy",
         "ptype": "downhill",
         "dist": 3
+      },
+      "n": 35
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=93726&mode=view",
+      "description": "Wirklich super zu fahren bis unten raus an den Lift, die 100 Prozent richtige Entscheidung die Piste zu nehmen statt die Gondel!",
+      "geo": {
+        "latitude": 44.97164166666667,
+        "longitude": 6.889269444444444,
+        "elevation_m": 1983,
+        "captured_at": "2026-01-13T11:53:33"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "La Ciclabile bassa",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 2
       },
       "n": 36
     },
@@ -979,30 +979,6 @@
       "n": 41
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=93739&mode=view",
-      "description": "Super geniale Pisten hier, das Highlight heute! Hier könnte ich noch öfters wiederholen aber da riecht mir heute die Zeit nicht, da ich noch nach Frankreich muss",
-      "geo": {
-        "latitude": 44.957683333333335,
-        "longitude": 6.909463888888889,
-        "elevation_m": 2468,
-        "captured_at": "2026-01-13T12:14:39"
-      },
-      "placed": true,
-      "lift": {
-        "id": 44394876,
-        "name": "Chisonetto-Banchetta",
-        "cat": "SB",
-        "dist": 27
-      },
-      "piste": {
-        "name": "",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 5
-      },
-      "n": 42
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=93740&mode=view",
       "description": null,
       "geo": {
@@ -1023,6 +999,30 @@
         "diff": "advanced",
         "ptype": "downhill",
         "dist": 3
+      },
+      "n": 42
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=93739&mode=view",
+      "description": "Super geniale Pisten hier, das Highlight heute! Hier könnte ich noch öfters wiederholen aber da riecht mir heute die Zeit nicht, da ich noch nach Frankreich muss",
+      "geo": {
+        "latitude": 44.957683333333335,
+        "longitude": 6.909463888888889,
+        "elevation_m": 2468,
+        "captured_at": "2026-01-13T12:14:39"
+      },
+      "placed": true,
+      "lift": {
+        "id": 44394876,
+        "name": "Chisonetto-Banchetta",
+        "cat": "SB",
+        "dist": 27
+      },
+      "piste": {
+        "name": "",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 5
       },
       "n": 43
     },
@@ -1051,26 +1051,26 @@
       "n": 44
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=93742&mode=view",
-      "description": "Und es geht noch an den äußersten Punkt zur Pendelbahn nach Pragelato",
+      "url": "https://alpinfans.com/download/file.php?id=93744&mode=view",
+      "description": null,
       "geo": {
-        "latitude": 44.98818611111111,
-        "longitude": 6.918327777777778,
-        "elevation_m": 1652,
-        "captured_at": "2026-01-13T12:38:46"
+        "latitude": 44.96689166666667,
+        "longitude": 6.904486111111112,
+        "elevation_m": 2160,
+        "captured_at": "2026-01-13T12:32:12"
       },
       "placed": true,
       "lift": {
-        "id": 54621604,
-        "name": "Pattemouche-Anfiteatro",
-        "cat": "PB",
-        "dist": 8
+        "id": 54621608,
+        "name": "Orsiera",
+        "cat": "SL",
+        "dist": 33
       },
       "piste": {
-        "name": "Pattemouche",
+        "name": "63",
         "diff": "intermediate",
         "ptype": "downhill",
-        "dist": 81
+        "dist": 3
       },
       "n": 45
     },
@@ -1099,26 +1099,26 @@
       "n": 46
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=93744&mode=view",
-      "description": null,
+      "url": "https://alpinfans.com/download/file.php?id=93742&mode=view",
+      "description": "Und es geht noch an den äußersten Punkt zur Pendelbahn nach Pragelato",
       "geo": {
-        "latitude": 44.96689166666667,
-        "longitude": 6.904486111111112,
-        "elevation_m": 2160,
-        "captured_at": "2026-01-13T12:32:12"
+        "latitude": 44.98818611111111,
+        "longitude": 6.918327777777778,
+        "elevation_m": 1652,
+        "captured_at": "2026-01-13T12:38:46"
       },
       "placed": true,
       "lift": {
-        "id": 54621608,
-        "name": "Orsiera",
-        "cat": "SL",
-        "dist": 33
+        "id": 54621604,
+        "name": "Pattemouche-Anfiteatro",
+        "cat": "PB",
+        "dist": 8
       },
       "piste": {
-        "name": "63",
+        "name": "Pattemouche",
         "diff": "intermediate",
         "ptype": "downhill",
-        "dist": 3
+        "dist": 81
       },
       "n": 47
     },
@@ -1281,30 +1281,6 @@
       "n": 54
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=93763&mode=view",
-      "description": "Es geht mit dem langsamen zweier Sessellift jetzt nun in Richtung Frankreich. Es ist schon 13:40 Uhr, das wird echt verdammt knapp, gerade weil nicht nur mit diesem Lift man ins Tal fahren muss sondern man mit dem nächsten Lift auch noch ins Tal fahren muss, und da ist die letzte Teil von 16:30 Uhr von oben.",
-      "geo": {
-        "latitude": 44.94529166666666,
-        "longitude": 6.792852777777778,
-        "elevation_m": 1511,
-        "captured_at": "2026-01-13T13:46:03"
-      },
-      "placed": true,
-      "lift": {
-        "id": 49369271,
-        "name": "Rafuyel",
-        "cat": "SB",
-        "dist": 4
-      },
-      "piste": {
-        "name": "90 tris",
-        "diff": "freeride",
-        "ptype": "downhill",
-        "dist": 15
-      },
-      "n": 55
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=93764&mode=view",
       "description": null,
       "geo": {
@@ -1325,6 +1301,30 @@
         "diff": "freeride",
         "ptype": "downhill",
         "dist": 149
+      },
+      "n": 55
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=93763&mode=view",
+      "description": "Es geht mit dem langsamen zweier Sessellift jetzt nun in Richtung Frankreich. Es ist schon 13:40 Uhr, das wird echt verdammt knapp, gerade weil nicht nur mit diesem Lift man ins Tal fahren muss sondern man mit dem nächsten Lift auch noch ins Tal fahren muss, und da ist die letzte Teil von 16:30 Uhr von oben.",
+      "geo": {
+        "latitude": 44.94529166666666,
+        "longitude": 6.792852777777778,
+        "elevation_m": 1511,
+        "captured_at": "2026-01-13T13:46:03"
+      },
+      "placed": true,
+      "lift": {
+        "id": 49369271,
+        "name": "Rafuyel",
+        "cat": "SB",
+        "dist": 4
+      },
+      "piste": {
+        "name": "90 tris",
+        "diff": "freeride",
+        "ptype": "downhill",
+        "dist": 15
       },
       "n": 56
     },
@@ -1511,25 +1511,6 @@
       "n": 64
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=93780&mode=view",
-      "description": "Montgenèvre",
-      "geo": {
-        "latitude": 44.936613888888886,
-        "longitude": 6.735130555555555,
-        "elevation_m": 1953.83,
-        "captured_at": "2026-01-13T14:27:18"
-      },
-      "placed": true,
-      "lift": {
-        "id": 203990392,
-        "name": "TMX Serre Thibaud",
-        "cat": "EUB",
-        "dist": 6
-      },
-      "piste": null,
-      "n": 65
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=93781&mode=view",
       "description": null,
       "geo": {
@@ -1551,6 +1532,25 @@
         "ptype": "downhill",
         "dist": 3
       },
+      "n": 65
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=93780&mode=view",
+      "description": "Montgenèvre",
+      "geo": {
+        "latitude": 44.936613888888886,
+        "longitude": 6.735130555555555,
+        "elevation_m": 1953.83,
+        "captured_at": "2026-01-13T14:27:18"
+      },
+      "placed": true,
+      "lift": {
+        "id": 203990392,
+        "name": "TMX Serre Thibaud",
+        "cat": "EUB",
+        "dist": 6
+      },
+      "piste": null,
       "n": 66
     },
     {
@@ -1573,30 +1573,6 @@
       "n": 67
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=93783&mode=view",
-      "description": "Hier oben gibt's einen knackig steilen Stangen Schlepplift, leider heute nicht in Betrieb",
-      "geo": {
-        "latitude": 44.952525,
-        "longitude": 6.718313888888889,
-        "elevation_m": 2389,
-        "captured_at": "2026-01-13T14:37:32"
-      },
-      "placed": true,
-      "lift": {
-        "id": 44395979,
-        "name": "Alpet",
-        "cat": "SL",
-        "dist": 48
-      },
-      "piste": {
-        "name": "",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 2
-      },
-      "n": 68
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=93784&mode=view",
       "description": null,
       "geo": {
@@ -1613,7 +1589,7 @@
         "dist": 6
       },
       "piste": null,
-      "n": 69
+      "n": 68
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=93785&mode=view",
@@ -1637,31 +1613,31 @@
         "ptype": "downhill",
         "dist": 7
       },
-      "n": 70
+      "n": 69
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=93787&mode=view",
-      "description": "Jetzt noch den Gipfel Lift mitnehmen, der alte Zweiersessel soll demnächst durch eine Gondelbahn ersetzt werden",
+      "url": "https://alpinfans.com/download/file.php?id=93783&mode=view",
+      "description": "Hier oben gibt's einen knackig steilen Stangen Schlepplift, leider heute nicht in Betrieb",
       "geo": {
-        "latitude": 44.94146388888888,
-        "longitude": 6.721769444444445,
-        "elevation_m": 2188,
-        "captured_at": "2026-01-13T14:40:15"
+        "latitude": 44.952525,
+        "longitude": 6.718313888888889,
+        "elevation_m": 2389,
+        "captured_at": "2026-01-13T14:37:32"
       },
       "placed": true,
       "lift": {
-        "id": 44395981,
-        "name": "TCD 10 Fournéous",
-        "cat": "EUB",
-        "dist": 13
+        "id": 44395979,
+        "name": "Alpet",
+        "cat": "SL",
+        "dist": 48
       },
       "piste": {
         "name": "",
         "diff": "easy",
         "ptype": "downhill",
-        "dist": 1
+        "dist": 2
       },
-      "n": 71
+      "n": 70
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=93788&mode=view",
@@ -1684,6 +1660,30 @@
         "diff": "easy",
         "ptype": "downhill",
         "dist": 16
+      },
+      "n": 71
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=93787&mode=view",
+      "description": "Jetzt noch den Gipfel Lift mitnehmen, der alte Zweiersessel soll demnächst durch eine Gondelbahn ersetzt werden",
+      "geo": {
+        "latitude": 44.94146388888888,
+        "longitude": 6.721769444444445,
+        "elevation_m": 2188,
+        "captured_at": "2026-01-13T14:40:15"
+      },
+      "placed": true,
+      "lift": {
+        "id": 44395981,
+        "name": "TCD 10 Fournéous",
+        "cat": "EUB",
+        "dist": 13
+      },
+      "piste": {
+        "name": "",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 1
       },
       "n": 72
     },
@@ -1760,30 +1760,6 @@
       "n": 75
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=93792&mode=view",
-      "description": "Sesselbahn Col Grondans, gemütlicher flacher Bereich, perfekt für Anfänger geeignet, aber macht auch so Spaß zum Carven!",
-      "geo": {
-        "latitude": 44.90544166666667,
-        "longitude": 6.720730555555556,
-        "elevation_m": 2241,
-        "captured_at": "2026-01-13T15:20:32"
-      },
-      "placed": true,
-      "lift": {
-        "id": 1033917540,
-        "name": "Gondrans",
-        "cat": "SB",
-        "dist": 2
-      },
-      "piste": {
-        "name": "",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 13
-      },
-      "n": 76
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=93793&mode=view",
       "description": null,
       "geo": {
@@ -1804,6 +1780,30 @@
         "diff": "novice",
         "ptype": "downhill",
         "dist": 2
+      },
+      "n": 76
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=93792&mode=view",
+      "description": "Sesselbahn Col Grondans, gemütlicher flacher Bereich, perfekt für Anfänger geeignet, aber macht auch so Spaß zum Carven!",
+      "geo": {
+        "latitude": 44.90544166666667,
+        "longitude": 6.720730555555556,
+        "elevation_m": 2241,
+        "captured_at": "2026-01-13T15:20:32"
+      },
+      "placed": true,
+      "lift": {
+        "id": 1033917540,
+        "name": "Gondrans",
+        "cat": "SB",
+        "dist": 2
+      },
+      "piste": {
+        "name": "",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 13
       },
       "n": 77
     },
@@ -1832,21 +1832,26 @@
       "n": 78
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=93795&mode=view",
-      "description": "Gemütliche grüne Pisten, im Hintergrund der nächste Sessellift mit dem es gleich weitergeht",
+      "url": "https://alpinfans.com/download/file.php?id=93797&mode=view",
+      "description": null,
       "geo": {
-        "latitude": 44.90067222222222,
-        "longitude": 6.726683333333334,
-        "elevation_m": 2295,
-        "captured_at": "2026-01-13T15:27:54"
+        "latitude": 44.894077777777774,
+        "longitude": 6.714458333333334,
+        "elevation_m": 2502,
+        "captured_at": "2026-01-13T15:26:34"
       },
       "placed": true,
-      "lift": null,
+      "lift": {
+        "id": 100627252,
+        "name": "Gondrans",
+        "cat": "SB",
+        "dist": 30
+      },
       "piste": {
-        "name": "",
-        "diff": "easy",
+        "name": "Sagnes",
+        "diff": "novice",
         "ptype": "downhill",
-        "dist": 1
+        "dist": 5
       },
       "n": 79
     },
@@ -1870,26 +1875,21 @@
       "n": 80
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=93797&mode=view",
-      "description": null,
+      "url": "https://alpinfans.com/download/file.php?id=93795&mode=view",
+      "description": "Gemütliche grüne Pisten, im Hintergrund der nächste Sessellift mit dem es gleich weitergeht",
       "geo": {
-        "latitude": 44.894077777777774,
-        "longitude": 6.714458333333334,
-        "elevation_m": 2502,
-        "captured_at": "2026-01-13T15:26:34"
+        "latitude": 44.90067222222222,
+        "longitude": 6.726683333333334,
+        "elevation_m": 2295,
+        "captured_at": "2026-01-13T15:27:54"
       },
       "placed": true,
-      "lift": {
-        "id": 100627252,
-        "name": "Gondrans",
-        "cat": "SB",
-        "dist": 30
-      },
+      "lift": null,
       "piste": {
-        "name": "Sagnes",
-        "diff": "novice",
+        "name": "",
+        "diff": "easy",
         "ptype": "downhill",
-        "dist": 5
+        "dist": 1
       },
       "n": 81
     },
@@ -1937,13 +1937,13 @@
       "n": 83
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=93801&mode=view",
+      "url": "https://alpinfans.com/download/file.php?id=93803&mode=view",
       "description": null,
       "geo": {
-        "latitude": 44.90781666666666,
-        "longitude": 6.747863888888889,
-        "elevation_m": 2602,
-        "captured_at": "2026-01-13T15:42:14"
+        "latitude": 44.90985833333333,
+        "longitude": 6.743127777777778,
+        "elevation_m": 2530.51,
+        "captured_at": "2026-01-13T15:40:43"
       },
       "placed": true,
       "lift": {
@@ -1952,12 +1952,7 @@
         "cat": "EUB",
         "dist": 2
       },
-      "piste": {
-        "name": "",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 64
-      },
+      "piste": null,
       "n": 84
     },
     {
@@ -1980,13 +1975,13 @@
       "n": 85
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=93803&mode=view",
+      "url": "https://alpinfans.com/download/file.php?id=93801&mode=view",
       "description": null,
       "geo": {
-        "latitude": 44.90985833333333,
-        "longitude": 6.743127777777778,
-        "elevation_m": 2530.51,
-        "captured_at": "2026-01-13T15:40:43"
+        "latitude": 44.90781666666666,
+        "longitude": 6.747863888888889,
+        "elevation_m": 2602,
+        "captured_at": "2026-01-13T15:42:14"
       },
       "placed": true,
       "lift": {
@@ -1995,7 +1990,12 @@
         "cat": "EUB",
         "dist": 2
       },
-      "piste": null,
+      "piste": {
+        "name": "",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 64
+      },
       "n": 86
     },
     {

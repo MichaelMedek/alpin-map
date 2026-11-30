@@ -185,25 +185,6 @@
       "n": 6
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=63275&mode=view",
-      "description": null,
-      "geo": {
-        "latitude": 46.267088888888885,
-        "longitude": 8.2135,
-        "elevation_m": 2339.08,
-        "captured_at": "2025-03-29T09:08:55"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "Variante Bondolero",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 8
-      },
-      "n": 7
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=63276&mode=view",
       "description": "Leider ist es so windig, dass oben die 6er Sesselbahn geschlossen ist",
       "geo": {
@@ -224,6 +205,25 @@
         "diff": "intermediate",
         "ptype": "downhill",
         "dist": 22
+      },
+      "n": 7
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=63275&mode=view",
+      "description": null,
+      "geo": {
+        "latitude": 46.267088888888885,
+        "longitude": 8.2135,
+        "elevation_m": 2339.08,
+        "captured_at": "2025-03-29T09:08:55"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "Variante Bondolero",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 8
       },
       "n": 8
     },
@@ -276,6 +276,54 @@
       "n": 10
     },
     {
+      "url": "https://alpinfans.com/download/file.php?id=63299&mode=view",
+      "description": null,
+      "geo": {
+        "latitude": 46.263286111111114,
+        "longitude": 8.215858333333333,
+        "elevation_m": 2502.58,
+        "captured_at": "2025-03-29T13:10:27"
+      },
+      "placed": true,
+      "lift": {
+        "id": 299978770,
+        "name": "CD4 Ciamporino - Dosso",
+        "cat": "SB",
+        "dist": 18
+      },
+      "piste": {
+        "name": "Diei Bis",
+        "diff": "advanced",
+        "ptype": "downhill",
+        "dist": 6
+      },
+      "n": 11
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=63300&mode=view",
+      "description": "Mittelstation 4er Sesselbahn auf 2200 Metern. Generell die Pisten fast komplett über 2000 Metern, und das bei den warmen Temperaturen auch spürbar gut tuend. Die Höhenlage und die mangelnden italische Konkurrenz an Skigebieten ist wohl der Grund für die massiven Investitionen, inklusive einem grossen neuen Luxus Hotel",
+      "geo": {
+        "latitude": 46.264975,
+        "longitude": 8.211983333333333,
+        "elevation_m": 2394,
+        "captured_at": "2025-03-29T13:11:30"
+      },
+      "placed": true,
+      "lift": {
+        "id": 299978770,
+        "name": "CD4 Ciamporino - Dosso",
+        "cat": "SB",
+        "dist": 94
+      },
+      "piste": {
+        "name": "Diei",
+        "diff": "advanced",
+        "ptype": "downhill",
+        "dist": 19
+      },
+      "n": 12
+    },
+    {
       "url": "https://alpinfans.com/download/file.php?id=63294&mode=view",
       "description": null,
       "geo": {
@@ -297,31 +345,7 @@
         "ptype": "downhill",
         "dist": 26
       },
-      "n": 11
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=63295&mode=view",
-      "description": null,
-      "geo": {
-        "latitude": 46.26425277777778,
-        "longitude": 8.216249999999999,
-        "elevation_m": 2457.34,
-        "captured_at": "2025-03-29T14:15:18"
-      },
-      "placed": true,
-      "lift": {
-        "id": 299978770,
-        "name": "CD4 Ciamporino - Dosso",
-        "cat": "SB",
-        "dist": 130
-      },
-      "piste": {
-        "name": "Diei",
-        "diff": "advanced",
-        "ptype": "downhill",
-        "dist": 19
-      },
-      "n": 12
+      "n": 13
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=63296&mode=view",
@@ -345,7 +369,31 @@
         "ptype": "downhill",
         "dist": 51
       },
-      "n": 13
+      "n": 14
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=63295&mode=view",
+      "description": null,
+      "geo": {
+        "latitude": 46.26425277777778,
+        "longitude": 8.216249999999999,
+        "elevation_m": 2457.34,
+        "captured_at": "2025-03-29T14:15:18"
+      },
+      "placed": true,
+      "lift": {
+        "id": 299978770,
+        "name": "CD4 Ciamporino - Dosso",
+        "cat": "SB",
+        "dist": 130
+      },
+      "piste": {
+        "name": "Diei",
+        "diff": "advanced",
+        "ptype": "downhill",
+        "dist": 19
+      },
+      "n": 15
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=63297&mode=view",
@@ -369,7 +417,7 @@
         "ptype": "downhill",
         "dist": 24
       },
-      "n": 14
+      "n": 16
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=63298&mode=view",
@@ -392,54 +440,6 @@
         "diff": "advanced",
         "ptype": "downhill",
         "dist": 3
-      },
-      "n": 15
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=63299&mode=view",
-      "description": null,
-      "geo": {
-        "latitude": 46.263286111111114,
-        "longitude": 8.215858333333333,
-        "elevation_m": 2502.58,
-        "captured_at": "2025-03-29T13:10:27"
-      },
-      "placed": true,
-      "lift": {
-        "id": 299978770,
-        "name": "CD4 Ciamporino - Dosso",
-        "cat": "SB",
-        "dist": 18
-      },
-      "piste": {
-        "name": "Diei Bis",
-        "diff": "advanced",
-        "ptype": "downhill",
-        "dist": 6
-      },
-      "n": 16
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=63300&mode=view",
-      "description": "Mittelstation 4er Sesselbahn auf 2200 Metern. Generell die Pisten fast komplett über 2000 Metern, und das bei den warmen Temperaturen auch spürbar gut tuend. Die Höhenlage und die mangelnden italische Konkurrenz an Skigebieten ist wohl der Grund für die massiven Investitionen, inklusive einem grossen neuen Luxus Hotel",
-      "geo": {
-        "latitude": 46.264975,
-        "longitude": 8.211983333333333,
-        "elevation_m": 2394,
-        "captured_at": "2025-03-29T13:11:30"
-      },
-      "placed": true,
-      "lift": {
-        "id": 299978770,
-        "name": "CD4 Ciamporino - Dosso",
-        "cat": "SB",
-        "dist": 94
-      },
-      "piste": {
-        "name": "Diei",
-        "diff": "advanced",
-        "ptype": "downhill",
-        "dist": 19
       },
       "n": 17
     },

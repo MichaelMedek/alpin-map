@@ -17,30 +17,6 @@
   "placed_count": 40,
   "photos": [
     {
-      "url": "https://alpinfans.com/download/file.php?id=20225&mode=view",
-      "description": "Hotel Presena",
-      "geo": {
-        "latitude": 46.25959722222222,
-        "longitude": 10.584758333333333,
-        "elevation_m": 1937.8,
-        "captured_at": "2024-03-07T07:42:07"
-      },
-      "placed": true,
-      "lift": {
-        "id": 52057894,
-        "name": "Valena",
-        "cat": "SB",
-        "dist": 124
-      },
-      "piste": {
-        "name": "",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 104
-      },
-      "n": 0
-    },
-    {
       "url": "https://alpinfans.com/download/file.php?id=20226&mode=view",
       "description": "Hotel Presena",
       "geo": {
@@ -61,6 +37,30 @@
         "diff": "easy",
         "ptype": "downhill",
         "dist": 110
+      },
+      "n": 0
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=20225&mode=view",
+      "description": "Hotel Presena",
+      "geo": {
+        "latitude": 46.25959722222222,
+        "longitude": 10.584758333333333,
+        "elevation_m": 1937.8,
+        "captured_at": "2024-03-07T07:42:07"
+      },
+      "placed": true,
+      "lift": {
+        "id": 52057894,
+        "name": "Valena",
+        "cat": "SB",
+        "dist": 124
+      },
+      "piste": {
+        "name": "",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 104
       },
       "n": 1
     },
@@ -137,50 +137,50 @@
       "n": 4
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=20215&mode=view",
-      "description": "Passo Tonale Südhang - Alpe Alta Sesselbahn",
+      "url": "https://alpinfans.com/download/file.php?id=20219&mode=view",
+      "description": "Geländekammer mit zwei weiteren Sesselbahnen Contrabbandieri und Tonale Occidentale",
       "geo": {
-        "latitude": 46.27068333333333,
-        "longitude": 10.577858333333333,
-        "elevation_m": 1933.3,
-        "captured_at": "2024-03-07T09:35:27"
+        "latitude": 46.28004722222222,
+        "longitude": 10.5816,
+        "elevation_m": 2278.52,
+        "captured_at": "2024-03-07T09:10:06"
+      },
+      "placed": true,
+      "lift": {
+        "id": 52057887,
+        "name": "Valbiolo",
+        "cat": "EUB",
+        "dist": 3
+      },
+      "piste": {
+        "name": "Valbiolo",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 13
+      },
+      "n": 5
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=20218&mode=view",
+      "description": "Geländekammer mit zwei weiteren Sesselbahnen Contrabbandieri und Tonale Occidentale",
+      "geo": {
+        "latitude": 46.26990555555555,
+        "longitude": 10.579597222222223,
+        "elevation_m": 2514.75,
+        "captured_at": "2024-03-07T09:18:06"
       },
       "placed": true,
       "lift": {
         "id": 52057893,
         "name": "Alpe Alta",
         "cat": "SB",
-        "dist": 23
+        "dist": 81
       },
       "piste": {
-        "name": "(31) Alpe Alta",
-        "diff": "intermediate",
+        "name": "Cadì Carosello",
+        "diff": "advanced",
         "ptype": "downhill",
-        "dist": 15
-      },
-      "n": 5
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=20216&mode=view",
-      "description": "Passo Tonale Südhang - Valbiolo Sesselbahn, Einsteig in eine nette Geländekammer mit zwei weiteren Sesselbahnen Contrabbandieri und Tonale Occidentale",
-      "geo": {
-        "latitude": 46.28091111111111,
-        "longitude": 10.579919444444444,
-        "elevation_m": 2481.85,
-        "captured_at": "2024-03-07T09:26:56"
-      },
-      "placed": true,
-      "lift": {
-        "id": 713185844,
-        "name": "",
-        "cat": "SL",
-        "dist": 38
-      },
-      "piste": {
-        "name": "",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 23
+        "dist": 14
       },
       "n": 6
     },
@@ -209,95 +209,52 @@
       "n": 7
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=20218&mode=view",
-      "description": "Geländekammer mit zwei weiteren Sesselbahnen Contrabbandieri und Tonale Occidentale",
+      "url": "https://alpinfans.com/download/file.php?id=20216&mode=view",
+      "description": "Passo Tonale Südhang - Valbiolo Sesselbahn, Einsteig in eine nette Geländekammer mit zwei weiteren Sesselbahnen Contrabbandieri und Tonale Occidentale",
       "geo": {
-        "latitude": 46.26990555555555,
-        "longitude": 10.579597222222223,
-        "elevation_m": 2514.75,
-        "captured_at": "2024-03-07T09:18:06"
+        "latitude": 46.28091111111111,
+        "longitude": 10.579919444444444,
+        "elevation_m": 2481.85,
+        "captured_at": "2024-03-07T09:26:56"
+      },
+      "placed": true,
+      "lift": {
+        "id": 713185844,
+        "name": "",
+        "cat": "SL",
+        "dist": 38
+      },
+      "piste": {
+        "name": "",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 23
+      },
+      "n": 8
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=20215&mode=view",
+      "description": "Passo Tonale Südhang - Alpe Alta Sesselbahn",
+      "geo": {
+        "latitude": 46.27068333333333,
+        "longitude": 10.577858333333333,
+        "elevation_m": 1933.3,
+        "captured_at": "2024-03-07T09:35:27"
       },
       "placed": true,
       "lift": {
         "id": 52057893,
         "name": "Alpe Alta",
         "cat": "SB",
-        "dist": 81
+        "dist": 23
       },
       "piste": {
-        "name": "Cadì Carosello",
-        "diff": "advanced",
+        "name": "(31) Alpe Alta",
+        "diff": "intermediate",
         "ptype": "downhill",
-        "dist": 14
-      },
-      "n": 8
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=20219&mode=view",
-      "description": "Geländekammer mit zwei weiteren Sesselbahnen Contrabbandieri und Tonale Occidentale",
-      "geo": {
-        "latitude": 46.28004722222222,
-        "longitude": 10.5816,
-        "elevation_m": 2278.52,
-        "captured_at": "2024-03-07T09:10:06"
-      },
-      "placed": true,
-      "lift": {
-        "id": 52057887,
-        "name": "Valbiolo",
-        "cat": "EUB",
-        "dist": 3
-      },
-      "piste": {
-        "name": "Valbiolo",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 13
+        "dist": 15
       },
       "n": 9
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=20222&mode=view",
-      "description": "Piste Sesselbahn Bleis",
-      "geo": {
-        "latitude": 46.277119444444445,
-        "longitude": 10.558572222222223,
-        "elevation_m": 2450.67,
-        "captured_at": "2024-03-07T13:11:39"
-      },
-      "placed": true,
-      "lift": {
-        "id": 32873520,
-        "name": "Bleis",
-        "cat": "SB",
-        "dist": 7
-      },
-      "piste": {
-        "name": "",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 33
-      },
-      "n": 10
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=20223&mode=view",
-      "description": "Hintenrum Piste Sesselbahn Bleis nach unten zur Nigritella Sesselbahn",
-      "geo": {
-        "latitude": 46.26701388888889,
-        "longitude": 10.557336111111113,
-        "elevation_m": 1930.2,
-        "captured_at": "2024-03-07T14:39:28"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "Alpino",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 1
-      },
-      "n": 11
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=20243&mode=view",
@@ -321,141 +278,7 @@
         "ptype": "downhill",
         "dist": 11
       },
-      "n": 12
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=20242&mode=view",
-      "description": "Bergstation Paradiso Seilbahn",
-      "geo": {
-        "latitude": 46.23889166666667,
-        "longitude": 10.580452777777777,
-        "elevation_m": 2633.19,
-        "captured_at": "2024-03-07T09:54:45"
-      },
-      "placed": true,
-      "lift": {
-        "id": 52302205,
-        "name": "Paradiso",
-        "cat": "EUB",
-        "dist": 19
-      },
-      "piste": {
-        "name": "",
-        "diff": "novice",
-        "ptype": "downhill",
-        "dist": 2
-      },
-      "n": 13
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=20241&mode=view",
-      "description": "Schwarze Abfahrt Paradiso Seilbahn",
-      "geo": {
-        "latitude": 46.240116666666665,
-        "longitude": 10.57863888888889,
-        "elevation_m": 1933.3,
-        "captured_at": "2024-03-07T09:55:36"
-      },
-      "placed": true,
-      "lift": {
-        "id": 52302205,
-        "name": "Paradiso",
-        "cat": "EUB",
-        "dist": 90
-      },
-      "piste": {
-        "name": "Paradiso",
-        "diff": "advanced",
-        "ptype": "downhill",
-        "dist": 25
-      },
-      "n": 14
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=20229&mode=view",
-      "description": "Paradiso schwarze Abfahrt",
-      "geo": {
-        "latitude": 46.24713333333334,
-        "longitude": 10.577211111111112,
-        "elevation_m": 1933.3,
-        "captured_at": "2024-03-08T11:39:05"
-      },
-      "placed": true,
-      "lift": {
-        "id": 52302205,
-        "name": "Paradiso",
-        "cat": "EUB",
-        "dist": 54
-      },
-      "piste": {
-        "name": "Paradiso",
-        "diff": "advanced",
-        "ptype": "downhill",
-        "dist": 9
-      },
-      "n": 15
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=20228&mode=view",
-      "description": "Paradiso schwarze Abfahrt",
-      "geo": {
-        "latitude": 46.24713333333334,
-        "longitude": 10.577211111111112,
-        "elevation_m": 1933.3,
-        "captured_at": "2024-03-08T11:39:44"
-      },
-      "placed": true,
-      "lift": {
-        "id": 52302205,
-        "name": "Paradiso",
-        "cat": "EUB",
-        "dist": 54
-      },
-      "piste": {
-        "name": "Paradiso",
-        "diff": "advanced",
-        "ptype": "downhill",
-        "dist": 9
-      },
-      "n": 16
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=20227&mode=view",
-      "description": "Paradiso schwarze Abfahrt",
-      "geo": {
-        "latitude": 46.25063333333333,
-        "longitude": 10.572116666666666,
-        "elevation_m": 1933.3,
-        "captured_at": "2024-03-08T11:41:16"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "Paradiso",
-        "diff": "advanced",
-        "ptype": "downhill",
-        "dist": 6
-      },
-      "n": 17
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=20235&mode=view",
-      "description": "Paradiso Hang mit roter Abzweigung",
-      "geo": {
-        "latitude": 46.25468611111111,
-        "longitude": 10.563475,
-        "elevation_m": 1933.3,
-        "captured_at": "2024-03-07T10:33:52"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "Variante Paradiso",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 2
-      },
-      "n": 18
+      "n": 10
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=20240&mode=view",
@@ -479,127 +302,55 @@
         "ptype": "downhill",
         "dist": 2
       },
-      "n": 19
+      "n": 11
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=20230&mode=view",
-      "description": "Presena Gletscher Gondel",
+      "url": "https://alpinfans.com/download/file.php?id=20242&mode=view",
+      "description": "Bergstation Paradiso Seilbahn",
       "geo": {
-        "latitude": 46.2367,
-        "longitude": 10.580388888888889,
-        "elevation_m": 2786.59,
-        "captured_at": "2024-03-08T11:11:50"
+        "latitude": 46.23889166666667,
+        "longitude": 10.580452777777777,
+        "elevation_m": 2633.19,
+        "captured_at": "2024-03-07T09:54:45"
       },
       "placed": true,
       "lift": {
-        "id": 52302204,
-        "name": "Ghiacciaio Presena",
-        "cat": "EUB",
-        "dist": 38
-      },
-      "piste": {
-        "name": "Variante Presena Paradiso",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 0
-      },
-      "n": 20
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=20233&mode=view",
-      "description": "Presena Gletscher Gondel",
-      "geo": {
-        "latitude": 46.227925,
-        "longitude": 10.580033333333333,
-        "elevation_m": 2789.89,
-        "captured_at": "2024-03-08T10:36:26"
-      },
-      "placed": true,
-      "lift": {
-        "id": 32873521,
-        "name": "Ghiacciaio Presena",
-        "cat": "EUB",
-        "dist": 31
-      },
-      "piste": {
-        "name": "",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 33
-      },
-      "n": 21
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=20231&mode=view",
-      "description": "Presena Gletscher Gondel",
-      "geo": {
-        "latitude": 46.22745277777778,
-        "longitude": 10.580499999999999,
-        "elevation_m": 3044.29,
-        "captured_at": "2024-03-08T10:57:05"
-      },
-      "placed": true,
-      "lift": {
-        "id": 32873521,
-        "name": "Ghiacciaio Presena",
+        "id": 52302205,
+        "name": "Paradiso",
         "cat": "EUB",
         "dist": 19
       },
       "piste": {
-        "name": "Ghiacciaio Presena",
-        "diff": "advanced",
+        "name": "",
+        "diff": "novice",
         "ptype": "downhill",
         "dist": 2
       },
-      "n": 22
+      "n": 12
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=20232&mode=view",
-      "description": "Presena Gletscher Panorama nach hinten",
+      "url": "https://alpinfans.com/download/file.php?id=20241&mode=view",
+      "description": "Schwarze Abfahrt Paradiso Seilbahn",
       "geo": {
-        "latitude": 46.219969444444445,
-        "longitude": 10.584855555555556,
-        "elevation_m": 2777.29,
-        "captured_at": "2024-03-08T10:52:14"
+        "latitude": 46.240116666666665,
+        "longitude": 10.57863888888889,
+        "elevation_m": 1933.3,
+        "captured_at": "2024-03-07T09:55:36"
       },
       "placed": true,
       "lift": {
-        "id": 32873521,
-        "name": "Ghiacciaio Presena",
+        "id": 52302205,
+        "name": "Paradiso",
         "cat": "EUB",
-        "dist": 36
+        "dist": 90
       },
       "piste": {
-        "name": "Ghiacciaio Presena",
+        "name": "Paradiso",
         "diff": "advanced",
         "ptype": "downhill",
-        "dist": 2
+        "dist": 25
       },
-      "n": 23
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=20234&mode=view",
-      "description": "Presena Gletscher Piste",
-      "geo": {
-        "latitude": 46.221325,
-        "longitude": 10.582883333333333,
-        "elevation_m": 3044.29,
-        "captured_at": "2024-03-08T10:35:17"
-      },
-      "placed": true,
-      "lift": {
-        "id": 32873521,
-        "name": "Ghiacciaio Presena",
-        "cat": "EUB",
-        "dist": 119
-      },
-      "piste": {
-        "name": "Ghiacciaio Presena",
-        "diff": "advanced",
-        "ptype": "downhill",
-        "dist": 21
-      },
-      "n": 24
+      "n": 13
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=20238&mode=view",
@@ -623,26 +374,7 @@
         "ptype": "downhill",
         "dist": 14
       },
-      "n": 25
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=20237&mode=view",
-      "description": "Presena Gletscher Piste",
-      "geo": {
-        "latitude": 46.23136111111111,
-        "longitude": 10.582561111111112,
-        "elevation_m": 3044.29,
-        "captured_at": "2024-03-07T10:28:41"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "Variante Presena Paradiso",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 1
-      },
-      "n": 26
+      "n": 14
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=20239&mode=view",
@@ -661,7 +393,26 @@
         "ptype": "downhill",
         "dist": 1
       },
-      "n": 27
+      "n": 15
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=20237&mode=view",
+      "description": "Presena Gletscher Piste",
+      "geo": {
+        "latitude": 46.23136111111111,
+        "longitude": 10.582561111111112,
+        "elevation_m": 3044.29,
+        "captured_at": "2024-03-07T10:28:41"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "Variante Presena Paradiso",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 1
+      },
+      "n": 16
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=20236&mode=view",
@@ -685,31 +436,26 @@
         "ptype": "downhill",
         "dist": 1
       },
-      "n": 28
+      "n": 17
     },
     {
-      "url": "https://alpinfans.com/download/file.php?id=20250&mode=view",
-      "description": "Piste von Passo Tonale entlang der Colonia Vigili-Passo Tonale Gondelbahn",
+      "url": "https://alpinfans.com/download/file.php?id=20235&mode=view",
+      "description": "Paradiso Hang mit roter Abzweigung",
       "geo": {
-        "latitude": 46.256861111111114,
-        "longitude": 10.56315,
-        "elevation_m": 1881.7,
-        "captured_at": "2024-03-08T11:52:20"
+        "latitude": 46.25468611111111,
+        "longitude": 10.563475,
+        "elevation_m": 1933.3,
+        "captured_at": "2024-03-07T10:33:52"
       },
       "placed": true,
-      "lift": {
-        "id": 52057885,
-        "name": "Colonia Vigili - Tonale",
-        "cat": "EUB",
-        "dist": 4
-      },
+      "lift": null,
       "piste": {
-        "name": "Tonalina",
-        "diff": "easy",
+        "name": "Variante Paradiso",
+        "diff": "intermediate",
         "ptype": "downhill",
-        "dist": 3
+        "dist": 2
       },
-      "n": 29
+      "n": 18
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=20262&mode=view",
@@ -728,103 +474,7 @@
         "dist": 93
       },
       "piste": null,
-      "n": 30
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=20255&mode=view",
-      "description": "Corno d'Aola Sesselbahn, als einzige fährt sie über die Waldgrenze hinaus.",
-      "geo": {
-        "latitude": 46.248441666666665,
-        "longitude": 10.506308333333333,
-        "elevation_m": 1563,
-        "captured_at": "2024-03-07T12:05:35"
-      },
-      "placed": true,
-      "lift": {
-        "id": 52072649,
-        "name": "Valbione",
-        "cat": "SB",
-        "dist": 32
-      },
-      "piste": {
-        "name": "",
-        "diff": "easy",
-        "ptype": "connection",
-        "dist": 12
-      },
-      "n": 31
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=20254&mode=view",
-      "description": "Corno d'Aola Sesselbahn, als einzige fährt sie über die Waldgrenze hinaus.",
-      "geo": {
-        "latitude": 46.24218888888889,
-        "longitude": 10.518213888888889,
-        "elevation_m": 1563,
-        "captured_at": "2024-03-07T12:15:30"
-      },
-      "placed": true,
-      "lift": {
-        "id": 52072654,
-        "name": "Valbione-Corno d'Aola- Angelo",
-        "cat": "EUB",
-        "dist": 4
-      },
-      "piste": {
-        "name": "Corno d'Aola",
-        "diff": "advanced",
-        "ptype": "downhill",
-        "dist": 2
-      },
-      "n": 32
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=20253&mode=view",
-      "description": "Angelo Schlepplift mit tollem Panorama und super guter roter Piste!",
-      "geo": {
-        "latitude": 46.24186944444445,
-        "longitude": 10.51878888888889,
-        "elevation_m": 1974.3,
-        "captured_at": "2024-03-07T12:17:40"
-      },
-      "placed": true,
-      "lift": {
-        "id": 52072654,
-        "name": "Valbione-Corno d'Aola- Angelo",
-        "cat": "EUB",
-        "dist": 5
-      },
-      "piste": {
-        "name": "Corno d'Aola",
-        "diff": "advanced",
-        "ptype": "downhill",
-        "dist": 18
-      },
-      "n": 33
-    },
-    {
-      "url": "https://alpinfans.com/download/file.php?id=20252&mode=view",
-      "description": "Angelo Schlepplift mit tollem Panorama und super guter roter Piste!",
-      "geo": {
-        "latitude": 46.23531944444444,
-        "longitude": 10.523655555555557,
-        "elevation_m": 1974.3,
-        "captured_at": "2024-03-07T12:22:43"
-      },
-      "placed": true,
-      "lift": {
-        "id": 52072654,
-        "name": "Valbione-Corno d'Aola- Angelo",
-        "cat": "EUB",
-        "dist": 2
-      },
-      "piste": {
-        "name": "Angelo",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 10
-      },
-      "n": 34
+      "n": 19
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=20261&mode=view",
@@ -848,7 +498,7 @@
         "ptype": "downhill",
         "dist": 8
       },
-      "n": 35
+      "n": 20
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=20260&mode=view",
@@ -872,7 +522,7 @@
         "ptype": "downhill",
         "dist": 43
       },
-      "n": 36
+      "n": 21
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=20259&mode=view",
@@ -896,7 +546,7 @@
         "ptype": "downhill",
         "dist": 22
       },
-      "n": 37
+      "n": 22
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=20257&mode=view",
@@ -920,7 +570,7 @@
         "ptype": "downhill",
         "dist": 0
       },
-      "n": 38
+      "n": 23
     },
     {
       "url": "https://alpinfans.com/download/file.php?id=20256&mode=view",
@@ -943,6 +593,356 @@
         "diff": "novice",
         "ptype": "downhill",
         "dist": 107
+      },
+      "n": 24
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=20255&mode=view",
+      "description": "Corno d'Aola Sesselbahn, als einzige fährt sie über die Waldgrenze hinaus.",
+      "geo": {
+        "latitude": 46.248441666666665,
+        "longitude": 10.506308333333333,
+        "elevation_m": 1563,
+        "captured_at": "2024-03-07T12:05:35"
+      },
+      "placed": true,
+      "lift": {
+        "id": 52072649,
+        "name": "Valbione",
+        "cat": "SB",
+        "dist": 32
+      },
+      "piste": {
+        "name": "",
+        "diff": "easy",
+        "ptype": "connection",
+        "dist": 12
+      },
+      "n": 25
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=20254&mode=view",
+      "description": "Corno d'Aola Sesselbahn, als einzige fährt sie über die Waldgrenze hinaus.",
+      "geo": {
+        "latitude": 46.24218888888889,
+        "longitude": 10.518213888888889,
+        "elevation_m": 1563,
+        "captured_at": "2024-03-07T12:15:30"
+      },
+      "placed": true,
+      "lift": {
+        "id": 52072654,
+        "name": "Valbione-Corno d'Aola- Angelo",
+        "cat": "EUB",
+        "dist": 4
+      },
+      "piste": {
+        "name": "Corno d'Aola",
+        "diff": "advanced",
+        "ptype": "downhill",
+        "dist": 2
+      },
+      "n": 26
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=20253&mode=view",
+      "description": "Angelo Schlepplift mit tollem Panorama und super guter roter Piste!",
+      "geo": {
+        "latitude": 46.24186944444445,
+        "longitude": 10.51878888888889,
+        "elevation_m": 1974.3,
+        "captured_at": "2024-03-07T12:17:40"
+      },
+      "placed": true,
+      "lift": {
+        "id": 52072654,
+        "name": "Valbione-Corno d'Aola- Angelo",
+        "cat": "EUB",
+        "dist": 5
+      },
+      "piste": {
+        "name": "Corno d'Aola",
+        "diff": "advanced",
+        "ptype": "downhill",
+        "dist": 18
+      },
+      "n": 27
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=20252&mode=view",
+      "description": "Angelo Schlepplift mit tollem Panorama und super guter roter Piste!",
+      "geo": {
+        "latitude": 46.23531944444444,
+        "longitude": 10.523655555555557,
+        "elevation_m": 1974.3,
+        "captured_at": "2024-03-07T12:22:43"
+      },
+      "placed": true,
+      "lift": {
+        "id": 52072654,
+        "name": "Valbione-Corno d'Aola- Angelo",
+        "cat": "EUB",
+        "dist": 2
+      },
+      "piste": {
+        "name": "Angelo",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 10
+      },
+      "n": 28
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=20222&mode=view",
+      "description": "Piste Sesselbahn Bleis",
+      "geo": {
+        "latitude": 46.277119444444445,
+        "longitude": 10.558572222222223,
+        "elevation_m": 2450.67,
+        "captured_at": "2024-03-07T13:11:39"
+      },
+      "placed": true,
+      "lift": {
+        "id": 32873520,
+        "name": "Bleis",
+        "cat": "SB",
+        "dist": 7
+      },
+      "piste": {
+        "name": "",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 33
+      },
+      "n": 29
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=20223&mode=view",
+      "description": "Hintenrum Piste Sesselbahn Bleis nach unten zur Nigritella Sesselbahn",
+      "geo": {
+        "latitude": 46.26701388888889,
+        "longitude": 10.557336111111113,
+        "elevation_m": 1930.2,
+        "captured_at": "2024-03-07T14:39:28"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "Alpino",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 1
+      },
+      "n": 30
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=20234&mode=view",
+      "description": "Presena Gletscher Piste",
+      "geo": {
+        "latitude": 46.221325,
+        "longitude": 10.582883333333333,
+        "elevation_m": 3044.29,
+        "captured_at": "2024-03-08T10:35:17"
+      },
+      "placed": true,
+      "lift": {
+        "id": 32873521,
+        "name": "Ghiacciaio Presena",
+        "cat": "EUB",
+        "dist": 119
+      },
+      "piste": {
+        "name": "Ghiacciaio Presena",
+        "diff": "advanced",
+        "ptype": "downhill",
+        "dist": 21
+      },
+      "n": 31
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=20233&mode=view",
+      "description": "Presena Gletscher Gondel",
+      "geo": {
+        "latitude": 46.227925,
+        "longitude": 10.580033333333333,
+        "elevation_m": 2789.89,
+        "captured_at": "2024-03-08T10:36:26"
+      },
+      "placed": true,
+      "lift": {
+        "id": 32873521,
+        "name": "Ghiacciaio Presena",
+        "cat": "EUB",
+        "dist": 31
+      },
+      "piste": {
+        "name": "",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 33
+      },
+      "n": 32
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=20232&mode=view",
+      "description": "Presena Gletscher Panorama nach hinten",
+      "geo": {
+        "latitude": 46.219969444444445,
+        "longitude": 10.584855555555556,
+        "elevation_m": 2777.29,
+        "captured_at": "2024-03-08T10:52:14"
+      },
+      "placed": true,
+      "lift": {
+        "id": 32873521,
+        "name": "Ghiacciaio Presena",
+        "cat": "EUB",
+        "dist": 36
+      },
+      "piste": {
+        "name": "Ghiacciaio Presena",
+        "diff": "advanced",
+        "ptype": "downhill",
+        "dist": 2
+      },
+      "n": 33
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=20231&mode=view",
+      "description": "Presena Gletscher Gondel",
+      "geo": {
+        "latitude": 46.22745277777778,
+        "longitude": 10.580499999999999,
+        "elevation_m": 3044.29,
+        "captured_at": "2024-03-08T10:57:05"
+      },
+      "placed": true,
+      "lift": {
+        "id": 32873521,
+        "name": "Ghiacciaio Presena",
+        "cat": "EUB",
+        "dist": 19
+      },
+      "piste": {
+        "name": "Ghiacciaio Presena",
+        "diff": "advanced",
+        "ptype": "downhill",
+        "dist": 2
+      },
+      "n": 34
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=20230&mode=view",
+      "description": "Presena Gletscher Gondel",
+      "geo": {
+        "latitude": 46.2367,
+        "longitude": 10.580388888888889,
+        "elevation_m": 2786.59,
+        "captured_at": "2024-03-08T11:11:50"
+      },
+      "placed": true,
+      "lift": {
+        "id": 52302204,
+        "name": "Ghiacciaio Presena",
+        "cat": "EUB",
+        "dist": 38
+      },
+      "piste": {
+        "name": "Variante Presena Paradiso",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 0
+      },
+      "n": 35
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=20229&mode=view",
+      "description": "Paradiso schwarze Abfahrt",
+      "geo": {
+        "latitude": 46.24713333333334,
+        "longitude": 10.577211111111112,
+        "elevation_m": 1933.3,
+        "captured_at": "2024-03-08T11:39:05"
+      },
+      "placed": true,
+      "lift": {
+        "id": 52302205,
+        "name": "Paradiso",
+        "cat": "EUB",
+        "dist": 54
+      },
+      "piste": {
+        "name": "Paradiso",
+        "diff": "advanced",
+        "ptype": "downhill",
+        "dist": 9
+      },
+      "n": 36
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=20228&mode=view",
+      "description": "Paradiso schwarze Abfahrt",
+      "geo": {
+        "latitude": 46.24713333333334,
+        "longitude": 10.577211111111112,
+        "elevation_m": 1933.3,
+        "captured_at": "2024-03-08T11:39:44"
+      },
+      "placed": true,
+      "lift": {
+        "id": 52302205,
+        "name": "Paradiso",
+        "cat": "EUB",
+        "dist": 54
+      },
+      "piste": {
+        "name": "Paradiso",
+        "diff": "advanced",
+        "ptype": "downhill",
+        "dist": 9
+      },
+      "n": 37
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=20227&mode=view",
+      "description": "Paradiso schwarze Abfahrt",
+      "geo": {
+        "latitude": 46.25063333333333,
+        "longitude": 10.572116666666666,
+        "elevation_m": 1933.3,
+        "captured_at": "2024-03-08T11:41:16"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "Paradiso",
+        "diff": "advanced",
+        "ptype": "downhill",
+        "dist": 6
+      },
+      "n": 38
+    },
+    {
+      "url": "https://alpinfans.com/download/file.php?id=20250&mode=view",
+      "description": "Piste von Passo Tonale entlang der Colonia Vigili-Passo Tonale Gondelbahn",
+      "geo": {
+        "latitude": 46.256861111111114,
+        "longitude": 10.56315,
+        "elevation_m": 1881.7,
+        "captured_at": "2024-03-08T11:52:20"
+      },
+      "placed": true,
+      "lift": {
+        "id": 52057885,
+        "name": "Colonia Vigili - Tonale",
+        "cat": "EUB",
+        "dist": 4
+      },
+      "piste": {
+        "name": "Tonalina",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 3
       },
       "n": 39
     }
