@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T14:19:29Z",
+  "generated_at": "2026-11-30T18:11:19Z",
   "reports": [
     {
       "id": "alpinfans__hausi24__2023-12-09__p3302",
@@ -49,7 +49,7 @@
       "source_url": "https://alpinfans.com/viewtopic.php?p=9558",
       "centroid": [
         45.00204151234568,
-        6.181397839506173
+        6.1813978395061735
       ],
       "photo_count": 18
     },
@@ -62,7 +62,7 @@
       "source_url": "https://alpinfans.com/viewtopic.php?p=11678",
       "centroid": [
         45.33633588588589,
-        6.576680030030029
+        6.5766800300300305
       ],
       "photo_count": 37
     },
@@ -75,7 +75,7 @@
       "source_url": "https://alpinfans.com/viewtopic.php?p=13053",
       "centroid": [
         47.375829861111114,
-        11.954250694444445
+        11.954250694444442
       ],
       "photo_count": 16
     },
@@ -87,8 +87,8 @@
       "title": "Passo Tonale mit Sonne Nebel und schönen Pisten",
       "source_url": "https://alpinfans.com/viewtopic.php?p=14270",
       "centroid": [
-        46.24903222222222,
-        10.559844444444442
+        46.24903222222221,
+        10.559844444444444
       ],
       "photo_count": 40
     },
@@ -153,7 +153,7 @@
       "source_url": "https://alpinfans.com/viewtopic.php?p=31986",
       "centroid": [
         45.78775387931034,
-        6.565681513409963
+        6.565681513409964
       ],
       "photo_count": 58
     },
@@ -191,7 +191,7 @@
       "title": "Windiger Skitag in La Rosière und La Thuile",
       "source_url": "https://alpinfans.com/viewtopic.php?p=32256",
       "centroid": [
-        45.657761202185796,
+        45.65776120218579,
         6.878987249544627
       ],
       "photo_count": 61
@@ -244,7 +244,7 @@
       "source_url": "https://alpinfans.com/viewtopic.php?p=34442",
       "centroid": [
         47.01654031531532,
-        8.752636036036035
+        8.752636036036037
       ],
       "photo_count": 37
     },
@@ -282,7 +282,7 @@
       "title": "Snow Space Salzburg von Alpendorf nach Zauchensee",
       "source_url": "https://alpinfans.com/viewtopic.php?p=35850",
       "centroid": [
-        47.30344750566892,
+        47.30344750566893,
         13.342762074829933
       ],
       "photo_count": 49
@@ -321,7 +321,7 @@
       "title": "San Domenico: Sonniger Skitag mit Baustellenflair",
       "source_url": "https://alpinfans.com/viewtopic.php?p=37065",
       "centroid": [
-        46.26167194444445,
+        46.261671944444444,
         8.205462638888887
       ],
       "photo_count": 20
@@ -361,7 +361,7 @@
       "source_url": "https://alpinfans.com/viewtopic.php?p=38012",
       "centroid": [
         46.94700777777778,
-        10.303552962962959
+        10.30355296296296
       ],
       "photo_count": 30
     },
@@ -373,8 +373,8 @@
       "title": "Hintertuxer Gletscher mit guten Bedingungen und eisigen Pisten",
       "source_url": "https://alpinfans.com/viewtopic.php?p=45264",
       "centroid": [
-        47.0619141025641,
-        11.662659829059832
+        47.061914102564096,
+        11.662659829059827
       ],
       "photo_count": 13
     },
@@ -387,7 +387,7 @@
       "source_url": "https://alpinfans.com/viewtopic.php?p=45322",
       "centroid": [
         46.985557638888885,
-        11.111037499999997
+        11.1110375
       ],
       "photo_count": 12
     },
@@ -399,7 +399,7 @@
       "title": "Ochsenalmbahn und Weißseejochbahn mit tollen Pisten bei wechselhaftem Wetter",
       "source_url": "https://alpinfans.com/viewtopic.php?p=47967",
       "centroid": [
-        46.86554574074073,
+        46.86554574074075,
         10.708222500000002
       ],
       "photo_count": 30
@@ -413,7 +413,7 @@
       "source_url": "https://alpinfans.com/viewtopic.php?p=50746",
       "centroid": [
         47.15664246031745,
-        10.193957407407412
+        10.193957407407414
       ],
       "photo_count": 63
     },
@@ -464,7 +464,7 @@
       "title": "Schneearmer Skitag in der Via Lattea",
       "source_url": "https://alpinfans.com/viewtopic.php?p=52842",
       "centroid": [
-        44.95408119212963,
+        44.95408119212964,
         6.819749797453699
       ],
       "photo_count": 96
@@ -594,8 +594,8 @@
       "title": "Sella Ronda und Seceda: Sonnige Schlepplift-Abenteuer",
       "source_url": "https://alpinfans.com/viewtopic.php?p=57179",
       "centroid": [
-        46.53814840686274,
-        11.816370302287584
+        46.538148406862746,
+        11.816370302287586
       ],
       "photo_count": 68
     },
@@ -620,7 +620,7 @@
       "title": "Monts Jura in Lélex und Mijoux",
       "source_url": "https://alpinfans.com/viewtopic.php?p=57462",
       "centroid": [
-        46.321356899641586,
+        46.32135689964158,
         5.981247177419355
       ],
       "photo_count": 62
@@ -685,7 +685,7 @@
       "title": "Portes du Soleil: Winterliches Pulverschnee Vergnuegen in Super Chatel",
       "source_url": "https://alpinfans.com/viewtopic.php?p=59114",
       "centroid": [
-        46.254346111111104,
+        46.25434611111111,
         6.847312314814814
       ],
       "photo_count": 30
@@ -698,7 +698,7 @@
       "title": "Portes du Soleil: Skitag in Morzine und Les Gets",
       "source_url": "https://alpinfans.com/viewtopic.php?p=59169",
       "centroid": [
-        46.17871903292181,
+        46.178719032921805,
         6.714756378600823
       ],
       "photo_count": 27
