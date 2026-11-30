@@ -60,6 +60,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          12.0937739,
+          46.4023224
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "30.11.2026 02:03 Uhr",
+        "name": "Ski Civetta",
+        "headline": "Ski Civetta: Neue 10er-Gondelbahn Pian del Crep in finaler Gestaltung",
+        "summary": "Die neue 10er-Kabinenbahn Pian del Crep in Zoldo hat ihre finale Kabinen-Lackierung erhalten und nähert sich der Vollendung.",
+        "source_url": "https://www.funiforum.org/funiforum/node/290836/page6"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           6.963894,
           45.792664
         ]
@@ -83,7 +101,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "29.11.2026 13:29 Uhr",
         "name": "3 Zinnen Dolomiten – Helm/Stiergarten/Rotwand/Kreuzbergpass",
         "headline": "Rückzug der Ausbaupläne für Skiverbindung Sillian–Sexten",
@@ -221,6 +239,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.847838,
+          45.6285962
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "30.11.2026 02:03 Uhr",
+        "name": "La Rosière / La Thuile",
+        "headline": "La Thuile: Technische Details zur neuen 10er-Gondelbahn Vedette",
+        "summary": "Beim Neubau der Kabinenbahn Vedette zwischen Les Suches und Chaz Dura stehen betriebliche Details zur Garagierung der Gondeln bei hohen Fahrgeschwindigkeiten im Fokus.",
+        "source_url": "https://www.funiforum.org/funiforum/node/297995/page7"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.8270157,
           46.2269942
         ]
@@ -244,7 +280,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "29.11.2026 13:29 Uhr",
         "name": "Mondolè Ski – Artesina/Frabosa Soprana/Prato Nevoso",
         "headline": "Prato Nevoso: Rückbau abgeschlossen und Countdown für neue 8-CLD Blu",
@@ -364,7 +400,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "29.11.2026 13:29 Uhr",
         "name": "Ponte di Legno/Tonale/Presena Gletscher/Temù (Pontedilegno-Tonale)",
         "headline": "Ponte di Legno: Neuer Zeitplan für 10er-Gondelbahn zum Corno d'Aola",
@@ -380,24 +416,6 @@
             "image_url": "https://www.funiforum.org/immagini_forum/26/20261123174441_Valbiolo.jpeg"
           }
         ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.0189339,
-          47.8563733
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "22.11.2026 02:03 Uhr",
-        "name": "Schwarzwald / Feldberg",
-        "headline": "Nordschwarzwald: Seibelseckle bereitet Beschneiung vor und erneuert Webauftritt",
-        "summary": "Am traditionsreichen Skihang Seibelseckle an der Schwarzwaldhochstraße laufen die Saisonvorbereitungen: Neben der Positionierung der ersten Schneeerzeuger für bevorstehende Kältefenster ging auch der offizielle Webauftritt in einem komplett neuen Design online.",
-        "source_url": "https://www.alpinforum.com/threads/72735/"
       }
     },
     {
@@ -474,21 +492,12 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "29.11.2026 13:29 Uhr",
         "name": "Snow Space Salzburg – Flachau/Wagrain/St. Johann-Alpendorf",
         "headline": "Snow Space Salzburg: Baubeginn für Ersatz des Achterjets in Flachau",
         "summary": "In Flachau sind unbemerkt die Bauarbeiten für die neue Ersatzanlage des traditionsreichen Achterjets angelaufen. Unterhalb der Bergstation wurden bereits die ersten beiden Stützenfundamente betoniert, wobei der Trassenverlauf beibehalten wird. Zudem entstand am Grafenberg neben der neuen Gondelbahn ein zusätzlicher, verlängerter Schlepplift inklusive Skimovie-Strecke.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=1359",
-        "older_news": [
-          {
-            "recency": "weekly",
-            "timestamp": "22.11.2026 02:03 Uhr",
-            "headline": "Snow Space Salzburg: Schlepplift-Multinutzung mit Snow Carts am Grafenberg",
-            "summary": "Am Grafenberg in Wagrain setzt das Skigebiet auf neue Nutzungskonzepte: Neben dem Transport von Mountainbikes im Sommer wird der oberste Schlepplift künftig auch im Winter für Snow Carts genutzt, um alternative Winteraktivitäten abseits der klassischen Piste anzubieten.",
-            "source_url": "https://www.alpinforum.com/threads/2511/page-162"
-          }
-        ]
+        "source_url": "https://alpinfans.com/viewtopic.php?t=1359"
       }
     },
     {
@@ -501,13 +510,12 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "22.11.2026 02:03 Uhr",
+        "recency": "breaking",
+        "timestamp": "30.11.2026 02:03 Uhr",
         "name": "Stubaier Gletscher",
-        "headline": "Stubaier Gletscher: Geländeumbau an Daunscharte und Wildspitz nach Eisschwund",
-        "summary": "Der voranschreitende Gletscherschwund erfordert erhebliche Geländeanpassungen: Während an der Sesselbahn Wildspitz eine steinfreie Piste hergerichtet werden konnte, präsentiert sich die einstige Daunscharte-Abfahrt infolge des Geländewandels als anspruchsvolles, unebenes Stein-Eis-Gemisch.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=1046&start=75",
-        "image_url": "https://alpinfans.com/download/file.php?id=126596&mode=view"
+        "headline": "Stubaier Gletscher plant umfassende Modernisierungsschritte",
+        "summary": "Nach dem Umbau der Eisjochbahn stehen die Verlängerung des Wildspitzlifts, ein neues Skischulhaus am Gamsgarten sowie ein Neubau der Bergstation Schaufeljoch mit Gastronomie an.",
+        "source_url": "https://alpinfans.com/viewtopic.php?t=1046&start=100"
       }
     },
     {
@@ -520,7 +528,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "29.11.2026 13:29 Uhr",
         "name": "Les Trois Vallées",
         "headline": "Vallée des Belleville: Neues Taktbus-Netz für Skifahrer und Einheimische",
@@ -561,6 +569,42 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          11.5430879,
+          46.2828775
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "30.11.2026 02:03 Uhr",
+        "name": "Val di Fiemme / Obereggen",
+        "headline": "Obereggen: Kapazitätsausbau durch neue 8er-Sesselbahn",
+        "summary": "Die bisherige 4er-Sesselbahn in Obereggen wird durch eine moderne 8er-Sesselbahn von Leitner ersetzt, um Wartezeiten an der Hauptachse deutlich zu reduzieren.",
+        "source_url": "https://www.funiforum.org/funiforum/node/331481/page2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6616265,
+          47.1485594
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "30.11.2026 02:03 Uhr",
+        "name": "Venet",
+        "headline": "Neue Pendelbahn am Venet nimmt Mitte Dezember den Betrieb auf",
+        "summary": "Die umfassend erneuerte Pendelbahn am Venet steht kurz vor der Fertigstellung. Der offizielle Betriebsstart ist für den 19. Dezember terminiert.",
+        "source_url": "https://www.alpinforum.com/threads/72850/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.276507,
           46.1003545
         ]
@@ -580,17 +624,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.054939392135699,
-          46.30370202011029
+          11.8641909,
+          47.1671149
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "22.11.2026 02:03 Uhr",
-        "name": "Villars/Gryon/Les Diablerets",
-        "headline": "Villars-Gryon: Baugesuch für Ersatz des Schlepplifts Combe d'Orsay publiziert",
-        "summary": "Die Gemeinde Ollon hat das offizielle Baugesuch für den Ersatz des traditionsreichen Kurvenschlepplifts Combe d'Orsay durch eine fixe Vierersesselbahn publiziert. Das bereits im aktuellen Pistenplan für 2027 verzeichnete Projekt soll die sportlichen roten Abfahrten im Sektor modernisieren.",
-        "source_url": "https://www.alpinforum.com/threads/14322/page-5"
+        "recency": "breaking",
+        "timestamp": "30.11.2026 02:03 Uhr",
+        "name": "Zillertal 3000",
+        "headline": "Mayrhofen: Neue Gastronomie-Hütte an der Möslbahn",
+        "summary": "An der Bergstation der Möslbahn im Sektor Penken ist ein stattlicher Hüttenneubau entstanden, der das Gastronomieangebot im Skigebiet erweitert.",
+        "source_url": "https://www.alpinforum.com/threads/26963/page-108"
       }
     }
   ]

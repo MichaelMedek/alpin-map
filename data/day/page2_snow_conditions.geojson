@@ -80,18 +80,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.8171312,
-          46.805189
+          12.356835,
+          46.697662
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "22.11.2026 02:03 Uhr",
-        "name": "Davos Klosters",
-        "headline": "Davos Klosters: Neuschnee auf Parsenn und Beschneiung der Talabfahrt",
-        "summary": "Mit rund zehn Zentimetern Neuschnee auf dem Berg startete das Parsenngebiet in das Wochenende. Nach Auflösung des anfänglichen Morgennebels boten die Sesselbahnen Rapid und Totalp gute Bedingungen, während in den unteren Lagen die Grundbeschneiung der Talabfahrt intensiviert wird.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3881&start=25",
-        "image_url": "https://alpinfans.com/download/file.php?id=126576&mode=view"
+        "recency": "breaking",
+        "timestamp": "30.11.2026 02:03 Uhr",
+        "name": "3 Zinnen Dolomiten – Helm/Stiergarten/Rotwand/Kreuzbergpass",
+        "headline": "3 Zinnen Dolomiten: Angebot im Sektor Stiergarten erweitert",
+        "summary": "Neben der roten Abfahrt nach Vierschach ist nun auch die direkte rote Piste vom Hasenköpfel Richtung Stiergarten freigegeben.",
+        "source_url": "https://alpinfans.com/viewtopic.php?t=3935",
+        "image_url": "https://alpinfans.com/download/file.php?id=127105&mode=view"
       }
     },
     {
@@ -140,13 +140,13 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "22.11.2026 02:03 Uhr",
+        "recency": "breaking",
+        "timestamp": "30.11.2026 02:03 Uhr",
         "name": "Espace Dent Blanche",
-        "headline": "Espace Dent Blanche: Erste Langlaufloipe nach Neuschnee im Val d'Hérens gespurt",
-        "summary": "Dank der Neuschneefälle der vergangenen Tage startete im Val d'Hérens der nordische Wintersport: Bei Satarma wurde die Langlaufloipe für klassische Technik und Skating geöffnet, während sich auch die Wanderwege zwischen Les Haudères und La Forclaz tief winterlich präsentieren.",
+        "headline": "Arolla: Hervorragende Bedingungen auf der Langlaufloipe Satarma",
+        "summary": "Auf der Satarma-Runde in Arolla stehen für Klassik- und Skatingläufer bereits mehrere top präparierte Runden zur Verfügung.",
         "source_url": "https://www.alpinforum.com/threads/72574/",
-        "image_url": "https://www.alpinforum.com/attachments/img_3880-webp.339361/"
+        "image_url": "https://www.alpinforum.com/attachments/img_3962-webp.340383/"
       }
     },
     {
@@ -241,12 +241,22 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "28.11.2026 02:03 Uhr",
+        "recency": "breaking",
+        "timestamp": "30.11.2026 02:03 Uhr",
         "name": "Gerlitzen",
-        "headline": "Gerlitzen geht mit den Hauptanlagen in den Tägliche-Betrieb",
-        "summary": "Auf der Gerlitzen nehmen die Kanzelbahn, die Klösterlebahn sowie der Neugartenjet und der Wörthersee Jet den täglichen durchgehenden Wintersportbetrieb auf.",
-        "source_url": "https://www.alpinforum.com/threads/72757/"
+        "headline": "Gerlitzen: Klösterle-Talabfahrt und Neugarten-Sessel in Betrieb",
+        "summary": "Auf der Gerlitzen sorgt die neue Kanzelbahn II für komfortablen Aufstieg, während am Neugarten und der Klösterle-Talabfahrt gute Verhältnisse herrschen.",
+        "source_url": "https://alpinfans.com/viewtopic.php?t=4310",
+        "image_url": "https://media.alpinfans.com/live/210/20261129-112425-6ac1505a_l.jpg",
+        "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "28.11.2026 02:03 Uhr",
+            "headline": "Gerlitzen geht mit den Hauptanlagen in den Tägliche-Betrieb",
+            "summary": "Auf der Gerlitzen nehmen die Kanzelbahn, die Klösterlebahn sowie der Neugartenjet und der Wörthersee Jet den täglichen durchgehenden Wintersportbetrieb auf.",
+            "source_url": "https://www.alpinforum.com/threads/72757/"
+          }
+        ]
       }
     },
     {
@@ -260,12 +270,22 @@
       },
       "properties": {
         "recency": "breaking",
-        "timestamp": "29.11.2026 13:29 Uhr",
+        "timestamp": "30.11.2026 02:03 Uhr",
         "name": "Hochzillertal / Hochfügen",
-        "headline": "Hochfügen: Traumhaftes Skiwetter und beste Pisten zum Auftakt",
-        "summary": "Hochfügen verzeichnet zum Auftakt perfekte winterliche Bedingungen. Bei strahlendem Sonnenschein und tiefen Temperaturen präsentieren sich die Hauptabfahrten bis ins Tal bestens präpariert und bieten ideale Carvingverhältnisse.",
-        "source_url": "https://www.alpinforum.com/threads/72767/",
-        "image_url": "https://www.alpinforum.com/attachments/foto-1795944840025-webp.340256/"
+        "headline": "Hochfügen: Beste Pistenverhältnisse bei Sonnenschein",
+        "summary": "In Hochfügen sorgen Temperaturen um den Gefrierpunkt und gute Präparierung für beste Bedingungen bei minimalen Wartezeiten am Nachmittag.",
+        "source_url": "https://alpinfans.com/viewtopic.php?t=3989",
+        "image_url": "https://media.hitparade.ch/849e37e8d3fb0aee620ce4e510638e12c066bc3e/687474703a2f2f7777772e6b616c64696e692e64652f686f636866756567656e2f686f636866756567656e5f3239313132362d312e6a7067",
+        "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "29.11.2026 13:29 Uhr",
+            "headline": "Hochfügen: Traumhaftes Skiwetter und beste Pisten zum Auftakt",
+            "summary": "Hochfügen verzeichnet zum Auftakt perfekte winterliche Bedingungen. Bei strahlendem Sonnenschein und tiefen Temperaturen präsentieren sich die Hauptabfahrten bis ins Tal bestens präpariert und bieten ideale Carvingverhältnisse.",
+            "source_url": "https://www.alpinforum.com/threads/72767/",
+            "image_url": "https://www.alpinforum.com/attachments/foto-1795944840025-webp.340256/"
+          }
+        ]
       }
     },
     {
@@ -278,7 +298,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "29.11.2026 13:29 Uhr",
         "name": "Jungfrau Region",
         "headline": "Jungfrau Region: Hochwinterliche Kulisse am Schilthorn",
@@ -377,24 +397,6 @@
         "summary": "Dank kräftiger Neuschneefälle und intensiver Beschneiung startet Livigno am Samstag mit einem Großangebot in den Winter: Rund 50 Prozent aller Lifte und Pisten gehen vor allem am Mottolino direkt in Betrieb.",
         "source_url": "https://www.alpinforum.com/threads/72690/",
         "image_url": "https://www.alpinforum.com/attachments/image-webp.339974/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.8270157,
-          46.2269942
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "22.11.2026 02:03 Uhr",
-        "name": "Madonna di Campiglio / Pinzolo / Folgàrida / Marilleva",
-        "headline": "Madonna di Campiglio: Saisonstart im Grostè-Sektor mit ersten Pisten",
-        "summary": "Madonna di Campiglio hat den Skibetrieb aufgenommen: Mit den Kabinenbahnen Grostè 1 und 2 sowie der Sesselbahn Grostè stehen Wintersportlern die ersten hochgelegenen Pisten zur Verfügung, während für das kommende Wochenende weitere Öffnungen vorbereitet werden.",
-        "source_url": "https://www.alpinforum.com/threads/72775/"
       }
     },
     {
@@ -528,32 +530,23 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "24.11.2026 02:03 Uhr",
+        "recency": "breaking",
+        "timestamp": "30.11.2026 02:03 Uhr",
         "name": "Saalbach Hinterglemm Leogang Fieberbrunn",
-        "headline": "Skicircus Saalbach: Intensive Pistenpräparierung vor dem Opening-Wochenende",
-        "summary": "Die Schneekanonen laufen im Skicircus bis in die Täler durch. Die geplanten Öffnungen zum Wochenende konzentrieren sich auf den Bereich Leogang sowie den Zwölferkogel.",
-        "source_url": "https://www.alpinforum.com/threads/72736/",
-        "image_url": "https://www.alpinforum.com/attachments/image-webp.339591/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          7.9247055,
-          46.107342
+        "headline": "Saalbach: Gelungener Auftakt am Zwölferkogel und Schönleiten",
+        "summary": "Die geöffneten Pisten am 12er Kogel sowie im Sektor Schönleiten präsentieren sich in sehr gutem Zustand mit griffigen Carving-Hängen.",
+        "source_url": "https://www.alpinforum.com/threads/72847/",
+        "image_url": "https://www.alpinforum.com/attachments/20261129_092404-webp.340357/",
+        "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "24.11.2026 02:03 Uhr",
+            "headline": "Skicircus Saalbach: Intensive Pistenpräparierung vor dem Opening-Wochenende",
+            "summary": "Die Schneekanonen laufen im Skicircus bis in die Täler durch. Die geplanten Öffnungen zum Wochenende konzentrieren sich auf den Bereich Leogang sowie den Zwölferkogel.",
+            "source_url": "https://www.alpinforum.com/threads/72736/",
+            "image_url": "https://www.alpinforum.com/attachments/image-webp.339591/"
+          }
         ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "22.11.2026 02:03 Uhr",
-        "name": "Saastal",
-        "headline": "Saas-Fee: Morenia-Sesselbahn in Betrieb und gute Schneelage unter dem Lift",
-        "summary": "Im Gletscherskigebiet von Saas-Fee konzentrierte sich der Andrang auf die geöffnete Sesselbahn Morenia mit Wartezeiten von rund zwanzig Minuten. Abseits der geöffneten Standardrouten über Maste 4 präsentierte sich vor allem die direkte Trassenabfahrt unter dem Lift in gut fahrbarem Zustand.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3907&start=75",
-        "image_url": "https://alpinfans.com/download/file.php?id=126638&mode=view"
       }
     },
     {
@@ -566,7 +559,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "29.11.2026 13:29 Uhr",
         "name": "Schladming 4 Berge",
         "headline": "Schladming: Gelungener Frühstart auf Reiteralm und Planai",
@@ -630,7 +623,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "29.11.2026 13:29 Uhr",
         "name": "Silvretta Montafon",
         "headline": "Silvretta Montafon: Gelungener Auftakt am Hochjoch",
@@ -752,13 +745,32 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "29.11.2026 13:29 Uhr",
         "name": "Tignes / Val d'Isère",
         "headline": "Tignes/Val d'Isère: Erstklassige Hochlagenbedingungen zum Start",
         "summary": "In Tignes und Val d'Isère herrschen auf den hochgelegenen Pisten makellose Schneeverhältnisse. Frischer Pulverschnee auf griffiger Unterlage sorgt für traumhafte Bedingungen und lange Abfahrten ohne Anstehzeiten an den Gletscherzubringern.",
         "source_url": "https://alpinfans.com/viewtopic.php?t=3968",
         "image_url": "https://alpinfans.com/download/file.php?id=127047&mode=view"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.5666055,
+          45.399064
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "30.11.2026 02:03 Uhr",
+        "name": "Les Trois Vallées",
+        "headline": "Les Trois Vallées: Ausgezeichnete Verhältnisse in Orelle",
+        "summary": "In Orelle und Val Thorens präsentieren sich die geöffneten Pisten perfekt präpariert; auch die Peyron-Sesselbahn konnte überraschend öffnen.",
+        "source_url": "https://alpinfans.com/viewtopic.php?t=3972",
+        "image_url": "https://media.alpinfans.com/live/968/20261129-144652-07b79707_l.jpg"
       }
     },
     {
