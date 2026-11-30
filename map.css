@@ -498,6 +498,38 @@ body.lightbox-open {
   display: none;
 }
 
+/* The open-map call to action: a right-docked prompt shown on a bare news map that opens the first (west-most,
+   newest-day) feature, from where the detail panel's cross-item navigator takes over. It sits above the Leaflet
+   controls and hides the moment the panel opens (JS toggles [hidden]), so the two never share the right dock. */
+.first-news {
+  position: absolute;
+  z-index: 1100;
+  top: 1rem;
+  right: 1rem;
+  padding: 0.55rem 0.9rem;
+  color: #ffffff;
+  background: #116149;
+  border: 1px solid #0c4a38;
+  border-radius: 0.4rem;
+  box-shadow: -2px 2px 14px rgb(21 37 29 / 22%);
+  font-size: 0.9rem;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.first-news[hidden] {
+  display: none;
+}
+
+.first-news:hover {
+  background: #0c4a38;
+}
+
+.first-news:focus-visible {
+  outline: 3px solid #9cd7c5;
+  outline-offset: 2px;
+}
+
 /* Draggable left boundary (desktop): a thin col-resize strip over the panel's left edge. */
 .detail__resize {
   position: absolute;

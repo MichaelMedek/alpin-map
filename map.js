@@ -40,6 +40,7 @@ const mapElement = document.getElementById("map");
 const docElement = document.getElementById("doc");
 const messageElement = document.getElementById("view-message");
 const runTimestampElement = document.getElementById("run-timestamp");
+const firstNewsElement = document.getElementById("first-news");
 
 let map = null;
 let markerGroup = null;
@@ -47,6 +48,9 @@ let reportLegend = null;
 let activeRoute = null;
 let activation = 0;
 let lightbox = null;
+// Armed with the opener for the first feature on a GeoJSON news map, null on every other route; the prompt below
+// shows only while this is set AND no detail panel covers the map.
+let firstNewsOpener = null;
 
 // A tiny declarative element builder — the single helper that removes this file's create-assign-append
 // repetition. `class`/`text` map to the matching DOM property, `on` registers listeners, hyphenated keys and
@@ -125,6 +129,22 @@ function clearReportLegend() {
   }
 }
 
+function clearFirstNews() {
+  // The first-news prompt belongs only to a GeoJSON news map; disarm and hide it when any other route takes over,
+  // mirroring clearReportLegend's per-route teardown so it can never linger on the reports or doc views.
+  firstNewsOpener = null;
+  firstNewsElement.hidden = true;
+}
+
+function armFirstNews({ label, open }) {
+  // Offer one call to action on the otherwise bare overview: a right-docked button that jumps to the first
+  // (west-most, newest-day) feature, from where the panel's cross-item navigator takes over. It shows only while
+  // no detail panel covers the map; openDetailPanel hides it and closeDetail restores it while it stays armed.
+  firstNewsOpener = open;
+  firstNewsElement.textContent = label;
+  if (detailElement.hidden) firstNewsElement.hidden = false;
+}
+
 // --- Click-to-enlarge lightbox (native <dialog> modal) ------------------------------------------
 // showModal() gives focus trapping, Escape, background inertness and focus-return for free; only backdrop
 // light-dismiss and the body-scroll lock are ours. Only one overlay exists at a time.
@@ -173,19 +193,28 @@ function makeImageZoomable({ image }) {
 const detailElement = document.getElementById("detail");
 let detailPager = null;
 let detailWidth = null;
+// The DOM control that opened the current panel, so a keyboard close can return focus to it; null when a map
+// marker opened it (a marker is not a focusable element, so the map container stands in for it on close).
+let detailTrigger = null;
 
 function closeDetail({ restoreFocus = false } = {}) {
   // Hide the panel and let Leaflet remeasure the now-uncovered map; the map keeps its last selection highlight.
   detailElement.hidden = true;
   detailElement.replaceChildren();
   detailPager = null;
-  if (map !== null) {
-    map.invalidateSize();
-    // A user-initiated close (× or Escape) returns focus to the map container so keyboard focus never falls to
-    // document.body; the opener was a marker or circle, not a DOM control. Programmatic closes during route
-    // changes pass restoreFocus=false, since the destination view owns focus then.
-    if (restoreFocus === true && mapElement.hidden !== true) map.getContainer().focus();
+  // Reveal the first-news prompt again when the uncovered map still has it armed, so closing the panel returns
+  // the reader to the same open-map call to action they started from (and so it can take focus just below).
+  if (firstNewsOpener !== null) firstNewsElement.hidden = false;
+  if (map !== null) map.invalidateSize();
+  // A user-initiated close (× or Escape) returns focus to the control that opened the panel so keyboard focus
+  // never falls to document.body: the opening DOM control when there was one (e.g. the first-news button, just
+  // re-shown above), else the map container that stands in for a marker or circle, which cannot hold focus.
+  if (restoreFocus === true) {
+    if (detailTrigger !== null && detailTrigger.hidden !== true) detailTrigger.focus();
+    else if (map !== null && mapElement.hidden !== true) map.getContainer().focus();
   }
+  // The opener is consumed on close, so a later marker-opened panel never inherits a stale trigger.
+  detailTrigger = null;
 }
 
 function relocateSelection() {
@@ -293,6 +322,8 @@ function goToDetail(index, focus) {
 function openDetailPanel({ kicker, list, index, buildBody, locate, countLabel, outer, focus = "close" }) {
   detailPager = { kicker, list, index, buildBody, locate, countLabel, outer };
   detailElement.hidden = false;
+  // The panel takes over the right dock, so the first-news prompt (if armed) steps aside until the panel closes.
+  firstNewsElement.hidden = true;
   // Apply/clamp the dragged width for the current viewport (and drop it on mobile where CSS owns full width).
   reconcileDetailWidth();
   renderDetail({ focus });
@@ -359,7 +390,7 @@ function highlightMarker({ markers, selectedIndex }) {
 // its own data into the `items` shape below, so the map+panel behaviour is defined exactly once.
 // Each item: { coordinates:[lat,lon], baseStyle, tooltipText, kicker, outerLabel, countLabel, innerList,
 //              buildBody(innerItem), preloadUrls? }. Items are pre-sorted by the caller (the outer order).
-function renderMarkerOverview({ items, maxZoom }) {
+function renderMarkerOverview({ items, maxZoom, firstNewsLabel }) {
   const { map: leaflet, markerGroup: group } = ensureMap();
   group.clearLayers();
   closeDetail();
@@ -394,11 +425,27 @@ function renderMarkerOverview({ items, maxZoom }) {
   items.forEach((item, itemIndex) => {
     const marker = L.circleMarker(item.coordinates, item.baseStyle);
     marker.bindTooltip(el("span", { text: item.tooltipText }));
-    marker.on("click", () => openItem(itemIndex));
+    // A marker is not a focusable DOM control, so a panel it opens returns focus to the map container on close.
+    marker.on("click", () => {
+      detailTrigger = null;
+      openItem(itemIndex);
+    });
     markers.push({ marker, baseStyle: item.baseStyle });
     group.addLayer(marker);
   });
   leaflet.fitBounds(group.getBounds().pad(0.15), { maxZoom: maxZoom, padding: [24, 24] });
+  // A news map opens on a bare overview: arm the prompt to jump to the first ordered feature. The button is a
+  // real DOM control, so it records itself as the opener and a keyboard close returns focus to it. The reports
+  // overview passes no label, so it shows no prompt (its own markers are the only call to action).
+  if (firstNewsLabel !== undefined && items.length > 0) {
+    armFirstNews({
+      label: firstNewsLabel,
+      open: () => {
+        detailTrigger = firstNewsElement;
+        openItem(0);
+      },
+    });
+  }
 }
 
 function renderMapFeatures({ features }) {
@@ -420,7 +467,7 @@ function renderMapFeatures({ features }) {
       preloadUrls: feature.newsItems.map((newsItem) => newsItem.imageUrl),
     };
   });
-  renderMarkerOverview({ items, maxZoom: 10 });
+  renderMarkerOverview({ items, maxZoom: 10, firstNewsLabel: "Open first news" });
 }
 
 // OSM piste-difficulty colours (green/blue/red/black), with yellow for ski-tour/freeride; grey when unknown.
@@ -710,6 +757,8 @@ async function activateRoute({ route }) {
   // leave the old rotation control live — changing it would otherwise rebuild the previous report's markers under
   // the new route. renderReportMap re-adds fresh controls for a report view; it is a no-op for every other view.
   clearReportLegend();
+  // Drop any armed first-news prompt from the page being left, so it never shows over the reports or doc views.
+  clearFirstNews();
   // Drop the previous page's markers before the new fetch resolves, so a stale marker can never be clicked
   // (and open a panel for the page the user just left) during a slow route switch.
   if (isMapView) ensureMap().markerGroup.clearLayers();
@@ -909,6 +958,9 @@ function handleRoute() {
 // directly so the suite actually loads and exercises this file instead of only validating data.
 if (globalThis.__ALPIN_VIEWER_TEST__ !== true) {
   window.addEventListener("hashchange", handleRoute);
+  // The open-map prompt opens the first feature through whatever opener the current news map armed; a click while
+  // it is somehow unarmed is a no-op rather than an error.
+  firstNewsElement.addEventListener("click", () => { if (firstNewsOpener !== null) firstNewsOpener(); });
   // Reconcile a dragged panel width whenever the viewport changes, so a desktop width is dropped below the
   // mobile breakpoint (CSS owns full width there) and clamped back into range on a smaller desktop window, then
   // re-center the selection in the resized map so the highlighted marker is never left under the panel.
