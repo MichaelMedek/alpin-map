@@ -80,12 +80,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.0622332,
+          46.7674063
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "01.12.2026 02:03 Uhr",
+        "name": "Brigels / Waltensburg / Andiast",
+        "headline": "Brigels startet mit Gratis-Tickets für Kinder ins Pre-Opening",
+        "summary": "Das Skigebiet Brigels öffnet an den kommenden Wochenenden im Pre-Opening. Kinder und Jugendliche bis 16 Jahre fahren an diesen Tagen kostenlos.",
+        "source_url": "https://alpinfans.com/viewtopic.php?t=4002"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           12.356835,
           46.697662
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "30.11.2026 02:03 Uhr",
         "name": "3 Zinnen Dolomiten – Helm/Stiergarten/Rotwand/Kreuzbergpass",
         "headline": "3 Zinnen Dolomiten: Angebot im Sektor Stiergarten erweitert",
@@ -140,7 +158,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "30.11.2026 02:03 Uhr",
         "name": "Espace Dent Blanche",
         "headline": "Arolla: Hervorragende Bedingungen auf der Langlaufloipe Satarma",
@@ -241,7 +259,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "30.11.2026 02:03 Uhr",
         "name": "Gerlitzen",
         "headline": "Gerlitzen: Klösterle-Talabfahrt und Neugarten-Sessel in Betrieb",
@@ -264,12 +282,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          11.6648069,
+          47.0857251
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "01.12.2026 02:03 Uhr",
+        "name": "Hintertuxer Gletscher",
+        "headline": "Talabfahrt Schwarze Pfanne am Hintertuxer Gletscher freigegeben",
+        "summary": "Am Hintertuxer Gletscher ist die Talabfahrt Schwarze Pfanne ab sofort befahrbar. Zudem überzeugt die neue 10er-Gondelbahn Tuxer Ferner durch ruhigen Betrieb.",
+        "source_url": "https://alpinfans.com/viewtopic.php?t=3948&start=350",
+        "image_url": "https://media.alpinfans.com/live/159/20261130-074256-dccbcee1_l.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           11.8756311,
           47.2888083
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "30.11.2026 02:03 Uhr",
         "name": "Hochzillertal / Hochfügen",
         "headline": "Hochfügen: Beste Pistenverhältnisse bei Sonnenschein",
@@ -312,18 +349,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.3972359,
-          47.3664103
+          10.7045488,
+          46.8541825
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "23.11.2026 02:04 Uhr",
-        "name": "Kitzbühel / Kirchberg",
-        "headline": "Kitzbühel: Intensive Schneeerzeugung am Hahnenkamm vor dem Eröffnungswochenende",
-        "summary": "Am Hahnenkamm laufen die Beschneiungsanlagen bei Minusgraden auf Hochtouren. Kitzbühel peilt für das kommende Eröffnungswochenende ein umfangreiches Pistenangebot an, eventuell inklusive der Fleck-Talabfahrt.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3945",
-        "image_url": "https://alpinfans.com/download/file.php?id=126643"
+        "recency": "breaking",
+        "timestamp": "01.12.2026 02:03 Uhr",
+        "name": "Kaunertaler Gletscher",
+        "headline": "Weissseejochbahn im Kaunertal geöffnet",
+        "summary": "Am Kaunertaler Gletscher ist die Weissseejoch-Gondelbahn in den Betrieb gegangen, während die Sektion Ochsenalm 1 noch auf ihre Öffnung wartet.",
+        "source_url": "https://www.alpinforum.com/threads/72463/page-4"
       }
     },
     {
@@ -471,16 +507,7 @@
         "headline": "Ischgl/Samnaun: Intensive Schneevorbereitungen vor dem Opening",
         "summary": "Die Silvretta Arena bereitet sich auf den offiziellen Saisonstart vor. Trotz kalter Temperaturen und Neuschnee im Dorf bleibt die Talabfahrt anfangs noch geschlossen.",
         "source_url": "https://alpinfans.com/viewtopic.php?t=3980",
-        "image_url": "https://alpinfans.com/download/file.php?id=126720&mode=view",
-        "older_news": [
-          {
-            "recency": "weekly",
-            "timestamp": "23.11.2026 02:04 Uhr",
-            "headline": "Ischgl / Samnaun: Intensiver Schneeeinsatz vor dem offiziellen Saisonstart",
-            "summary": "Die Silvretta Arena verzichtet trotz guter Schneeverhältnisse auf ein Voröffnungs-Wochenende. Dank kompakter Grundbeschneiung und Neuschnee ab 2.000 Metern wird zum offiziellen Saisonstart ein Großteil des Skigebiets inklusive der Talabfahrten erwartet.",
-            "source_url": "https://www.alpinforum.com/threads/72568/"
-          }
-        ]
+        "image_url": "https://alpinfans.com/download/file.php?id=126720&mode=view"
       }
     },
     {
@@ -506,18 +533,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.7702857,
-          46.1925439
+          10.8776109,
+          46.9096745
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "23.11.2026 02:04 Uhr",
-        "name": "Portes du Soleil",
-        "headline": "Portes du Soleil: Erste Pistenpräparierung in Les Crosets und geplante Öffnung",
-        "summary": "Nach ergiebigen Schneefällen wurden in Les Crosets die Pisten zum ersten Mal in der Saison präpariert. Die Sesselbahn Crosets 8 bereitet sich intensiv auf den geplanten Saisonstart am kommenden Wochenende vor.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3969",
-        "image_url": "https://alpinfans.com/download/file.php?id=126645&mode=view"
+        "recency": "breaking",
+        "timestamp": "01.12.2026 02:03 Uhr",
+        "name": "Pitztaler Gletscher",
+        "headline": "Früherer Betriebsbeginn am Pitztaler Gletscher",
+        "summary": "Der Pitztaler Gletscher nimmt seinen täglichen Skibetrieb ab sofort bereits morgens ab 8:40 Uhr auf.",
+        "source_url": "https://alpinfans.com/viewtopic.php?t=3942&start=175"
       }
     },
     {
@@ -530,7 +556,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "30.11.2026 02:03 Uhr",
         "name": "Saalbach Hinterglemm Leogang Fieberbrunn",
         "headline": "Saalbach: Gelungener Auftakt am Zwölferkogel und Schönleiten",
@@ -547,6 +573,25 @@
             "image_url": "https://www.alpinforum.com/attachments/image-webp.339591/"
           }
         ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.9247055,
+          46.107342
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "01.12.2026 02:03 Uhr",
+        "name": "Saastal",
+        "headline": "Ausgezeichnete Schneelage und freie Pisten in Saas-Fee",
+        "summary": "Saas-Fee bietet in den oberen Sektoren beste Schneeverhältnisse und kaum Wartezeiten. Auch die Talabfahrt ist inoffiziell bereits fahrbar.",
+        "source_url": "https://www.alpinforum.com/threads/72482/",
+        "image_url": "https://www.alpinforum.com/attachments/whatsapp-image-2026-11-30-at-06-47-08-1-webp.340478/"
       }
     },
     {
@@ -583,34 +628,7 @@
         "name": "Schwarzwald / Feldberg",
         "headline": "Saisonstart am Feldberg wegen Schneemangel fraglich",
         "summary": "Bei nur knapp 10 bis 15 cm Naturschnee und begrenzten Wasserreserven für die technische Beschneiung verzögert sich der geplante Pistenstart am Seebuck im Südschwarzwald.",
-        "source_url": "https://www.alpinforum.com/threads/72701/page-4",
-        "older_news": [
-          {
-            "recency": "weekly",
-            "timestamp": "23.11.2026 02:04 Uhr",
-            "headline": "Südschwarzwald: Beschneiungsstart an den kleineren Hangliften",
-            "summary": "Im Südschwarzwald rüsten sich die Liftbetreiber für die kalte Witterung. Am Weissenbachlift in Schönwald wurde die Beschneiungsanlage angeworfen, wo der erste Testschnee auf den Wiesen erhalten geblieben ist.",
-            "source_url": "https://alpinfans.com/viewtopic.php?t=4098"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.5729763,
-          47.0495139
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "23.11.2026 02:04 Uhr",
-        "name": "Serfaus-Fiss-Ladis",
-        "headline": "Serfaus-Fiss-Ladis: Vorbereitungen auf das Opening in zwei Wochen",
-        "summary": "Zwei Wochen vor dem geplanten Saisonauftakt warten die Bergbahnen in den Lagen zwischen 1.400 m und 1.800 m auf anhaltende Frostnächte, um die Grundbeschneiung flächendeckend abzuschließen.",
-        "source_url": "https://www.alpinforum.com/threads/72761/"
+        "source_url": "https://www.alpinforum.com/threads/72701/page-4"
       }
     },
     {
@@ -661,14 +679,21 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "26.11.2026 02:03 Uhr",
+        "recency": "breaking",
+        "timestamp": "01.12.2026 02:03 Uhr",
         "name": "Sölden",
-        "headline": "Sölden: Top-Bedingungen und exzellente Gletscherschnee-Lage",
-        "summary": "Die Pisten am Rettenbach- und Tiefenbachferner präsentieren sich bei sonnigem bis windigem Wetter in hervorragendem Zustand für Skifahrer.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3985&start=150",
-        "image_url": "https://media.alpinfans.com/live/236/20261125-131008-5b966479_l.jpg",
+        "headline": "Sölden startet schrittweise Öffnung der Talabfahrten",
+        "summary": "In Sölden gehen ab Mitte der Woche die Heidebahn sowie die Talabfahrten 21a, 22 und in Folge die Pisten 7, 7a und 9 in den Wintersportbetrieb.",
+        "source_url": "https://www.alpinforum.com/threads/72461/page-10",
         "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "26.11.2026 02:03 Uhr",
+            "headline": "Sölden: Top-Bedingungen und exzellente Gletscherschnee-Lage",
+            "summary": "Die Pisten am Rettenbach- und Tiefenbachferner präsentieren sich bei sonnigem bis windigem Wetter in hervorragendem Zustand für Skifahrer.",
+            "source_url": "https://alpinfans.com/viewtopic.php?t=3985&start=150",
+            "image_url": "https://media.alpinfans.com/live/236/20261125-131008-5b966479_l.jpg"
+          },
           {
             "recency": "weekly",
             "timestamp": "24.11.2026 02:03 Uhr",
@@ -721,25 +746,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.5842617,
-          46.5280433
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "23.11.2026 02:04 Uhr",
-        "name": "Sulden am Ortler / Solda all'Ortles",
-        "headline": "Sulden am Ortler: Kanzelbereich öffnet bei ruhigem Wetter und Neuschnee",
-        "summary": "In Sulden präsentiert sich die Naturschneelage mit rund 25 bis 30 cm noch überschaubar und im Bereich Madritsch stark verblasen. Der Kanzel-Sektor bietet jedoch windgeschützte Abfahrten mit frischer Neuschneeauflage.",
-        "source_url": "https://www.alpinforum.com/threads/72781/",
-        "image_url": "https://www.alpinforum.com/attachments/img_1060-webp.339491/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           6.907594,
           45.4697293
         ]
@@ -764,7 +770,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "30.11.2026 02:03 Uhr",
         "name": "Les Trois Vallées",
         "headline": "Les Trois Vallées: Ausgezeichnete Verhältnisse in Orelle",
@@ -789,6 +795,25 @@
         "headline": "Ergiebiger Neuschnee erweitert Angebot auf der Turracher Höhe",
         "summary": "Nach bis zu 40 Zentimetern Neuschnee öffnen auf der Turracher Höhe zusätzlich die Kornockbahn, die Schafalmbahn und der Engländerlift.",
         "source_url": "https://www.alpinforum.com/threads/72746/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.054939392135699,
+          46.30370202011029
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "01.12.2026 02:03 Uhr",
+        "name": "Villars/Gryon/Les Diablerets",
+        "headline": "Sonnenschein und griffige Pisten auf Glacier 3000",
+        "summary": "Auf Glacier 3000 präsentieren sich die Schlepplifte und die Red-Run-Abfahrt bis zur Mittelstation in sehr gutem und griffigem Zustand.",
+        "source_url": "https://alpinfans.com/viewtopic.php?t=3957",
+        "image_url": "https://alpinfans.com/download/file.php?id=127138&mode=view"
       }
     },
     {

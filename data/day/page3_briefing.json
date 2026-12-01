@@ -1,44 +1,49 @@
 {
-  "generated_at": "2026-11-30T01:03:00Z",
+  "generated_at": "2026-12-01T01:03:00Z",
   "reports": [
     {
-      "headline": "Einsame Skitour aus eigener Kraft: Sonnenaufstieg zur La Palette im Diablerets-Gebiet",
-      "summary": "Eine eindrucksvolle Frühwinter-Skitour führte vom Col du Pillon über den verschneiten Lac Retaud durch das stillgelegte Skigebiet Isenau hinauf zum Gipfel der La Palette. Belohnt mit traumhaften Ausblicken in die Waadtländer Alpen und einer traumhaften Pulverschnee-Abfahrt Richtung Arnesee verkörpert diese Tour pure Entdeckerfreude abseits des Trubels.",
-      "source_url": "https://alpinfans.com/viewtopic.php?t=4211",
+      "headline": "Entdeckungsreise in die Seealpen: Nostalgie und Pistengenuss am Monte Alpet",
+      "summary": "Eine Fahrt durch die steilen Kurven des Piemonts führt zum italienischen Geheimtipp Monte Alpet. Zwischen nostalgischen Leitner-Sesselliften, klassischen Graffer-Schleppern und verträumten Laubwäldern eröffnet sich ein herrlich entspanntes Skigebiet. Bei frischem Schnee und freier Sicht genießen Wintersportler leere, griffige Pisten und ein imposantes Panorama bis zum Monte Moro.",
+      "source_url": "https://alpinfans.com/viewtopic.php?t=4062",
       "image_urls": [
-        "https://alpinfans.com/download/file.php?id=127068&mode=view",
-        "https://alpinfans.com/download/file.php?id=127069&mode=view",
-        "https://alpinfans.com/download/file.php?id=127071&mode=view",
-        "https://alpinfans.com/download/file.php?id=127074&mode=view",
-        "https://alpinfans.com/download/file.php?id=127077&mode=view",
-        "https://alpinfans.com/download/file.php?id=127078&mode=view"
+        "https://media.alpinfans.com/studio/101/20261130-225622-f081a7cd_l.jpg",
+        "https://media.alpinfans.com/studio/101/20261130-220437-eac1fe65_l.jpg",
+        "https://media.alpinfans.com/studio/101/20261130-221912-a20b98b6_l.jpg",
+        "https://media.alpinfans.com/studio/101/20261130-222400-333cfe32_l.jpg",
+        "https://media.alpinfans.com/studio/101/20261130-222625-50ccd0ae_l.jpg",
+        "https://media.alpinfans.com/studio/101/20261130-225703-f5cd3d16_l.jpg"
       ]
     }
   ],
   "tips": [
     {
-      "headline": "Pistentouren-Verbot am Katschberg beachten",
-      "summary": "Skitourengeher auf dem Katschberg sollten die örtlichen Regelungen berücksichtigen: Das Aufsteigen auf den präparierten Pisten der Bergbahnen wurde offiziell untersagt.",
-      "source_url": "https://www.alpinforum.com/threads/1830/page-29"
+      "headline": "Smarte Parktarif-Staffelung in Serfaus-Fiss-Ladis nutzen",
+      "summary": "In Serfaus-Fiss-Ladis bleiben die ersten zwei Parkstunden kostenlos. Für kürzere Skitage lohnt sich die neue 4-Stunden-Staffel für 5 Euro, während in Ischgl die Parkpreise auf 7 Euro im Freien und 10 Euro in der Garage gestiegen sind.",
+      "source_url": "https://www.alpinforum.com/threads/68839/page-16"
     },
     {
-      "headline": "Frühsaison-Rabatte in Vars und Risoul nutzen",
-      "summary": "Wer in den Südtiroler oder französischen Alpen in die Saison startet, kann in Vars und Risoul sparen: Die Skipasspreise wurden eingefroren und bieten in der Vorsaison 15 Prozent Rabatt.",
-      "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=8745&st=11200"
+      "headline": "Tägliche Chance auf Freikarten beim Alpinfans-Adventskalender",
+      "summary": "Vom 1. bis 31. Dezember verlost der Alpinfans-Adventskalender täglich Tagestickets aus 62 Skigebieten in acht Ländern. Ein täglicher Blick ab 6 Uhr morgens bietet Gewinnchancen für die laufende Saison.",
+      "source_url": "https://alpinfans.com/viewtopic.php?t=4349"
+    },
+    {
+      "headline": "Stundenkarten und Ticket-Erweiterungen in Kitzbühel und der SkiWelt",
+      "summary": "Wer flexibel zwischen KitzSki und der SkiWelt wechseln möchte, kann auf Stundenkarten mit Rückgabeoption setzen oder mehrtägige SkiWelt-Tickets für 36 Euro pro Tag auf das Kitzbüheler Skigebiet erweitern.",
+      "source_url": "https://www.alpinforum.com/threads/72632/page-2"
     }
   ],
   "controversial": [
     {
-      "headline": "Nationenwechsel im Ski-Weltcup: Erwartungshaltung an die Fan-Unterstützung",
+      "headline": "Echte Pistenkilometer versus Marketing-Längenangaben der Skigebiete",
       "pro": [
-        "Athleten nutzen den Wechsel zu kleineren Verbänden für eine gezieltere Betreuung und eigenständige Trainingsstrukturen.",
-        "Die sportlichen Wurzeln bleiben auch unter neuer Flagge bestehen und bereichern das internationale Feld."
+        "Messungen über Kartendaten zeigen verlässliche und direkt vergleichbare Pistenlängen.",
+        "Spezifische Standards verhindern irreführende Angaben durch Mehrfachzählung breiter Abfahrten."
       ],
       "contra": [
-        "Sportfans identifizieren sich primär mit den offiziellen Landesfarben und der eigenen Nationalflagge.",
-        "Kritiker erachten Forderungen nach gleicher Fan-Unterstützung wie bei nationalen Aushängeschildern nach einem Verbandswechsel für unangebracht."
+        "Skirouten und Freeride-Varianten gehören für viele Wintersportler fest zum nutzbaren Angebot.",
+        "Breite Carving-Pisten bieten reale Fahrfläche, die durch eine einfache Linienmessung nicht abgebildet wird."
       ],
-      "source_url": "https://www.alpinforum.com/threads/72112/page-16"
+      "source_url": "https://alpinfans.com/viewtopic.php?t=4350"
     }
   ]
 }

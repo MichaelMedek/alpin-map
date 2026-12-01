@@ -65,7 +65,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "30.11.2026 02:03 Uhr",
         "name": "Ski Civetta",
         "headline": "Ski Civetta: Neue 10er-Gondelbahn Pian del Crep in finaler Gestaltung",
@@ -114,33 +114,8 @@
             "headline": "Ausbau des Speicherbeckens Rotwand in Sexten",
             "summary": "Zur Verbesserung der Autonomie bei der technischen Beschneiung wird das Stauziel des Speicherbeckens Rotwand an der Signaue angehoben. Durch eine 1,5 Meter hohe Betonmauer steigt das nutzbare Speichervolumen künftig auf rund 120.940 m³.",
             "source_url": "https://www.alpinforum.com/threads/1756/page-42"
-          },
-          {
-            "recency": "weekly",
-            "timestamp": "23.11.2026 02:04 Uhr",
-            "headline": "3 Zinnen Dolomiten: Innenausbau der neuen 10er-Gondelbahn Helmissimo in Vierschach",
-            "summary": "An der neuen 10er-Kabinenbahn Helmissimo in Vierschach laufen die Arbeiten an der Talstation auf Hochtouren. Neben dem Innenausbau und Tischlerarbeiten am Holzdesign der Station laufen die finalen Vorbereitungen für die behördliche Abnahme.",
-            "source_url": "https://www.funiforum.org/funiforum/node/276705/page7"
           }
         ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          7.4810866,
-          46.025975
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "23.11.2026 02:04 Uhr",
-        "name": "Espace Dent Blanche",
-        "headline": "Espace Dent Blanche: Erste Schritte zu engerer Kooperation im Val d'Hérens",
-        "summary": "Die Skigebiete im Val d'Hérens setzen auf verstärkte Synergien. Über eine gemeinsame Kooperationsplattform werden Administration, Materialnutzung, Beschneiungsanlagen und Wartungsarbeiten zwischen den Gesellschaften von Evolène, Arolla und La Forclaz gebündelt.",
-        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=34620&st=180"
       }
     },
     {
@@ -160,24 +135,6 @@
         "summary": "Die Hauptachse am Maschgenkamm und weitere Bahnen wie Prodkamm und Seeben gehen am Wochenende in den Betrieb.",
         "source_url": "https://www.alpinforum.com/threads/72787/",
         "image_url": "https://www.alpinforum.com/proxy.php?image=https%3A%2F%2Fwww.flumserberg.ch%2FBilder%2FBahnanlagen%2FGondelbahn%2520BergJet%2F22231%2Fimage-thumb__22231__default_og_image%2FBergJet_Winter.d50b7a3b.jpg&hash=dbc9c2a4b919efce9f361befa6211edd&return_error=1"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          11.0610948,
-          47.4737938
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "23.11.2026 02:04 Uhr",
-        "name": "Garmisch Classic / Zugspitze",
-        "headline": "Garmisch-Classic / Zugspitze: Erneuerung der Zahnradbahn hat Priorität",
-        "summary": "Die Bayerische Zugspitzbahn konzentriert ihre Investitionen auf die Erneuerung des Fuhrparks der Zahnradbahn. Neue Seilbahnen oder eine 3S-Gipfelverbindung am Zugspitzplatt stehen derzeit nicht auf der Agenda der Bergbahnen.",
-        "source_url": "https://www.alpinforum.com/threads/1652/page-163"
       }
     },
     {
@@ -226,12 +183,22 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "26.11.2026 02:03 Uhr",
+        "recency": "breaking",
+        "timestamp": "01.12.2026 02:03 Uhr",
         "name": "Kronplatz / Plan de Corones",
-        "headline": "Kronplatz startet in die Wintersaison mit drei neuen Aufstiegsanlagen",
-        "summary": "Zum Saisonstart gehen gleich drei moderne Aufstiegsanlagen in Betrieb: die erneuerte 10er-Kabinenbahn Kronplatz 1+2, die neue 8er-Kabinenbahn Ruis sowie der 8er-Sessellift Dolomiti.",
-        "source_url": "https://www.alpinforum.com/threads/72710/"
+        "headline": "Neue Trassenführung und Umsteigestation am Kronplatz",
+        "summary": "Am Kronplatz wird die Piste 2A mit neuer Trassenführung angepasst, zudem wurde bei der Gipfelbahn eine Umsteigemöglichkeit an der Mittelstation eingerichtet.",
+        "source_url": "https://alpinfans.com/viewtopic.php?t=3906",
+        "image_url": "https://alpinfans.com/download/file.php?id=127131&mode=view",
+        "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "26.11.2026 02:03 Uhr",
+            "headline": "Kronplatz startet in die Wintersaison mit drei neuen Aufstiegsanlagen",
+            "summary": "Zum Saisonstart gehen gleich drei moderne Aufstiegsanlagen in Betrieb: die erneuerte 10er-Kabinenbahn Kronplatz 1+2, die neue 8er-Kabinenbahn Ruis sowie der 8er-Sessellift Dolomiti.",
+            "source_url": "https://www.alpinforum.com/threads/72710/"
+          }
+        ]
       }
     },
     {
@@ -244,7 +211,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "30.11.2026 02:03 Uhr",
         "name": "La Rosière / La Thuile",
         "headline": "La Thuile: Technische Details zur neuen 10er-Gondelbahn Vedette",
@@ -377,6 +344,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.7049123,
+          45.5042986
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "01.12.2026 02:03 Uhr",
+        "name": "Paradiski / La Plagne",
+        "headline": "Öffentliche Untersuchung zum Ersatz der Gondelbahn Champagny",
+        "summary": "In La Plagne (Paradiski) wurde die offizielle öffentliche Untersuchung für das geplante Erneuerungsprojekt der Télécabine de Champagny gestartet.",
+        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=2982&st=520"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.2881895,
           47.0097538
         ]
@@ -400,13 +385,20 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "29.11.2026 13:29 Uhr",
+        "recency": "breaking",
+        "timestamp": "01.12.2026 02:03 Uhr",
         "name": "Ponte di Legno/Tonale/Presena Gletscher/Temù (Pontedilegno-Tonale)",
-        "headline": "Ponte di Legno: Neuer Zeitplan für 10er-Gondelbahn zum Corno d'Aola",
-        "summary": "Der anspruchsvolle Bau der neuen 10er-Kabinenbahn von Ponte di Legno über Valbione zum Corno d'Aola soll trotz aufwendiger Erdarbeiten und logistischer Herausforderungen noch bis Weihnachten oder zum Jahresende abgeschlossen werden. Die Berggastronomie rüstet sich bereits für den anvisierten Winterbetrieb.",
-        "source_url": "https://www.funiforum.org/funiforum/node/293393/page7",
+        "headline": "Neue 10er-Gondelbahn Valbiolo in Pontedilegno-Tonale in Betrieb",
+        "summary": "In Pontedilegno-Tonale hat die neue 10er-Gondelbahn Valbiolo ihren Betrieb aufgenommen und steht den Wintersportlern zur Verfügung.",
+        "source_url": "https://www.alpinforum.com/threads/11916/page-10",
         "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "29.11.2026 13:29 Uhr",
+            "headline": "Ponte di Legno: Neuer Zeitplan für 10er-Gondelbahn zum Corno d'Aola",
+            "summary": "Der anspruchsvolle Bau der neuen 10er-Kabinenbahn von Ponte di Legno über Valbione zum Corno d'Aola soll trotz aufwendiger Erdarbeiten und logistischer Herausforderungen noch bis Weihnachten oder zum Jahresende abgeschlossen werden. Die Berggastronomie rüstet sich bereits für den anvisierten Winterbetrieb.",
+            "source_url": "https://www.funiforum.org/funiforum/node/293393/page7"
+          },
           {
             "recency": "weekly",
             "timestamp": "24.11.2026 02:03 Uhr",
@@ -416,6 +408,42 @@
             "image_url": "https://www.funiforum.org/immagini_forum/26/20261123174441_Valbiolo.jpeg"
           }
         ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.5694854,
+          46.1574674
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "01.12.2026 02:03 Uhr",
+        "name": "Praz de Lys / Sommand",
+        "headline": "Neuer 4er-Sessellift Brésy in Praz de Lys fertiggestellt",
+        "summary": "Die Bauarbeiten am neuen 4er-Sessellift Brésy in Praz de Lys wurden erfolgreich abgeschlossen und die Anlage steht vor der Eröffnung.",
+        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=42281"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.0189339,
+          47.8563733
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "01.12.2026 02:03 Uhr",
+        "name": "Schwarzwald / Feldberg",
+        "headline": "Ausbau der Beschneiung und neuer Skiverleih im Schwarzwald",
+        "summary": "In Waldau wurden rund 500.000 Euro in die Modernisierung der Beschneiungsanlage investiert, während am Skilift Weissenbach ein neuer Skiverleih direkt an der Piste entsteht.",
+        "source_url": "https://alpinfans.com/viewtopic.php?t=2642&start=50"
       }
     },
     {
@@ -510,7 +538,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "30.11.2026 02:03 Uhr",
         "name": "Stubaier Gletscher",
         "headline": "Stubaier Gletscher plant umfassende Modernisierungsschritte",
@@ -574,7 +602,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "30.11.2026 02:03 Uhr",
         "name": "Val di Fiemme / Obereggen",
         "headline": "Obereggen: Kapazitätsausbau durch neue 8er-Sesselbahn",
@@ -592,7 +620,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "30.11.2026 02:03 Uhr",
         "name": "Venet",
         "headline": "Neue Pendelbahn am Venet nimmt Mitte Dezember den Betrieb auf",
@@ -605,31 +633,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.276507,
-          46.1003545
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "23.11.2026 02:04 Uhr",
-        "name": "4 Vallées / Verbier",
-        "headline": "Verbier: Ersatz der 4er-Gondelbahn Le Châble–Verbier durch moderne 10er-Kabinenbahn",
-        "summary": "Im Val de Bagnes steht der Ersatz der Zubringer-Gondelbahn Le Châble–Verbier bevor. Die bestehende 4er-Gondel soll durch eine moderne 10er-Kabinenbahn von Doppelmayr mit Auro-System und Fatzer-Performa-Seil ersetzt werden, um den Reisekomfort und die Betriebsablauf-Effizienz deutlich zu steigern.",
-        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=1274&st=1460",
-        "image_url": "https://www.remontees-mecaniques.net/galerie/pictures/47d3bc5f-50c2-44fb-b3a0-ef6578cd3255/4_1200.png"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           11.8641909,
           47.1671149
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "30.11.2026 02:03 Uhr",
         "name": "Zillertal 3000",
         "headline": "Mayrhofen: Neue Gastronomie-Hütte an der Möslbahn",
