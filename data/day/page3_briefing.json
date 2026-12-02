@@ -1,49 +1,73 @@
 {
-  "generated_at": "2026-12-01T01:03:00Z",
+  "generated_at": "2026-12-02T01:03:00Z",
   "reports": [
     {
-      "headline": "Entdeckungsreise in die Seealpen: Nostalgie und Pistengenuss am Monte Alpet",
-      "summary": "Eine Fahrt durch die steilen Kurven des Piemonts führt zum italienischen Geheimtipp Monte Alpet. Zwischen nostalgischen Leitner-Sesselliften, klassischen Graffer-Schleppern und verträumten Laubwäldern eröffnet sich ein herrlich entspanntes Skigebiet. Bei frischem Schnee und freier Sicht genießen Wintersportler leere, griffige Pisten und ein imposantes Panorama bis zum Monte Moro.",
-      "source_url": "https://alpinfans.com/viewtopic.php?t=4062",
+      "headline": "Sommerliche Rundtour um den Widderstein im Kleinwalsertal",
+      "summary": "Eine eindrucksvolle Spätsommertour führt von Baad im Kleinwalsertal durch die Bärgunt-Schlucht hinauf zur Widdersteinhütte. Auf schmalen, teils drahtseilgesicherten Pfaden umrundet man das mächtige Felsmassiv des Widdersteins mit imposanten Ausblicken auf den Ifen und das Walmendingerhorn, bevor der Abstieg über die idyllische hintere Gemstelalpe erfolgt.",
+      "source_url": "https://www.alpinforum.com/threads/72857/",
       "image_urls": [
-        "https://media.alpinfans.com/studio/101/20261130-225622-f081a7cd_l.jpg",
-        "https://media.alpinfans.com/studio/101/20261130-220437-eac1fe65_l.jpg",
-        "https://media.alpinfans.com/studio/101/20261130-221912-a20b98b6_l.jpg",
-        "https://media.alpinfans.com/studio/101/20261130-222400-333cfe32_l.jpg",
-        "https://media.alpinfans.com/studio/101/20261130-222625-50ccd0ae_l.jpg",
-        "https://media.alpinfans.com/studio/101/20261130-225703-f5cd3d16_l.jpg"
+        "https://www.alpinforum.com/attachments/20260819_091957-webp.340675/",
+        "https://www.alpinforum.com/attachments/20260819_112753-webp.340683/",
+        "https://www.alpinforum.com/attachments/20260819_115356-webp.340684/",
+        "https://www.alpinforum.com/attachments/20260819_121041-webp.340685/",
+        "https://www.alpinforum.com/attachments/20260819_131353-webp.340686/",
+        "https://www.alpinforum.com/attachments/20260819_134516-webp.340688/"
       ]
     }
   ],
   "tips": [
     {
-      "headline": "Smarte Parktarif-Staffelung in Serfaus-Fiss-Ladis nutzen",
-      "summary": "In Serfaus-Fiss-Ladis bleiben die ersten zwei Parkstunden kostenlos. Für kürzere Skitage lohnt sich die neue 4-Stunden-Staffel für 5 Euro, während in Ischgl die Parkpreise auf 7 Euro im Freien und 10 Euro in der Garage gestiegen sind.",
-      "source_url": "https://www.alpinforum.com/threads/68839/page-16"
+      "headline": "Kostenlose Skitickets für Kinder und Jugendliche in der SkiWelt",
+      "summary": "Am Eröffnungswochenende fahren Kinder und Jugendliche bis Jahrgang 2008 in der SkiWelt Wilder Kaiser-Brixental gratis. In Kombination mit Spar-Modellen wie dem Club-Beitritt wird der Skitag für Familien besonders preiswert.",
+      "source_url": "https://www.alpinforum.com/threads/72688/page-2"
     },
     {
-      "headline": "Tägliche Chance auf Freikarten beim Alpinfans-Adventskalender",
-      "summary": "Vom 1. bis 31. Dezember verlost der Alpinfans-Adventskalender täglich Tagestickets aus 62 Skigebieten in acht Ländern. Ein täglicher Blick ab 6 Uhr morgens bietet Gewinnchancen für die laufende Saison.",
-      "source_url": "https://alpinfans.com/viewtopic.php?t=4349"
+      "headline": "Stressfreie Heimfahrt in Orelle durch kulante Liftbetriebszeiten",
+      "summary": "Bei starkem Andrang am Nachmittag lässt die Bergbahn Orelle den Sessellift Peyron über die offizielle Schließzeit hinaus laufen. So lassen sich Wartezeiten an der Zubringergondel entspannt auf der Sonnenseite auf Skiern überbrücken.",
+      "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=12978&st=2500"
     },
     {
-      "headline": "Stundenkarten und Ticket-Erweiterungen in Kitzbühel und der SkiWelt",
-      "summary": "Wer flexibel zwischen KitzSki und der SkiWelt wechseln möchte, kann auf Stundenkarten mit Rückgabeoption setzen oder mehrtägige SkiWelt-Tickets für 36 Euro pro Tag auf das Kitzbüheler Skigebiet erweitern.",
-      "source_url": "https://www.alpinforum.com/threads/72632/page-2"
+      "headline": "Stark vergünstigtes Vorsaisonticket am Großen Arber nutzen",
+      "summary": "Vom 4. bis 18. Dezember bietet der Große Arber das Vorsaisonticket für 30 Euro (Kinder 15 Euro) an. Zudem gibt es unter der Woche täglich Nachmittags- und Flutlichtskifahren von 15 bis 21 Uhr.",
+      "source_url": "https://www.alpinforum.com/threads/72798/"
     }
   ],
   "controversial": [
     {
-      "headline": "Echte Pistenkilometer versus Marketing-Längenangaben der Skigebiete",
+      "headline": "Kurzfristige Verschiebung von Saisonstarts trotz Schneefallwerbung",
       "pro": [
-        "Messungen über Kartendaten zeigen verlässliche und direkt vergleichbare Pistenlängen.",
-        "Spezifische Standards verhindern irreführende Angaben durch Mehrfachzählung breiter Abfahrten."
+        "Schutz der Schneedecke und Vermeidung von Materialschäden bei zu dünner Unterlage",
+        "Einsparung hoher Betriebskosten bei geringer Nachfrage vor den Hauptferien"
       ],
       "contra": [
-        "Skirouten und Freeride-Varianten gehören für viele Wintersportler fest zum nutzbaren Angebot.",
-        "Breite Carving-Pisten bieten reale Fahrfläche, die durch eine einfache Linienmessung nicht abgebildet wird."
+        "Frust bei Urlaubern mit bereits gebuchten Unterkünften und festgelegter Anreise",
+        "Glaubwürdigkeitsverlust, wenn zuvor intensiv mit aktuellen Neuschneebildern geworben wurde"
       ],
-      "source_url": "https://alpinfans.com/viewtopic.php?t=4350"
+      "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=32847&st=20"
+    },
+    {
+      "headline": "Dezentrales Konzept für Olympische Winterspiele 2038 in der Schweiz",
+      "pro": [
+        "Vermeidung teurer Bauruinen durch konsequente Nutzung bestehender Sportstätten",
+        "Finanzielle Risikoabsicherung durch private Defizitgarantien entlastet die öffentliche Hand"
+      ],
+      "contra": [
+        "Fehlen einer zentralen Host-City schwächt das olympische Gemeinschaftsgefühl",
+        "Erhöhter Logistik- und Reiseaufwand für Athleten, Teams und Zuschauer zwischen weit entfernten Austragungsorten"
+      ],
+      "source_url": "https://www.alpinforum.com/threads/71759/"
+    },
+    {
+      "headline": "Sinnhaftigkeit intensiver Beschneiung in Mittelgebirgen",
+      "pro": [
+        "Sicherung der wirtschaftlichen Existenz regionaler Skigebiete in Kältefenstern",
+        "Erhalt eines erreichbaren Wintersportangebots für Familien und Tagesgäste aus dem Umland"
+      ],
+      "contra": [
+        "Häufige Wärmeeinbrüche und Regen waschen den erzeugten Kunstschnee schnell wieder weg",
+        "Hoher Wasser- und Energieverbrauch steht in zunehmendem Widerspruch zu steigenden Durchschnittstemperaturen"
+      ],
+      "source_url": "https://www.alpinforum.com/threads/38962/page-6"
     }
   ]
 }
