@@ -78,24 +78,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.963894,
-          45.792664
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "25.11.2026 02:03 Uhr",
-        "name": "Courmayeur – Chécrouit/Val Veny",
-        "headline": "Neue 10er-Gondelbahnen Plan Chécrouit vor der Eröffnung",
-        "summary": "In Courmayeur biegen die Arbeiten an den zwei neuen 10er-Kabinenbahnen Plan Chécrouit–Colle Chécrouit und Plan Chécrouit–Maison Vieille auf die Zielgerade ein, um rechtzeitig zur Wintersaison den Betrieb aufzunehmen.",
-        "source_url": "https://www.funiforum.org/funiforum/node/312727/page4"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           12.356835,
           46.697662
         ]
@@ -106,16 +88,7 @@
         "name": "3 Zinnen Dolomiten – Helm/Stiergarten/Rotwand/Kreuzbergpass",
         "headline": "Rückzug der Ausbaupläne für Skiverbindung Sillian–Sexten",
         "summary": "Die Hochgruben Seilbahnen GmbH hat ihren UVP-Antrag für den grenzüberschreitenden Zusammenschluss von Sillian und Sexten offiziell zurückgezogen. Grund sind explodierende Kosten und ungelöste Verhandlungen mit privaten Grundeigentümern auf österreichischer Seite, obschon in Südtirol bereits eine Genehmigung vorlag. Die Betreibergesellschaft bleibt bestehen und prüft künftig adaptierte Alternativen.",
-        "source_url": "https://www.alpinforum.com/threads/1756/page-43",
-        "older_news": [
-          {
-            "recency": "weekly",
-            "timestamp": "25.11.2026 02:03 Uhr",
-            "headline": "Ausbau des Speicherbeckens Rotwand in Sexten",
-            "summary": "Zur Verbesserung der Autonomie bei der technischen Beschneiung wird das Stauziel des Speicherbeckens Rotwand an der Signaue angehoben. Durch eine 1,5 Meter hohe Betonmauer steigt das nutzbare Speichervolumen künftig auf rund 120.940 m³.",
-            "source_url": "https://www.alpinforum.com/threads/1756/page-42"
-          }
-        ]
+        "source_url": "https://www.alpinforum.com/threads/1756/page-43"
       }
     },
     {
@@ -128,7 +101,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "02.12.2026 02:03 Uhr",
         "name": "Elm",
         "headline": "120 Schneekanonen in Elm für Beschneiung einsatzbereit",
@@ -160,6 +133,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          13.9143318,
+          46.69476
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "03.12.2026 02:03 Uhr",
+        "name": "Gerlitzen",
+        "headline": "Gerlitzen: Neue 10er-Kanzelbahn 2 im Winterbetrieb bewährt",
+        "summary": "Die neue Kanzelbahn 2 überzeugt als komfortable Wiederholungsbahn und sorgt für eine deutliche Komfortsteigerung im Skigebiet.",
+        "source_url": "https://www.alpinforum.com/threads/3461/page-22",
+        "image_url": "https://www.alpinforum.com/proxy.php?image=https%3A%2F%2Fimagizer.imageshack.com%2Fimg922%2F121%2FOLFIgk.jpg&hash=053d386ebe0119d0342b7e1d98cd7256"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6656657,
+          46.8339065
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "03.12.2026 02:03 Uhr",
+        "name": "Gitschberg Jochtal",
+        "headline": "Gitschberg Jochtal: Neue Sechsersesselbahn Gitsch halbiert Fahrzeit",
+        "summary": "In Rio Pusteria geht die neue 6er-Sesselbahn Gitsch an den Start, welche die Fahrzeit zum Gipfel im Vergleich zur Altanlage halbiert.",
+        "source_url": "https://www.alpinforum.com/threads/196/page-17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           11.6483076,
           46.5760331
         ]
@@ -178,17 +188,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.9613132,
-          46.5852463
+          13.9982088,
+          47.8016337
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "25.11.2026 02:03 Uhr",
-        "name": "Jungfrau Region",
-        "headline": "Jungfraubahn Holding AG plant Übernahme der Schilthornbahn AG",
-        "summary": "Die Jungfraubahn Holding AG unterbreitet ein öffentliches Kaufangebot für alle Aktien der Schilthornbahn AG. Nach den erheblichen Kostensteigerungen beim Großprojekt Schilthorn 20XX soll die Übernahme die finanzielle Zukunft sichern und die internationale Wettbewerbsfähigkeit der Jungfrau Region stärken.",
-        "source_url": "https://www.alpinforum.com/threads/10864/page-22"
+        "recency": "breaking",
+        "timestamp": "03.12.2026 02:03 Uhr",
+        "name": "Kasberg / Grünau",
+        "headline": "Kasberg: Neue Eigentümer planen Ausbau der Beschneiungs-Infrastruktur",
+        "summary": "Nach der Übernahme durch die OÖ Seilbahnholding werden am Kasberg Investitionen in die Beschneiung und neue Verbindungskonzepte diskutiert.",
+        "source_url": "https://alpinfans.com/viewtopic.php?t=1054"
       }
     },
     {
@@ -247,7 +257,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "02.12.2026 02:03 Uhr",
         "name": "Le Grand Domaine",
         "headline": "Montagearbeiten am Seil der neuen 10er-Gondelbahn Combelouvière im Le Grand Domaine",
@@ -302,23 +312,13 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "02.12.2026 02:03 Uhr",
         "name": "Montgenèvre / Via Lattea",
         "headline": "Verzögerung bei der Sesselbahn Colletto Verde und Beschneiungsausbau in Claviere",
         "summary": "Die Fertigstellung der versetzten 4er-Sesselbahn Colletto Verde in Claviere verzögert sich weiter. Während die Arbeiten am Lift ruhen, wurden im vergangenen Sommer umfangreiche Erneuerungen an der Beschneiungsanlage der Piste La Coche–Claviere umgesetzt.",
         "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=41824&st=100",
-        "image_url": "https://www.remontees-mecaniques.net/galerie/pictures/3477e7ef-a6cf-4d47-a9b9-862401321380/10_1200.jpg",
-        "older_news": [
-          {
-            "recency": "weekly",
-            "timestamp": "25.11.2026 02:03 Uhr",
-            "headline": "Fortschritte beim Bau der Sesselbahn Colletto Verde in Claviere",
-            "summary": "Die Talstation der neuen kuppelbaren 4er-Sesselbahn Gimont-Col Saurel / Colletto Verde wurde erfolgreich montiert. Das Seil und die Sessel stehen noch aus, sodass mit einer behördlichen Abnahme bis spätestens Ende Januar gerechnet wird.",
-            "source_url": "https://www.funiforum.org/funiforum/node/259940/page35",
-            "image_url": "https://www.funiforum.org/immagini_forum/26/20261124140805_WhatsAppImage20261124at14.06.27.jpeg"
-          }
-        ]
+        "image_url": "https://www.remontees-mecaniques.net/galerie/pictures/3477e7ef-a6cf-4d47-a9b9-862401321380/10_1200.jpg"
       }
     },
     {
@@ -520,7 +520,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "02.12.2026 02:03 Uhr",
         "name": "SkiWelt Wilder Kaiser-Brixental",
         "headline": "SkiWelt bereitet Großauftakt vor und diskutiert Salven-Erweiterung",
@@ -553,6 +553,24 @@
         "headline": "Snow Space Salzburg: Baubeginn für Ersatz des Achterjets in Flachau",
         "summary": "In Flachau sind unbemerkt die Bauarbeiten für die neue Ersatzanlage des traditionsreichen Achterjets angelaufen. Unterhalb der Bergstation wurden bereits die ersten beiden Stützenfundamente betoniert, wobei der Trassenverlauf beibehalten wird. Zudem entstand am Grafenberg neben der neuen Gondelbahn ein zusätzlicher, verlängerter Schlepplift inklusive Skimovie-Strecke.",
         "source_url": "https://alpinfans.com/viewtopic.php?t=1359"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4283177,
+          47.4846642
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "03.12.2026 02:03 Uhr",
+        "name": "St. Johann in Tirol / Harschbichl",
+        "headline": "St. Johann in Tirol: Neue 10er-Gondelbahn Jodlalmbahn geht in Betrieb",
+        "summary": "Ab dem 6. Dezember nimmt die brandneue 10er-Gondelbahn Jodlalmbahn in St. Johann in Tirol den durchgehenden Betrieb auf und ersetzt die alte Infrastruktur.",
+        "source_url": "https://alpinfans.com/viewtopic.php?t=3996"
       }
     },
     {

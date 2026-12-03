@@ -62,17 +62,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.7529301,
-          47.1166893
+          13.7983599,
+          46.8144214
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "25.11.2026 02:03 Uhr",
-        "name": "Brandnertal",
-        "headline": "Saisonauftakt im Brandnertal vorübergehend abgesagt",
-        "summary": "Wegen milder Temperaturen unterhalb von 1500 Metern und zu weniger Beschneiungsstunden musste das geplante Eröffnungswochenende im Brandnertal verschoben werden. Die Kälteperiode soll nun intensiv zur Vorbereitung genutzt werden.",
-        "source_url": "https://www.alpinforum.com/threads/72754/"
+        "recency": "breaking",
+        "timestamp": "03.12.2026 02:03 Uhr",
+        "name": "Bad Kleinkirchheim",
+        "headline": "Bad Kleinkirchheim: Start in die Skisaison mit Hauptanlagen",
+        "summary": "Ab 4. Dezember starten unter anderem die Wiesernock- und Brunnachbahn sowie die Seen- und Schartenabfahrt in den Betrieb.",
+        "source_url": "https://www.alpinforum.com/threads/72822/"
       }
     },
     {
@@ -135,6 +135,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          12.9547281,
+          50.4291364
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "03.12.2026 02:03 Uhr",
+        "name": "Erzgebirge / Fichtelberg",
+        "headline": "Erzgebirge: Gelungener Auftakt und schrittweise Ausweitung des Liftangebots",
+        "summary": "Sehr gute Bedingungen in Eibenstock und bevorstehende Öffnungen in weiteren Teilgebieten erfreuen Wintersportler im Erzgebirge.",
+        "source_url": "https://www.alpinforum.com/threads/72645/page-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.4810866,
           46.025975
         ]
@@ -154,24 +172,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.2171807,
-          46.849618
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "25.11.2026 02:03 Uhr",
-        "name": "Flims–Laax–Falera",
-        "headline": "Neuschneeschub sichert Saisonstart in Flims-Laax-Falera",
-        "summary": "Ein lokal begrenzter Schneefall bescherte dem Gebiet bis zu 82 cm Neuschnee auf La Fuorcla. Dank der Naturschneeauflage startet Laax ohne umfangreiche Beschneiung in ein vielversprechendes Wochenende.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3901&start=75"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           9.2765899,
           47.0828502
         ]
@@ -184,24 +184,6 @@
         "summary": "Der Flumserberg startet mit beachtlichen Naturschneemengen in die neue Wintersaison, wobei die Pisten am ersten Tag noch leicht wellig zu befahren waren.",
         "source_url": "https://alpinfans.com/viewtopic.php?t=3961",
         "image_url": "https://alpinfans.com/download/file.php?id=126785&mode=view"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          13.0860201,
-          47.1369485
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "25.11.2026 02:03 Uhr",
-        "name": "Gasteinertal",
-        "headline": "Saisonauftakt im Gasteinertal mit Teilbetrieb auf der Schlossalm",
-        "summary": "Skigastein startet am Freitag in die Wintersaison. Auf der Schlossalm öffnet die blaue Abfahrt H3 bis zur Mittelstation, während der Stubnerkogel zunächst den Fußgängern vorbehalten bleibt.",
-        "source_url": "https://www.alpinforum.com/threads/72672/"
       }
     },
     {
@@ -327,7 +309,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "02.12.2026 02:03 Uhr",
         "name": "Kitzbühel / Kirchberg",
         "headline": "Erweiterung des Pistenangebots in Kitzbühel am Wochenende",
@@ -341,17 +323,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.4741614,
-          46.9391136
+          12.756534,
+          47.27388
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "25.11.2026 02:03 Uhr",
-        "name": "Klewenalp–Stockhütte",
-        "headline": "Klewenalp startet mit Wochenend-Teilbetrieb",
-        "summary": "Nach erfolgreicher Grundpräparierung der frischen Schneefälle nimmt die Klewenalp am Wochenende den Skibetrieb an den Anlagen Klewenboden, Ergglen und Ängi auf.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3904"
+        "recency": "breaking",
+        "timestamp": "03.12.2026 02:03 Uhr",
+        "name": "Kitzsteinhorn/Maiskogel – Kaprun",
+        "headline": "Kitzsteinhorn: Traumhafter Skitag bei wolkenlosem Himmel",
+        "summary": "Perfekt präparierte Gletscherpisten und der Einsatz der neuen Langwiedbahn überzeugen am Kapruner Hausberg.",
+        "source_url": "https://www.alpinforum.com/threads/72419/page-6",
+        "image_url": "https://www.alpinforum.com/attachments/20261202_084828-webp.340805/"
       }
     },
     {
@@ -382,7 +365,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "02.12.2026 02:03 Uhr",
         "name": "Lauchernalp",
         "headline": "Lauchernalp startet am Wochenende mit Vorbetrieb bis Gandegg",
@@ -433,18 +416,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.051586,
-          46.980487
+          8.2695375,
+          46.7741051
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "25.11.2026 02:03 Uhr",
-        "name": "Mölltaler Gletscher",
-        "headline": "Kaiserwetter und freie Fahrt am Mölltaler Gletscher",
-        "summary": "Bei strahlendem Sonnenschein und tiefen Wintertemperaturen präsentiert sich der Mölltaler Gletscher mit sehr guten Pistenverhältnissen an EUB Eissee, Panoramabahn und Alteckbahn bei minimalem Andrang.",
-        "source_url": "https://www.alpinforum.com/threads/72790/",
-        "image_url": "https://www.alpinforum.com/attachments/image-webp.339639/"
+        "recency": "breaking",
+        "timestamp": "03.12.2026 02:03 Uhr",
+        "name": "Melchsee-Frutt",
+        "headline": "Melchsee-Frutt: Umfangreiches Pistenangebot zum Vorsaison-Auftakt",
+        "summary": "Zum Start am Wochenende öffnen nahezu sämtliche Sesselbahnen und Hauptpisten auf Melchsee-Frutt.",
+        "source_url": "https://alpinfans.com/viewtopic.php?t=3954"
       }
     },
     {
@@ -475,13 +457,13 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "25.11.2026 02:03 Uhr",
+        "recency": "breaking",
+        "timestamp": "03.12.2026 02:03 Uhr",
         "name": "Oberengadin / St. Moritz",
-        "headline": "Umfangreiches Pistenangebot zum Start auf Corviglia",
-        "summary": "St. Moritz startet auf der Corviglia mit einem großen Anlagenangebot von Signal bis Marguns in die Saison. Auf dem Corvatsch überzeugen die geöffneten Pisten bereits mit solider, steinfreier Unterlage.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3903",
-        "image_url": "https://alpinfans.com/download/file.php?id=126706&mode=view"
+        "headline": "Oberengadin: Traumhafte Pistenverhältnisse auf Corviglia und Corvatsch",
+        "summary": "Hervorragend präparierte Hänge und bereits geöffnete Talabfahrten sorgen in St. Moritz für beste Bedingungen.",
+        "source_url": "https://alpinfans.com/viewtopic.php?t=3903&start=25",
+        "image_url": "https://alpinfans.com/download/file.php?id=127193&mode=view"
       }
     },
     {
@@ -494,7 +476,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "02.12.2026 02:03 Uhr",
         "name": "Obersaxen / Mundaun / Val Lumnezia",
         "headline": "Wochenend-Auftakt in Obersaxen Mundaun fixiert",
@@ -512,7 +494,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "02.12.2026 02:03 Uhr",
         "name": "Obertauern",
         "headline": "Wechselhafte Pistenverhältnisse zum Auftakt in Obertauern",
@@ -568,7 +550,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "02.12.2026 02:03 Uhr",
         "name": "Saalbach Hinterglemm Leogang Fieberbrunn",
         "headline": "Erstklassige Bedingungen und offene Talabfahrt Schönleiten im Skicircus",
@@ -616,13 +598,23 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "29.11.2026 13:29 Uhr",
+        "recency": "breaking",
+        "timestamp": "03.12.2026 02:03 Uhr",
         "name": "Schladming 4 Berge",
-        "headline": "Schladming: Gelungener Frühstart auf Reiteralm und Planai",
-        "summary": "Bei wolkenlosem Himmel und klirrender Kälte starteten Reiteralm und Planai in die Saison. Während die Pisten auf der Reiteralm stellenweise noch unruhig und knollig waren, präsentierte sich die Planai mit griffigem Maschinenschnee bereits in exzellentem Zustand ohne jegliche Wartezeiten.",
-        "source_url": "https://www.alpinforum.com/threads/72491/page-2",
-        "image_url": "https://www.alpinforum.com/attachments/20261128_084625-webp.340178/"
+        "headline": "Schladming 4-Berge: Durchgehende Skiverbindung startet am Wochenende",
+        "summary": "Auf Planai, Hauser Kaibling und Reiteralm herrscht bereits hervorragender Betrieb mit geöffneten Talabfahrten.",
+        "source_url": "https://alpinfans.com/viewtopic.php?t=4030",
+        "image_url": "https://media.alpinfans.com/live/67/20261202-161100-7dfd680e_l.jpg",
+        "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "29.11.2026 13:29 Uhr",
+            "headline": "Schladming: Gelungener Frühstart auf Reiteralm und Planai",
+            "summary": "Bei wolkenlosem Himmel und klirrender Kälte starteten Reiteralm und Planai in die Saison. Während die Pisten auf der Reiteralm stellenweise noch unruhig und knollig waren, präsentierte sich die Planai mit griffigem Maschinenschnee bereits in exzellentem Zustand ohne jegliche Wartezeiten.",
+            "source_url": "https://www.alpinforum.com/threads/72491/page-2",
+            "image_url": "https://www.alpinforum.com/attachments/20261128_084625-webp.340178/"
+          }
+        ]
       }
     },
     {
@@ -635,21 +627,12 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "02.12.2026 02:03 Uhr",
         "name": "Schwarzwald / Feldberg",
         "headline": "Schneemangel bremst Saisonstart im Schwarzwald",
         "summary": "Am Feldberg verhindert das ausbleibende Winterwetter mit milden Temperaturen eine flächendeckende Pistenpräparierung. Maschinenschnee konnte bisher nur in sehr geringem Umfang am Resilift erzeugt werden.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3890&start=25",
-        "older_news": [
-          {
-            "recency": "weekly",
-            "timestamp": "25.11.2026 02:03 Uhr",
-            "headline": "Saisonstart am Feldberg wegen Schneemangel fraglich",
-            "summary": "Bei nur knapp 10 bis 15 cm Naturschnee und begrenzten Wasserreserven für die technische Beschneiung verzögert sich der geplante Pistenstart am Seebuck im Südschwarzwald.",
-            "source_url": "https://www.alpinforum.com/threads/72701/page-4"
-          }
-        ]
+        "source_url": "https://alpinfans.com/viewtopic.php?t=3890&start=25"
       }
     },
     {
@@ -727,7 +710,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "02.12.2026 02:03 Uhr",
         "name": "Stubaital: Schlick / Serles / Elfer",
         "headline": "Eingeschränkter Auftakt in der Schlick 2000 mit vereinzelten Steinen",
@@ -815,6 +798,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.276507,
+          46.1003545
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "03.12.2026 02:03 Uhr",
+        "name": "4 Vallées / Verbier",
+        "headline": "Verbier / 4 Vallées: Exzellente Bedingungen im Sektor Lac de Vaux",
+        "summary": "Griffiger Schnee, wenig Andrang und bestens fahrbare Pisten bieten auf Attelas und Lac de Vaux tollen Pistenspaß.",
+        "source_url": "https://alpinfans.com/viewtopic.php?t=3918",
+        "image_url": "https://media.alpinfans.com/live/76/20261202-113907-ca15fb77_l.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.054939392135699,
           46.30370202011029
         ]
@@ -844,17 +846,7 @@
         "name": "Matterhorn: Zermatt / Breuil-Cervinia / Valtournenche",
         "headline": "Weitere Talabfahrt in Breuil-Cervinia freigegeben",
         "summary": "In Cervinia wurde das Pistenangebot erweitert: Die rote Talabfahrt unterhalb der 6er-Sesselbahn Cretaz ist nun offiziell befahrbar.",
-        "source_url": "https://www.alpinforum.com/threads/72469/page-3",
-        "older_news": [
-          {
-            "recency": "weekly",
-            "timestamp": "25.11.2026 02:03 Uhr",
-            "headline": "Cervinia öffnet die Ventina-Talabfahrt",
-            "summary": "Dank kräftiger Schneefälle öffnet Breuil-Cervinia die legendäre Ventina-Talabfahrt sowie den Sektor Valtournenche mit den Anlagen Motta, Bec Carré und Du Col für den Skibetrieb.",
-            "source_url": "https://alpinfans.com/viewtopic.php?t=3908&start=150",
-            "image_url": "https://alpinfans.com/download/file.php?id=126708&mode=view"
-          }
-        ]
+        "source_url": "https://www.alpinforum.com/threads/72469/page-3"
       }
     },
     {
@@ -885,7 +877,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "02.12.2026 02:03 Uhr",
         "name": "Zillertal Arena – Zell am Ziller/Gerlos/Königsleiten/Hochkrimml",
         "headline": "Zillertal Arena gibt zusammenhängendes Startangebot bekannt",
