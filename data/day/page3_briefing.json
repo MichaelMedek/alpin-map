@@ -1,44 +1,73 @@
 {
-  "generated_at": "2026-12-03T01:03:00Z",
+  "generated_at": "2026-12-05T01:03:00Z",
   "reports": [
     {
-      "headline": "Sonniger Saisonauftakt an der Rosshütte Seefeld: Skigenuss vor eindrucksvoller Bergkulisse",
-      "summary": "Ein stimmungsvoller Vorsaisontag an der Rosshütte oberhalb von Seefeld: Bei strahlendem Sonnenschein und griffigem Schnee bieten die frisch präparierten Hänge sowie leicht aufgefirnte Buckelpisten traumhafte Ausblicke auf das Wettersteingebirge und unberührte Natur im ruhigen Frühwinter.",
-      "source_url": "https://alpinfans.com/viewtopic.php?t=1889&start=175",
+      "headline": "Exotischer Skitag am Dach Portugals: Firn und Felsen in der Serra da Estrela",
+      "summary": "Ein faszinierender Tourenbericht aus dem einzigen Skigebiet Portugals rund um den 1.993 Meter hohen Torre im Sterngebirge: Nach einem mehrtägigen Schneesturm ging es von der Studentenstadt Coimbra hinauf in eine surreale alpine Landschaft. Bei blauem Himmel und sonnigem Wetter surrten urige Kurzbügelschlepplifte und ein Sessellift über einsame, weite Hänge inmitten monumentaler Granitblöcke. Fernab jeglicher Hektik großer Verbundskigebiete bot dieser Tag eine echte skihistorische Entdeckungsreise und außergewöhnliche Panoramen über das iberische Hochland.",
+      "source_url": "https://www.alpinforum.com/threads/72867/",
       "image_urls": [
-        "https://alpinfans.com/download/file.php?id=127211&mode=view",
-        "https://alpinfans.com/download/file.php?id=127213&mode=view",
-        "https://alpinfans.com/download/file.php?id=127215&mode=view",
-        "https://alpinfans.com/download/file.php?id=127216&mode=view",
-        "https://alpinfans.com/download/file.php?id=127217&mode=view",
-        "https://alpinfans.com/download/file.php?id=127219&mode=view"
+        "https://www.alpinforum.com/attachments/whatsapp-image-2026-12-04-at-07-44-39-1-webp.340918/",
+        "https://www.alpinforum.com/attachments/whatsapp-image-2026-12-04-at-07-44-39-6-webp.340905/",
+        "https://www.alpinforum.com/attachments/whatsapp-image-2026-12-04-at-07-44-40-9-webp.340907/",
+        "https://www.alpinforum.com/attachments/whatsapp-image-2026-12-04-at-07-44-41-5-webp.340914/",
+        "https://www.alpinforum.com/attachments/whatsapp-image-2026-12-04-at-07-44-39-webp.340906/",
+        "https://www.alpinforum.com/attachments/whatsapp-image-2026-12-04-at-07-44-39-1-webp.340917/"
       ]
     }
   ],
   "tips": [
     {
-      "headline": "Rabatt-Gutschein durch neues Bonussystem bei Ski à la Carte",
-      "summary": "In dieser Saison winkt beim französischen Skipass-Verbund Ski à la Carte ab einem Jahresumsatz von 400 Euro ein 40-Euro-Gutschein, womit die Jahresgebühr nahezu kompensiert wird.",
-      "source_url": "https://www.alpinforum.com/threads/72676/"
+      "headline": "Kostenloser Pendelbus überbrückt Lücke zwischen Warth und Lech",
+      "summary": "Solange die Skiverbindung über den Auenfeldjet noch nicht geöffnet ist, verkehrt zwischen Warth und Lech ein kostenloser Pendelbus über die noch offene Passstraße. So erreichen Gäste ohne Aufpreis die Pisten in Lech, Zürs und St. Anton.",
+      "source_url": "https://www.alpinforum.com/threads/72460/page-4"
     },
     {
-      "headline": "Kostenfreie ÖV-Anreise im Engadin mit dem Ikon Pass",
-      "summary": "Inhaber des Ikon Pass können im Engadin die Bus- und Zugverbindungen an validierten Skitagen nutzen, um staufrei zwischen den Teilgebieten zu wechseln.",
-      "source_url": "https://alpinfans.com/viewtopic.php?t=2776&start=100"
+      "headline": "Günstige Mehrtages-Wanderpässe in Serfaus-Fiss-Ladis nutzen",
+      "summary": "Für Winterwanderer und Nicht-Skifahrer bietet Serfaus-Fiss-Ladis ein vergünstigtes 6-Tages-Ticket für rund 137 Euro. Damit lassen sich alle Zubringer-Gondeln flexibel kombinieren, um sonnige Panoramawanderungen wie zur Frommes Alpe oder zwischen Komperdell und Möseralm zu absolvieren.",
+      "source_url": "https://alpinfans.com/viewtopic.php?t=4358"
+    },
+    {
+      "headline": "Kanzelgalerie spart Umweg bei der Anreise zum Reschenpass",
+      "summary": "Nach der Freigabe der neuen Kanzelgalerie auf der Reschenstraße entfällt die Notwendigkeit des früheren Ausweichwegs über Martina. Die direkte Route spart 6,5 Kilometer Wegstrecke, es sei denn, man plant ohnehin einen Abstecher zum zollfreien Einkaufen oder Tanken in Samnaun.",
+      "source_url": "https://www.alpinforum.com/threads/14403/page-124"
     }
   ],
   "controversial": [
     {
-      "headline": "Zunahme von Hubschrauber-Rettungseinsätzen auf den Pisten",
+      "headline": "Beschneiungsdefizit in Großskigebieten: Sparstrategie oder Versäumnis?",
       "pro": [
-        "Kürzere Hilfsfristen und schnelle Versorgung verletzter Skifahrer",
-        "Entlastung des terrestrischen Bodenrettungsdienstes in alpinen Tälern"
+        "Skigebiete in hochalpiner Lage setzen im Frühwinter primär auf Naturschnee, um hohe Energiekosten und verfrühte Maschinenschneeproduktion zu vermeiden.",
+        "Der Verzicht auf massive Wasserentnahmen schont ökologische Ressourcen im Frühwinter."
       ],
       "contra": [
-        "Steigende Kosten und Vorwurf unnötiger Einsätze bei Bagatellverletzungen",
-        "Haftungsdruck auf Notärzte führt zu vorsorglichen Über-Evakuierungen"
+        "Gebiete wie Ischgl oder St. Moritz beweisen, dass vorausschauender Speicherteichbau ein hochklassiges Vollangebot ab Tag eins garantiert.",
+        "Ein spätes Anschalten der Schneeerzeuger führt zu schmalen, unruhigen Pisten und enttäuscht Tages- sowie Saisonpasskunden."
       ],
-      "source_url": "https://www.alpinforum.com/threads/72860/"
+      "source_url": "https://alpinfans.com/viewtopic.php?t=4355&start=25"
+    },
+    {
+      "headline": "Strenge Vermietungspflichten und Geldbußen gegen kalte Betten",
+      "pro": [
+        "Zweckentfremdungsverbote und drastische Strafen verhindern spekulativen Leerstand und sichern ganzjährigen Wohnraum für Einheimische und Saisonkräfte.",
+        "Lebendige Ortskerne und eine kontinuierliche Wertschöpfung im Tourismus werden vor reinen Kapitalanlegern geschützt."
+      ],
+      "contra": [
+        "Feste Vermietungsauflagen greifen empfindlich in das Eigentumsrecht privater Immobilienbesitzer ein.",
+        "Bürokratische Kontrollen sind aufwendig und führen eher zu rechtlichen Streitigkeiten als zu echtem Wohnraumgewinn."
+      ],
+      "source_url": "https://www.alpinforum.com/threads/72753/"
+    },
+    {
+      "headline": "Rückzug aus tiefen Lagen und Gästekontingente als Klimastrategie",
+      "pro": [
+        "Die Konzentration der Liftinfrastruktur auf Lagen oberhalb von 1.600 Metern senkt Betriebskosten und den CO2-Fußabdruck wirksam.",
+        "Begrenzte Skifahrerkapazitäten verhindern Pistenüberlastung und erhalten die Schneequalität im Hochwinter."
+      ],
+      "contra": [
+        "Angebotsverknappung bei gleichbleibender Nachfrage treibt Ticketpreise drastisch in die Höhe und schließt Einheimische aus.",
+        "Der Rückbau von Tal- und Mittelgebirgsliften entzieht Unterkunftsbetrieben und Skischulen in Tallagen die Existenzgrundlage."
+      ],
+      "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=2662&st=240"
     }
   ]
 }

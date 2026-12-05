@@ -60,6 +60,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.5660244,
+          46.7548885
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "05.12.2026 02:03 Uhr",
+        "name": "Arosa Lenzerheide",
+        "headline": "Arosa Lenzerheide: Neue Panoramakamera auf Scharmoin installiert",
+        "summary": "Auf Scharmoin wurde eine hochauflösende Roundshot-Webcam installiert, die detaillierte Blicke auf die Pisten und die Beschneiungsarbeiten der Westseite gewährt. Zudem wurden Sportbus-Frühkurse für März in den SBB-Fahrplan eingepflegt.",
+        "source_url": "https://alpinfans.com/viewtopic.php?t=66&start=125"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           12.0937739,
           46.4023224
         ]
@@ -114,18 +132,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.2765899,
-          47.0828502
+          12.9547281,
+          50.4291364
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "26.11.2026 02:03 Uhr",
-        "name": "Flumserberg",
-        "headline": "Flumserberg bereitet sich auf den Saisonstart vor",
-        "summary": "Die Hauptachse am Maschgenkamm und weitere Bahnen wie Prodkamm und Seeben gehen am Wochenende in den Betrieb.",
-        "source_url": "https://www.alpinforum.com/threads/72787/",
-        "image_url": "https://www.alpinforum.com/proxy.php?image=https%3A%2F%2Fwww.flumserberg.ch%2FBilder%2FBahnanlagen%2FGondelbahn%2520BergJet%2F22231%2Fimage-thumb__22231__default_og_image%2FBergJet_Winter.d50b7a3b.jpg&hash=dbc9c2a4b919efce9f361befa6211edd&return_error=1"
+        "recency": "breaking",
+        "timestamp": "05.12.2026 02:03 Uhr",
+        "name": "Erzgebirge / Fichtelberg",
+        "headline": "Erzgebirge: Pernink befüllt neuen Speicherteich",
+        "summary": "Im tschechischen Teil des Erzgebirges wurde in Pernink der Bau des neuen Beschneiungsteichs abgeschlossen und mit der Wasserbefüllung begonnen. Für das kommende Jahr ist der Aufbau eines gebraucht aus Corvara übernommenen Schlepplifts vorgesehen.",
+        "source_url": "https://www.alpinforum.com/threads/13862/page-120"
       }
     },
     {
@@ -138,7 +155,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "03.12.2026 02:03 Uhr",
         "name": "Gerlitzen",
         "headline": "Gerlitzen: Neue 10er-Kanzelbahn 2 im Winterbetrieb bewährt",
@@ -157,7 +174,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "03.12.2026 02:03 Uhr",
         "name": "Gitschberg Jochtal",
         "headline": "Gitschberg Jochtal: Neue Sechsersesselbahn Gitsch halbiert Fahrzeit",
@@ -175,12 +192,21 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "27.11.2026 02:03 Uhr",
+        "recency": "breaking",
+        "timestamp": "05.12.2026 02:03 Uhr",
         "name": "Gröden / Val Gardena and Seiser Alm / Alpe di Siusi",
-        "headline": "Seiser Alm: Neue 8er-Sesselbahn Steger-Dellai im finalen Abnahmetest",
-        "summary": "Auf der Seiser Alm biegen die Arbeiten an der neuen kuppelbaren 8er-Sesselbahn Steger-Dellai von Doppelmayr auf die Zielgerade ein. Die behördlichen Abnahme- und Belastungstests an der Trasse und der Bergstation laufen aktuell, sodass die Anlage pünktlich zum Beginn der Wintersaison ihren Betrieb aufnehmen kann.",
-        "source_url": "https://www.funiforum.org/funiforum/node/318985/page4"
+        "headline": "Seiser Alm: Umweltprüfung für neue 6er-Sesselbahn Sanon gestartet",
+        "summary": "Für den Ersatz der fixen 2er-Sesselbahn Sanon im Gebiet Piz/Malga Sanon wurde die Umweltprüfung eingereicht. Geplant ist eine kuppelbare 6er-Sesselbahn mit 2.400 P/h und 5 m/s auf unveränderter Trasse, deren Stationen zur Beseitigung des bekannten Nadelöhrs und zur Erhöhung der Sicherheit für Anfänger optimiert werden.",
+        "source_url": "https://www.alpinforum.com/threads/8337/page-106",
+        "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "27.11.2026 02:03 Uhr",
+            "headline": "Seiser Alm: Neue 8er-Sesselbahn Steger-Dellai im finalen Abnahmetest",
+            "summary": "Auf der Seiser Alm biegen die Arbeiten an der neuen kuppelbaren 8er-Sesselbahn Steger-Dellai von Doppelmayr auf die Zielgerade ein. Die behördlichen Abnahme- und Belastungstests an der Trasse und der Bergstation laufen aktuell, sodass die Anlage pünktlich zum Beginn der Wintersaison ihren Betrieb aufnehmen kann.",
+            "source_url": "https://www.funiforum.org/funiforum/node/318985/page4"
+          }
+        ]
       }
     },
     {
@@ -193,12 +219,31 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "03.12.2026 02:03 Uhr",
         "name": "Kasberg / Grünau",
         "headline": "Kasberg: Neue Eigentümer planen Ausbau der Beschneiungs-Infrastruktur",
         "summary": "Nach der Übernahme durch die OÖ Seilbahnholding werden am Kasberg Investitionen in die Beschneiung und neue Verbindungskonzepte diskutiert.",
         "source_url": "https://alpinfans.com/viewtopic.php?t=1054"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.0571311,
+          47.0773706
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "05.12.2026 02:03 Uhr",
+        "name": "Kreischberg",
+        "headline": "Kreischberg: Betriebsbewilligung für 8er-Sesselbahn Rosenkranz erteilt",
+        "summary": "Die Seilbahnbehörde hat die offizielle Bewilligung für die neue 8er-Sesselbahn Rosenkranz erteilt, die am Samstag den Betrieb aufnimmt. Zudem erhielt die 6er-Sesselbahn Sixpack 13 zusätzliche Sessel (+400 P/h Förderleistung), der Zauberteppich wurde überdacht und die Beschneiungsanlage durch Demaclenko-Kanonen modernisiert.",
+        "source_url": "https://www.alpinforum.com/threads/23492/page-11",
+        "image_url": "https://www.alpinforum.com/attachments/img_2666-webp.341034/"
       }
     },
     {
@@ -217,16 +262,7 @@
         "headline": "Neue Trassenführung und Umsteigestation am Kronplatz",
         "summary": "Am Kronplatz wird die Piste 2A mit neuer Trassenführung angepasst, zudem wurde bei der Gipfelbahn eine Umsteigemöglichkeit an der Mittelstation eingerichtet.",
         "source_url": "https://alpinfans.com/viewtopic.php?t=3906",
-        "image_url": "https://alpinfans.com/download/file.php?id=127131&mode=view",
-        "older_news": [
-          {
-            "recency": "weekly",
-            "timestamp": "26.11.2026 02:03 Uhr",
-            "headline": "Kronplatz startet in die Wintersaison mit drei neuen Aufstiegsanlagen",
-            "summary": "Zum Saisonstart gehen gleich drei moderne Aufstiegsanlagen in Betrieb: die erneuerte 10er-Kabinenbahn Kronplatz 1+2, die neue 8er-Kabinenbahn Ruis sowie der 8er-Sessellift Dolomiti.",
-            "source_url": "https://www.alpinforum.com/threads/72710/"
-          }
-        ]
+        "image_url": "https://alpinfans.com/download/file.php?id=127131&mode=view"
       }
     },
     {
@@ -270,6 +306,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.2682259,
+          45.2401623
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "05.12.2026 02:03 Uhr",
+        "name": "Les Sybelles",
+        "headline": "Les Sybelles: Saint-Sorlin billigt Ersatz des Sessellifts 3 Lacs durch KSB",
+        "summary": "Der Gemeinderat von Saint-Sorlin-d'Arves hat dem Bau einer kuppelbaren Sesselbahn als Ersatz für die fixe 3er-Sesselbahn 3 Lacs zugestimmt und die Liftgesellschaft SAMSO mit der Umsetzung beauftragt.",
+        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=547&st=1120"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.8270157,
           46.2269942
         ]
@@ -281,6 +335,24 @@
         "headline": "Folgarida-Marilleva: Neue 6er-Sesselbahn Brenzi und Pistenverbreiterung",
         "summary": "Im Skigebiet Folgarida schreiten die Arbeiten an der neuen kuppelbaren 6er-Sesselbahn Brenzi von Doppelmayr voran. Parallel dazu werden im Verbund Madonna di Campiglio die Piste Direttissima Spinale verbreitert und eine neue Plaza-Piste realisiert.",
         "source_url": "https://www.funiforum.org/funiforum/node/293995/page6"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.617932,
+          45.8567089
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "05.12.2026 02:03 Uhr",
+        "name": "Megève / Évasion Mont-Blanc",
+        "headline": "Évasion Mont-Blanc: Sessel an der neuen KSB Radaz eingehängt",
+        "summary": "An der Neubaustelle der kuppelbaren Sesselbahn Radaz sind die Sessel bereits am Seil montiert worden; die Eröffnung der neuen Anlage ist für den 19. Dezember geplant.",
+        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=1456&st=720"
       }
     },
     {
@@ -416,6 +488,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          10.8776109,
+          46.9096745
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "05.12.2026 02:03 Uhr",
+        "name": "Pitztaler Gletscher",
+        "headline": "Pitztal: Neue Beschneiung an der Rifflsee-Talabfahrt im Test",
+        "summary": "Im Skigebiet Rifflsee läuft die neu installierte Schneeanlage entlang der Talabfahrt bereits auf Hochtouren, um rechtzeitig vor dem geplanten Teilbetrieb am 12. Dezember eine solide Pistenunterlage zu schaffen.",
+        "source_url": "https://www.alpinforum.com/threads/72462/page-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.571827,
           46.256767
         ]
@@ -454,6 +544,24 @@
         "headline": "Neuer 4er-Sessellift Brésy in Praz de Lys fertiggestellt",
         "summary": "Die Bauarbeiten am neuen 4er-Sessellift Brésy in Praz de Lys wurden erfolgreich abgeschlossen und die Anlage steht vor der Eröffnung.",
         "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=42281"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.6519221,
+          47.406831
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "05.12.2026 02:03 Uhr",
+        "name": "Saalbach Hinterglemm Leogang Fieberbrunn",
+        "headline": "Skicircus: Baufortschritt Reiterkogelbahn und Diskussion um Viehhofen",
+        "summary": "Die neue 2-Sektionen-Reiterkogelbahn nähert sich der Inbetriebnahme, wobei die erste Sektion betrieblich 0,5 m/s schneller verkehren wird als die zweite. Gleichzeitig rückt das Verbindungsprojekt Viehhofen durch Leoganger Initiativen erneut in den Fokus.",
+        "source_url": "https://www.alpinforum.com/threads/792/page-320"
       }
     },
     {
@@ -525,16 +633,7 @@
         "name": "SkiWelt Wilder Kaiser-Brixental",
         "headline": "SkiWelt bereitet Großauftakt vor und diskutiert Salven-Erweiterung",
         "summary": "Die SkiWelt Wilder Kaiser-Brixental startet mit einem umfangreichen Lift- und Pistenangebot in die neue Wintersaison. Parallel wird in der Community über eine künftige Gondelverlängerung von Brixen direkt auf die Hohe Salve diskutiert.",
-        "source_url": "https://www.alpinforum.com/threads/72688/page-2",
-        "older_news": [
-          {
-            "recency": "weekly",
-            "timestamp": "26.11.2026 02:03 Uhr",
-            "headline": "Neue 10er Gondelbahn Hochbrixen für die SkiWelt angekündigt",
-            "summary": "Die Bergbahn Brixen im Thale AG investiert rund 38 Millionen Euro in eine neue 10er Gondelbahn Hochbrixen der Firma Doppelmayr samt modernisierter Berg- und Talstation zur 50. SkiWelt-Jubiläumssaison.",
-            "source_url": "https://www.alpinforum.com/threads/5155/page-262"
-          }
-        ]
+        "source_url": "https://www.alpinforum.com/threads/72688/page-2"
       }
     },
     {
@@ -565,7 +664,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "03.12.2026 02:03 Uhr",
         "name": "St. Johann in Tirol / Harschbichl",
         "headline": "St. Johann in Tirol: Neue 10er-Gondelbahn Jodlalmbahn geht in Betrieb",
