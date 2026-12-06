@@ -24,24 +24,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.154068,
-          46.151811
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "27.11.2026 02:03 Uhr",
-        "name": "Aprica",
-        "headline": "Aprica: Neue 4er-Sesselbahn Stella Alpina am Palabione angekündigt",
-        "summary": "Im italienischen Skigebiet Aprica wird die Modernisierung der Liftanlagen fortgesetzt: Am Palabione entsteht als jüngste Investition die neue kuppelbare Vierersesselbahn Stella Alpina zur Entlastung und Qualitätssteigerung im zentralen Skiraum.",
-        "source_url": "https://www.alpinforum.com/threads/5773/page-22"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           11.8740902,
           46.4971763
         ]
@@ -66,11 +48,56 @@
       },
       "properties": {
         "recency": "breaking",
-        "timestamp": "05.12.2026 02:03 Uhr",
+        "timestamp": "06.12.2026 02:03 Uhr",
         "name": "Arosa Lenzerheide",
-        "headline": "Arosa Lenzerheide: Neue Panoramakamera auf Scharmoin installiert",
-        "summary": "Auf Scharmoin wurde eine hochauflösende Roundshot-Webcam installiert, die detaillierte Blicke auf die Pisten und die Beschneiungsarbeiten der Westseite gewährt. Zudem wurden Sportbus-Frühkurse für März in den SBB-Fahrplan eingepflegt.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=66&start=125"
+        "headline": "Arosa Lenzerheide: Tschuggen-Ost-Sesselbahn für Biketransport im Gespräch",
+        "summary": "Die Arosa Bergbahnen prüfen die technische Umrüstung der Sesselbahn Tschuggen Ost für den Mountainbike-Transport, um die neu entstehenden Bike-Trails am Tschuggen zu erschließen. Gleichzeitig wurde bestätigt, dass das vor einigen Jahren diskutierte Hotel- und Resortprojekt an der Talstation des Hörnli Express endgültig ad acta gelegt wurde.",
+        "source_url": "https://www.alpinforum.com/threads/2017/page-85",
+        "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "05.12.2026 02:03 Uhr",
+            "headline": "Arosa Lenzerheide: Neue Panoramakamera auf Scharmoin installiert",
+            "summary": "Auf Scharmoin wurde eine hochauflösende Roundshot-Webcam installiert, die detaillierte Blicke auf die Pisten und die Beschneiungsarbeiten der Westseite gewährt. Zudem wurden Sportbus-Frühkurse für März in den SBB-Fahrplan eingepflegt.",
+            "source_url": "https://alpinfans.com/viewtopic.php?t=66&start=125"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.7983599,
+          46.8144214
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "06.12.2026 02:03 Uhr",
+        "name": "Bad Kleinkirchheim",
+        "headline": "Bad Kleinkirchheim: Priedröflift weicht moderner 6er-Sesselbahn mit Gipfelverlängerung",
+        "summary": "In Bad Kleinkirchheim stehen die Modernisierungsentscheidungen fest: Im kommenden Jahr soll der Priedröflift durch eine moderne Sechsersesselbahn ersetzt werden, deren Bergstation rund 150 Meter höher bis unmittelbar an das Gipfelkreuz führt. Die Anlage wird technisch für eine spätere Umrüstung zur Kombibahn vorbereitet und durch eine neue Piste ergänzt, während der Hirschsprunglift gestrichen wird.",
+        "source_url": "https://www.alpinforum.com/threads/748/page-55"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.9984978,
+          46.9392639
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "06.12.2026 02:03 Uhr",
+        "name": "Braunwald",
+        "headline": "Braunwald: Akute Finanznot stoppt Winterbetrieb der Sportbahnen",
+        "summary": "Die Sportbahnen Braunwald können die Wintersaison mangels finanzieller Mittel vorerst nicht aufnehmen. Da die nötige Liquidität fehlt, bleiben die verbliebenen Liftanlagen im Glarner Traditionsgebiet vorerst stillgelegt. In der Community herrscht großes Bedauern über die sich zuspitzende Krise des autofreien Höhenkurorts.",
+        "source_url": "https://alpinfans.com/viewtopic.php?t=3607&start=50"
       }
     },
     {
@@ -137,7 +164,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "05.12.2026 02:03 Uhr",
         "name": "Erzgebirge / Fichtelberg",
         "headline": "Erzgebirge: Pernink befüllt neuen Speicherteich",
@@ -192,21 +219,12 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "05.12.2026 02:03 Uhr",
         "name": "Gröden / Val Gardena and Seiser Alm / Alpe di Siusi",
         "headline": "Seiser Alm: Umweltprüfung für neue 6er-Sesselbahn Sanon gestartet",
         "summary": "Für den Ersatz der fixen 2er-Sesselbahn Sanon im Gebiet Piz/Malga Sanon wurde die Umweltprüfung eingereicht. Geplant ist eine kuppelbare 6er-Sesselbahn mit 2.400 P/h und 5 m/s auf unveränderter Trasse, deren Stationen zur Beseitigung des bekannten Nadelöhrs und zur Erhöhung der Sicherheit für Anfänger optimiert werden.",
-        "source_url": "https://www.alpinforum.com/threads/8337/page-106",
-        "older_news": [
-          {
-            "recency": "weekly",
-            "timestamp": "27.11.2026 02:03 Uhr",
-            "headline": "Seiser Alm: Neue 8er-Sesselbahn Steger-Dellai im finalen Abnahmetest",
-            "summary": "Auf der Seiser Alm biegen die Arbeiten an der neuen kuppelbaren 8er-Sesselbahn Steger-Dellai von Doppelmayr auf die Zielgerade ein. Die behördlichen Abnahme- und Belastungstests an der Trasse und der Bergstation laufen aktuell, sodass die Anlage pünktlich zum Beginn der Wintersaison ihren Betrieb aufnehmen kann.",
-            "source_url": "https://www.funiforum.org/funiforum/node/318985/page4"
-          }
-        ]
+        "source_url": "https://www.alpinforum.com/threads/8337/page-106"
       }
     },
     {
@@ -237,7 +255,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "05.12.2026 02:03 Uhr",
         "name": "Kreischberg",
         "headline": "Kreischberg: Betriebsbewilligung für 8er-Sesselbahn Rosenkranz erteilt",
@@ -263,6 +281,24 @@
         "summary": "Am Kronplatz wird die Piste 2A mit neuer Trassenführung angepasst, zudem wurde bei der Gipfelbahn eine Umsteigemöglichkeit an der Mittelstation eingerichtet.",
         "source_url": "https://alpinfans.com/viewtopic.php?t=3906",
         "image_url": "https://alpinfans.com/download/file.php?id=127131&mode=view"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.0234047,
+          47.2136222
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "06.12.2026 02:03 Uhr",
+        "name": "Kühtai",
+        "headline": "Kühtai: Neue alpine Photovoltaikanlage liefert drei Millionen Kilowattstunden Sonnenstrom",
+        "summary": "Die Bergbahnen Kühtai haben auf 2.350 Metern Seehöhe eine großflächige Photovoltaikanlage in Betrieb genommen. Das hochalpine Sonnenkraftwerk soll jährlich rund drei Millionen Kilowattstunden Strom erzeugen – etwa 60 Prozent davon während des Winterhalbjahrs, wenn der Energiebedarf für Seilbahnen und Beschneiung im Skigebiet am höchsten ist.",
+        "source_url": "https://www.alpinforum.com/threads/1610/page-21"
       }
     },
     {
@@ -311,7 +347,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "05.12.2026 02:03 Uhr",
         "name": "Les Sybelles",
         "headline": "Les Sybelles: Saint-Sorlin billigt Ersatz des Sessellifts 3 Lacs durch KSB",
@@ -324,30 +360,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.8270157,
-          46.2269942
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "27.11.2026 02:03 Uhr",
-        "name": "Madonna di Campiglio / Pinzolo / Folgàrida / Marilleva",
-        "headline": "Folgarida-Marilleva: Neue 6er-Sesselbahn Brenzi und Pistenverbreiterung",
-        "summary": "Im Skigebiet Folgarida schreiten die Arbeiten an der neuen kuppelbaren 6er-Sesselbahn Brenzi von Doppelmayr voran. Parallel dazu werden im Verbund Madonna di Campiglio die Piste Direttissima Spinale verbreitert und eine neue Plaza-Piste realisiert.",
-        "source_url": "https://www.funiforum.org/funiforum/node/293995/page6"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           6.617932,
           45.8567089
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "05.12.2026 02:03 Uhr",
         "name": "Megève / Évasion Mont-Blanc",
         "headline": "Évasion Mont-Blanc: Sessel an der neuen KSB Radaz eingehängt",
@@ -416,24 +434,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.8392428,
-          46.4978958
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "27.11.2026 02:03 Uhr",
-        "name": "Oberengadin / St. Moritz",
-        "headline": "Maloja: Skilift Aela stellt den Betrieb für bis zu fünf Jahre ein",
-        "summary": "Der traditionsreiche Skilift Aela in Maloja bleibt im kommenden Winter und voraussichtlich für bis zu fünf Jahre außer Betrieb. Technische Nachrüstungen für eine Betriebsbewilligung würden rund eine Million Franken erfordern, weshalb Gemeinde und Stiftung das Betriebsrecht vorerst ruhen lassen, um Finanzierungs- und Zukunftskonzepte zu prüfen.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=812&start=125"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           10.3119292,
           47.3708539
         ]
@@ -470,30 +470,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.2881895,
-          47.0097538
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "27.11.2026 02:03 Uhr",
-        "name": "Paznauntal / Ischgl–Samnaun",
-        "headline": "Samnaun: Garaventa modernisiert doppelstöckigen Twinliner mit neuen Kabinen",
-        "summary": "Über 30 Jahre nach der Inbetriebnahme der ersten doppelstöckigen Garaventa-Pendelbahn der Welt erhält der Twinliner in Samnaun zwei komplett neue Kabinen im modernisierten Schwarz-Silber-Design. Neben neuer Seilbahnsteuerung und Anpassungen an der Stationsinfrastruktur wurde die Bahn auch technisch für einen künftigen unbegleiteten Betrieb aufgerüstet.",
-        "source_url": "https://www.alpinforum.com/threads/285/page-336"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           10.8776109,
           46.9096745
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "05.12.2026 02:03 Uhr",
         "name": "Pitztaler Gletscher",
         "headline": "Pitztal: Neue Beschneiung an der Rifflsee-Talabfahrt im Test",
@@ -556,7 +538,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "05.12.2026 02:03 Uhr",
         "name": "Saalbach Hinterglemm Leogang Fieberbrunn",
         "headline": "Skicircus: Baufortschritt Reiterkogelbahn und Diskussion um Viehhofen",
@@ -580,24 +562,6 @@
         "headline": "Ausbau der Beschneiung und neuer Skiverleih im Schwarzwald",
         "summary": "In Waldau wurden rund 500.000 Euro in die Modernisierung der Beschneiungsanlage investiert, während am Skilift Weissenbach ein neuer Skiverleih direkt an der Piste entsteht.",
         "source_url": "https://alpinfans.com/viewtopic.php?t=2642&start=50"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.5729763,
-          47.0495139
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "27.11.2026 02:03 Uhr",
-        "name": "Serfaus-Fiss-Ladis",
-        "headline": "Serfaus-Fiss-Ladis: Großprojekt Möseralmbahn und Modernisierung der Zentralstation Fiss angekündigt",
-        "summary": "Die Fisser Bergbahnen haben ihr bislang größtes Bauprojekt vorgestellt: Ab Frühjahr 2027 wird in zwei Bauphasen die Möseralmbahn komplett neu trassiert. Die neue 10er-Gondelbahn erhält ihre Bergstation direkt am Fisser Joch neben der Almbahn sowie eine neue Mittelstation mit Gastronomie auf der Möseralm. 2028 folgt der Neubau der Zentralstation Fiss, in der künftig auch die Sonnenbahn integriert wird, bevor die neue Bahn zum Winter 2028/29 in Betrieb geht.",
-        "source_url": "https://www.alpinforum.com/threads/3483/page-372"
       }
     },
     {
@@ -713,24 +677,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.9325221,
-          45.2509937
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "27.11.2026 02:03 Uhr",
-        "name": "Val Cenis",
-        "headline": "Val Cenis: Neuer Skilift Essarts mit optimierter Linienführung und Pistenkorrektur",
-        "summary": "Für den Bau des neuen Schlepplifts TKE des Essarts in Val Cenis wurden konkrete Planungsdetails bekannt. Die Talstation rückt hinter den Gebirgsbach, während der Ausstiegsbereich verlegt wird, um einen besseren Zugang zur roten Piste und zum Ziehweg L'Escargot zu ermöglichen. Der steile Zielhang wird dabei geländeseitig abgeflacht.",
-        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=16882&st=540"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           11.5430879,
           46.2828775
         ]
@@ -760,6 +706,25 @@
         "headline": "Neue Pendelbahn am Venet nimmt Mitte Dezember den Betrieb auf",
         "summary": "Die umfassend erneuerte Pendelbahn am Venet steht kurz vor der Fertigstellung. Der offizielle Betriebsstart ist für den 19. Dezember terminiert.",
         "source_url": "https://www.alpinforum.com/threads/72850/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.7376171,
+          47.3293614
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "06.12.2026 02:03 Uhr",
+        "name": "Zell am See / Schmittenhöhe",
+        "headline": "Schmittenhöhe: Neue Kapellenbahn und breite Familienpiste überzeugen im Ersteinsatz",
+        "summary": "Auf der Schmittenhöhe in Zell am See wurde die neue Kapellenbahn in Betrieb genommen. Die moderne Sesselbahn erschließt einen neu angelegten, großzügig trassierten Pistenabschnitt. Entgegen anfänglicher Befürchtungen im Forum erweist sich der Hang als angenehm breit und mäßig geneigt, sodass auch weniger geübte Wintersportler ihn problemlos bewältigen können.",
+        "source_url": "https://www.alpinforum.com/threads/1404/page-69",
+        "image_url": "https://www.alpinforum.com/attachments/img_4837-webp.341213/"
       }
     },
     {
