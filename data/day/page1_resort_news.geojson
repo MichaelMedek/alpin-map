@@ -6,48 +6,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.9102193,
-          46.5646703
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "28.11.2026 02:03 Uhr",
-        "name": "Alta Badia",
-        "headline": "Pistenkorrektur 5c verbessert Rückverbindung im Skigebiet",
-        "summary": "In Alta Badia ermöglicht die im Pistenplan ausgewiesene Variante 5c eine komfortablere Rückfahrt von Braia Fraida in Richtung der Pisten von Arlara und Col Alt.",
-        "source_url": "https://www.alpinforum.com/threads/109/page-47"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          11.8740902,
-          46.4971763
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "28.11.2026 02:03 Uhr",
-        "name": "Arabba / Marmolada",
-        "headline": "Arabba legt Termine für die Frühjahrs-Saisonverlängerung fest",
-        "summary": "Das Skigebiet Arabba hat den Fahrplan für das Saisonende angekündigt: Die Verbindung Richtung Lezuo/Pordoi bleibt bis zum 11. April in Betrieb, während der Sektor Portavescovo bis zum 18. April geöffnet bleibt.",
-        "source_url": "https://www.alpinforum.com/threads/72465/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           9.5660244,
           46.7548885
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "06.12.2026 02:03 Uhr",
         "name": "Arosa Lenzerheide",
         "headline": "Arosa Lenzerheide: Tschuggen-Ost-Sesselbahn für Biketransport im Gespräch",
@@ -74,7 +38,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "06.12.2026 02:03 Uhr",
         "name": "Bad Kleinkirchheim",
         "headline": "Bad Kleinkirchheim: Priedröflift weicht moderner 6er-Sesselbahn mit Gipfelverlängerung",
@@ -92,7 +56,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "06.12.2026 02:03 Uhr",
         "name": "Braunwald",
         "headline": "Braunwald: Akute Finanznot stoppt Winterbetrieb der Sportbahnen",
@@ -232,6 +196,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          10.6182077,
+          51.7565187
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "07.12.2026 02:03 Uhr",
+        "name": "Harz / Wurmberg",
+        "headline": "Wurmberg Braunlage: Verkaufsabsicht für 4er-Sessellift Hexenritt signalisiert KSB-Neubau",
+        "summary": "Nach der vollständigen Entschuldung prüft die Wurmberg Seilbahn den Verkauf der 4SB Hexenritt, um den Weg für eine leistungsstärkere 6er-Sesselbahn und den Ausbau der Sommernutzung einzuleiten.",
+        "source_url": "https://www.alpinforum.com/threads/595/page-34"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           13.9982088,
           47.8016337
         ]
@@ -243,6 +225,25 @@
         "headline": "Kasberg: Neue Eigentümer planen Ausbau der Beschneiungs-Infrastruktur",
         "summary": "Nach der Übernahme durch die OÖ Seilbahnholding werden am Kasberg Investitionen in die Beschneiung und neue Verbindungskonzepte diskutiert.",
         "source_url": "https://alpinfans.com/viewtopic.php?t=1054"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.3972359,
+          47.3664103
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "07.12.2026 02:03 Uhr",
+        "name": "Kitzbühel / Kirchberg",
+        "headline": "KitzSki: Neuer Skitunnel am Jufenhang entlastet Nadelöhr zur Brunn-Abfahrt",
+        "summary": "Am Jufenhang wurde ein rund 60 Meter langer Skitunnel fertiggestellt. Er führt direkt vom Ziehweg unterhalb des Jufens auf die blaue Brunn-Abfahrt und verbessert den Verkehrsfluss im Gebiet.",
+        "source_url": "https://www.alpinforum.com/threads/33/page-216",
+        "image_url": "https://www.alpinforum.com/attachments/img_1588-webp.341646/"
       }
     },
     {
@@ -293,7 +294,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "06.12.2026 02:03 Uhr",
         "name": "Kühtai",
         "headline": "Kühtai: Neue alpine Photovoltaikanlage liefert drei Millionen Kilowattstunden Sonnenstrom",
@@ -360,6 +361,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          12.7681269,
+          46.8298662
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "07.12.2026 02:03 Uhr",
+        "name": "Lienz: Zettersfeld / Hochstein",
+        "headline": "Zettersfeld Lienz: Pistenplan erstrahlt in modernem Design",
+        "summary": "Die Skigebiete am Lienz Zettersfeld haben ihren Pistenplan grafisch komplett überarbeitet und präsentieren die Abfahrten nun in einer übersichtlichen, modernen Panoramakarte.",
+        "source_url": "https://www.alpinforum.com/threads/2581/page-15",
+        "image_url": "https://vcdn.bergfex.at/images/resized/da/1998491e193720da_848c6fc1377c3ba4@2x.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           6.617932,
           45.8567089
         ]
@@ -409,42 +429,6 @@
         "summary": "Die Fertigstellung der versetzten 4er-Sesselbahn Colletto Verde in Claviere verzögert sich weiter. Während die Arbeiten am Lift ruhen, wurden im vergangenen Sommer umfangreiche Erneuerungen an der Beschneiungsanlage der Piste La Coche–Claviere umgesetzt.",
         "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=41824&st=100",
         "image_url": "https://www.remontees-mecaniques.net/galerie/pictures/3477e7ef-a6cf-4d47-a9b9-862401321380/10_1200.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          13.2745415,
-          46.5638824
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "28.11.2026 02:03 Uhr",
-        "name": "Nassfeld",
-        "headline": "Neue Tressdorfer Almbahn vor der Fertigstellung",
-        "summary": "Die Bauarbeiten an der neuen Tressdorfer Almbahn am Nassfeld schreiten zügig voran. Aktuelle Aufnahmen zeigen die gelieferten Kabinen der neuen Aufstiegsanlage.",
-        "source_url": "https://www.alpinforum.com/threads/2110/page-36"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.3119292,
-          47.3708539
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "28.11.2026 02:03 Uhr",
-        "name": "Oberstdorf / Kleinwalsertal",
-        "headline": "Veränderte Logistik bei Seilbahnbaustellen durch Helikopter-Flotte",
-        "summary": "Aufgrund internationaler Sanktionen kommen bei Bau- und Montagearbeiten an alpinen Seilbahnanlagen zunehmend Super-Puma-Hubschrauber anstelle der früher genutzten Kamov-Maschinen zum Einsatz.",
-        "source_url": "https://www.alpinforum.com/threads/1062/page-188"
       }
     },
     {
@@ -569,17 +553,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.1404336,
-          47.1826543
+          10.5729763,
+          47.0495139
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "28.11.2026 02:03 Uhr",
-        "name": "Ski Arlberg",
-        "headline": "Spekulationen um die Zukunft des Flühenlifts in Lech",
-        "summary": "Am Flühenlift in Lech wurden kurz nach der Vorbereitung für den Winterbetrieb alle Gehänge wieder demontiert, was in der Community Spekulationen über den Fortbestand der Anlage auslöst.",
-        "source_url": "https://www.alpinforum.com/threads/991/page-385"
+        "recency": "breaking",
+        "timestamp": "07.12.2026 02:03 Uhr",
+        "name": "Serfaus-Fiss-Ladis",
+        "headline": "Serfaus-Fiss-Ladis: Demogondel für die neue Möseralmbahn zur Ansicht ausgestellt",
+        "summary": "An der Talstation in Fiss wurde eine Demokabine der künftigen Möseralmbahn aufgestellt. Die neue Gondel soll Gästen einen ersten Eindruck vom Design und Komfort der geplanten Erneuerung vermitteln.",
+        "source_url": "https://www.alpinforum.com/threads/3483/page-374",
+        "image_url": "https://www.alpinforum.com/attachments/img_4934-webp.341733/"
       }
     },
     {
@@ -664,12 +649,22 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "29.11.2026 13:29 Uhr",
+        "recency": "breaking",
+        "timestamp": "07.12.2026 02:03 Uhr",
         "name": "Les Trois Vallées",
-        "headline": "Vallée des Belleville: Neues Taktbus-Netz für Skifahrer und Einheimische",
-        "summary": "Das Tal der Belleville verbessert seine Mobilität drastisch: Ab sofort verkehren kostenlose Shuttlebusse zwischen Saint-Martin-de-Belleville, Les Menuires und Val Thorens ganztägig von 7:30 bis 20:00 Uhr im verlässlichen Stundentakt, zu den Hauptverkehrszeiten sogar halbstündlich. Erstmals werden auch tiefer gelegene Weiler wie Saint-Jean-de-Belleville angebunden.",
-        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=28415&st=880"
+        "headline": "Les 3 Vallées: Neue Gondelkabinen für die EUB La Tania geliefert",
+        "summary": "In Courchevel wurden an der Bergstation der Gondelbahn La Tania die neuen Kabinen angeliefert und montiert. Zudem wurde das Bergstationsplateau an der TC Chenus neu gestaltet.",
+        "source_url": "https://www.alpinforum.com/threads/456/page-100",
+        "image_url": "https://www.alpinforum.com/proxy.php?image=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55693320904_b3cb4c12d7_o.jpg&hash=f3f3687c0bd1c23b70fe39ec081f5c5e",
+        "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "29.11.2026 13:29 Uhr",
+            "headline": "Vallée des Belleville: Neues Taktbus-Netz für Skifahrer und Einheimische",
+            "summary": "Das Tal der Belleville verbessert seine Mobilität drastisch: Ab sofort verkehren kostenlose Shuttlebusse zwischen Saint-Martin-de-Belleville, Les Menuires und Val Thorens ganztägig von 7:30 bis 20:00 Uhr im verlässlichen Stundentakt, zu den Hauptverkehrszeiten sogar halbstündlich. Erstmals werden auch tiefer gelegene Weiler wie Saint-Jean-de-Belleville angebunden.",
+            "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=28415&st=880"
+          }
+        ]
       }
     },
     {
@@ -718,7 +713,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "06.12.2026 02:03 Uhr",
         "name": "Zell am See / Schmittenhöhe",
         "headline": "Schmittenhöhe: Neue Kapellenbahn und breite Familienpiste überzeugen im Ersteinsatz",

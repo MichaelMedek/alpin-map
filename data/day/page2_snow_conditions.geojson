@@ -29,7 +29,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "06.12.2026 02:03 Uhr",
         "name": "Tauferer Ahrntal / Valle Aurina",
         "headline": "Ahrntal: Beste Bedingungen am Speikboden und Top-Pisten am Klausberg K2",
@@ -48,7 +48,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "06.12.2026 02:03 Uhr",
         "name": "Aletsch Arena / Bellwald",
         "headline": "Aletsch Arena: Erfolgreicher Großstart mit geöffneten Hauptsektoren",
@@ -73,25 +73,6 @@
         "headline": "Alpe d'Huez: Starker Auftakt mit 39 Liften und Sarenne",
         "summary": "Alpe d'Huez meldet einen beeindruckenden Saisonstart: Direkt zum Auftakt gehen 39 Lifte und 52 Pisten in Betrieb, darunter auch die berühmte 16 Kilometer lange Sarenne-Abfahrt.",
         "source_url": "https://alpinfans.com/viewtopic.php?t=4315"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.5948148,
-          46.6340499
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "28.11.2026 02:03 Uhr",
-        "name": "Andermatt–Sedrun–Disentis",
-        "headline": "Skiauftakt am Gemsstock bei klirrenden Minustemperaturen",
-        "summary": "Bei minus 15 Grad startete der Skibetrieb am Gemsstock. Während sich die Sonnenpiste im Tagesverlauf weicher präsentierte, bot der Pistenbereich Gurschen sehr gute Verhältnisse.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3953&start=50",
-        "image_url": "https://media.alpinfans.com/live/59/20261127-094901-cc052042_l.jpg"
       }
     },
     {
@@ -150,7 +131,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "06.12.2026 02:03 Uhr",
         "name": "Davos Klosters",
         "headline": "Davos Klosters: Jakobshorn trumpft mit leeren Pisten und griffiger Vertical auf",
@@ -176,24 +157,6 @@
         "summary": "Neben der roten Abfahrt nach Vierschach ist nun auch die direkte rote Piste vom Hasenköpfel Richtung Stiergarten freigegeben.",
         "source_url": "https://alpinfans.com/viewtopic.php?t=3935",
         "image_url": "https://alpinfans.com/download/file.php?id=127105&mode=view"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.4043996,
-          46.8223497
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "28.11.2026 02:03 Uhr",
-        "name": "Engelberg / Titlis–Brunni",
-        "headline": "Sektoren Stand und Laubersgrat öffnen am Titlis",
-        "summary": "Am Engelberg Titlis werden zum Wochenende die Anlagen an Stand und Laubersgrat in Betrieb genommen, um das Pistenangebot für die Besucher zu erweitern.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3951&start=25"
       }
     },
     {
@@ -238,6 +201,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          11.6987026,
+          46.4489728
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "07.12.2026 02:03 Uhr",
+        "name": "Val di Fassa / Karerpass",
+        "headline": "Passo San Pellegrino: La Volata in Topform und gute Bedingungen am Plateau",
+        "summary": "Am Passo San Pellegrino sind die geöffneten Pisten in gutem Zustand, allen voran die Rennstrecke La Volata. Die Talabfahrt nach Falcade befindet sich aktuell noch in Präparierung.",
+        "source_url": "https://alpinfans.com/viewtopic.php?t=3924",
+        "image_url": "https://alpinfans.com/download/file.php?id=127540&mode=view"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           9.2171807,
           46.849618
         ]
@@ -257,25 +239,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.2765899,
-          47.0828502
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "28.11.2026 02:03 Uhr",
-        "name": "Flumserberg",
-        "headline": "Ausgezeichnete Schneelage zum Saisonauftakt am Flumserberg",
-        "summary": "Der Flumserberg startet mit beachtlichen Naturschneemengen in die neue Wintersaison, wobei die Pisten am ersten Tag noch leicht wellig zu befahren waren.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3961",
-        "image_url": "https://alpinfans.com/download/file.php?id=126785&mode=view"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           13.9143318,
           46.69476
         ]
@@ -287,16 +250,45 @@
         "headline": "Gerlitzen: Klösterle-Talabfahrt und Neugarten-Sessel in Betrieb",
         "summary": "Auf der Gerlitzen sorgt die neue Kanzelbahn II für komfortablen Aufstieg, während am Neugarten und der Klösterle-Talabfahrt gute Verhältnisse herrschen.",
         "source_url": "https://alpinfans.com/viewtopic.php?t=4310",
-        "image_url": "https://media.alpinfans.com/live/210/20261129-112425-6ac1505a_l.jpg",
-        "older_news": [
-          {
-            "recency": "weekly",
-            "timestamp": "28.11.2026 02:03 Uhr",
-            "headline": "Gerlitzen geht mit den Hauptanlagen in den Tägliche-Betrieb",
-            "summary": "Auf der Gerlitzen nehmen die Kanzelbahn, die Klösterlebahn sowie der Neugartenjet und der Wörthersee Jet den täglichen durchgehenden Wintersportbetrieb auf.",
-            "source_url": "https://www.alpinforum.com/threads/72757/"
-          }
+        "image_url": "https://media.alpinfans.com/live/210/20261129-112425-6ac1505a_l.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.573539,
+          46.176183
         ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "07.12.2026 02:03 Uhr",
+        "name": "Grimentz/Zinal",
+        "headline": "Val d'Anniviers: Griffige Pisten und tolle Verhältnisse in Grimentz und Zinal",
+        "summary": "Zum Auftakt überzeugten die Piste am Col in Zinal sowie der Sektor Tsayet in Grimentz mit hervorragender Schneeauflage und Panoramablicken auf den noch eisfreien Lac de Moiry.",
+        "source_url": "https://alpinfans.com/viewtopic.php?t=3916",
+        "image_url": "https://media.alpinfans.com/live/61/20261206-153951-1ffd7c30_l.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.0282497,
+          46.8711626
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "07.12.2026 02:03 Uhr",
+        "name": "Gurgl",
+        "headline": "Gurgl: Perfektes Kaiserwetter und hervorragende Pisten zum Saisonauftakt",
+        "summary": "Beim Start in Hochgurgl überzeugten bestens präparierte Carving-Pisten an Wurmkogl 1 und Kirchenkarbahn. Lediglich an exponierten Stellen am Wurmkogl 2 traten vereinzelt Steine auf.",
+        "source_url": "https://www.alpinforum.com/threads/72890/",
+        "image_url": "https://www.alpinforum.com/attachments/dsc03858-webp.341698/"
       }
     },
     {
@@ -535,7 +527,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "06.12.2026 02:03 Uhr",
         "name": "Oberstdorf / Kleinwalsertal",
         "headline": "Söllereck: Gute Pisten dank Beschneiung bei starkem Andrang",
@@ -668,7 +660,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "06.12.2026 02:03 Uhr",
         "name": "Schwarzwald / Feldberg",
         "headline": "Nordschwarzwald: Reiner Maschinenschnee-Genuss am Seibelseckle über dem Nebelmeer",
@@ -704,7 +696,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "06.12.2026 02:03 Uhr",
         "name": "Serfaus-Fiss-Ladis",
         "headline": "Serfaus-Fiss-Ladis: Nordseite in Topform und Premiere der 8KSB Plansegg",
@@ -742,13 +734,32 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "06.12.2026 02:03 Uhr",
         "name": "Ski Arlberg",
         "headline": "Ski Arlberg: Warth startet in den Winter – Auenfeldjet schließt Verbindung nach Lech",
         "summary": "In Warth-Schröcken wurden die ersten Schwünge auf überwiegend maschinell beschneiten, griffigen Pisten gezogen. Mit der für Sonntag bestätigten Öffnung der Verbindungsbahn Auenfeldjet wird der Skiverbund zwischen Warth und Lech Zürs nahtlos hergestellt, was das verfügbare Areal deutlich erweitert.",
         "source_url": "https://alpinfans.com/viewtopic.php?t=3939",
         "image_url": "https://alpinfans.com/download/file.php?id=127376&mode=view"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.957011,
+          47.378266
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "07.12.2026 02:03 Uhr",
+        "name": "Ski Juwel Alpbachtal Wildschönau",
+        "headline": "Ski Juwel Alpbachtal: Griffige Hänge an der Gmahbahn und top Talabfahrt",
+        "summary": "In Alpbach boten die Pisten rund um die Gmahbahn sowie die Talabfahrt nach Inneralpbach auch nachmittags hervorragende Bedingungen. Nur die geöffnete Piste am 2000er war etwas abgefahren.",
+        "source_url": "https://www.alpinforum.com/threads/72749/",
+        "image_url": "https://www.alpinforum.com/attachments/live-1-webp.341526/"
       }
     },
     {
@@ -779,7 +790,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "06.12.2026 02:03 Uhr",
         "name": "St. Johann in Tirol / Harschbichl",
         "headline": "St. Johann in Tirol: Griffiger Auftakt und Jungfernfahrt der neuen Jodlalmbahn",
@@ -868,30 +879,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.8764531,
-          46.9131659
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "28.11.2026 02:03 Uhr",
-        "name": "Turracher Höhe",
-        "headline": "Ergiebiger Neuschnee erweitert Angebot auf der Turracher Höhe",
-        "summary": "Nach bis zu 40 Zentimetern Neuschnee öffnen auf der Turracher Höhe zusätzlich die Kornockbahn, die Schafalmbahn und der Engländerlift.",
-        "source_url": "https://www.alpinforum.com/threads/72746/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           11.5430879,
           46.2828775
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "06.12.2026 02:03 Uhr",
         "name": "Val di Fiemme / Obereggen",
         "headline": "Latemar / Obereggen: Nahezu Vollbetrieb und hervorragende Pisten bis Gardoné",
@@ -966,11 +959,11 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "28.11.2026 02:03 Uhr",
+        "recency": "breaking",
+        "timestamp": "07.12.2026 02:03 Uhr",
         "name": "Matterhorn: Zermatt / Breuil-Cervinia / Valtournenche",
-        "headline": "Weitere Talabfahrt in Breuil-Cervinia freigegeben",
-        "summary": "In Cervinia wurde das Pistenangebot erweitert: Die rote Talabfahrt unterhalb der 6er-Sesselbahn Cretaz ist nun offiziell befahrbar.",
+        "headline": "Matterhorn Ski Paradise: Piste Reine Blanche bis Valtournenche geöffnet",
+        "summary": "Im italienischen Gebietsteil wurde die Abfahrt Reine Blanche freigegeben, womit der tiefste Punkt des zusammenhängenden Skigebiets befahrbar ist. Die obere Ventina bleibt wegen Geländepräparierung in Arbeit.",
         "source_url": "https://www.alpinforum.com/threads/72469/page-3"
       }
     },
@@ -990,16 +983,7 @@
         "headline": "Mayrhofen: Top-Pistenverhältnisse an Penken und Horberg",
         "summary": "Dank intensiver Maschinenschneeproduktion präsentieren sich die Pisten an Penken und Horberg brettleben und griffig. Auch die Harakiri ist bereits grundpräpariert und der Devils Run steht kurz vor der Freigabe.",
         "source_url": "https://alpinfans.com/viewtopic.php?t=3991",
-        "image_url": "https://media.alpinfans.com/live/216/20261204-122011-31674d39_l.jpg",
-        "older_news": [
-          {
-            "recency": "weekly",
-            "timestamp": "28.11.2026 02:03 Uhr",
-            "headline": "Vorbereitungen für den Saisonstart im Sektor Eggalm",
-            "summary": "Im Skigebiet Zillertal 3000 laufen die Vorbereitungen für den Saisonstart am 4. Dezember. Das Verbindungsstück Lattenalm Richtung Vorderlanersbach wird erfahrungsgemäß zuletzt präpariert.",
-            "source_url": "https://www.alpinforum.com/threads/72826/"
-          }
-        ]
+        "image_url": "https://media.alpinfans.com/live/216/20261204-122011-31674d39_l.jpg"
       }
     },
     {
