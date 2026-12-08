@@ -1,57 +1,61 @@
 {
-  "generated_at": "2026-12-07T01:03:00Z",
+  "generated_at": "2026-12-08T01:03:00Z",
   "reports": [
     {
-      "headline": "Erstes Mal Ötztal: Sonniges Carven und Kult-Kessel in Hochgurgl und Obergurgl",
-      "summary": "Ein spontaner Tagesausflug führte zum Premierenbesuch ins Ötztal nach Gurgl. Bei frostigen Temperaturen und strahlendem Kaiserwetter ging es morgens direkt mit den kultigen Sesselbahnen Wurmkogl 1+2 hinauf zu spektakulären Tiefblicken in Richtung Dolomiten. Nach Carving-Schwüngen auf den breiten Pisten 26 und 28 wechselte die Route nach Obergurgl, wo die sportlichen Hänge an der Plattachbahn und der Hohen Mut begeisterten. Ein Highlight war die Besichtigung und Befahrung der steilen Weltcup-Slalomstrecke an der Kirchenkarbahn. Den perfekten Abschluss bildete ein Einkehrschwung im Panorama-Restaurant am Wurmkogl bei untergehender Sonne.",
-      "source_url": "https://www.alpinforum.com/threads/72890/",
+      "headline": "Geheimtipp Gstaad-Ost: Traumhafte Hänge und Wiederentdeckung am reaktivierten Läger-Lift",
+      "summary": "Während sich am frühen Sonntagmorgen die Fahrzeugkolonnen zum Saanersloch-Parkplatz stauten, hielt der Skitag im Berner Oberland ein unverhofftes Juwel bereit: Wer dem anfänglichen Trubel geschickt auswich, fand an der Hornfluh und am Lochstafel herrliche Carvingpisten vor beeindruckender Kulisse. Der absolute Höhepunkt des Tages wartete jedoch am reaktivierten Schlepplift Läger. Trotz schmaler Zufahrt mit hervorblitzendem Nadelgehölz belohnte die abgelegene Anlage mit breiten, menschenleeren Naturschneehängen in bestem Zustand bis weit in den Nachmittag. Ein nostalgisches Bergerlebnis abseits der Massenströme, das pure Entdeckerfreude weckt.",
+      "source_url": "https://alpinfans.com/viewtopic.php?t=4369",
       "image_urls": [
-        "https://www.alpinforum.com/attachments/dsc03851-webp.341691/",
-        "https://www.alpinforum.com/attachments/dsc03858-webp.341698/",
-        "https://www.alpinforum.com/attachments/dsc03859-webp.341699/",
-        "https://www.alpinforum.com/attachments/dsc03860-webp.341700/",
-        "https://www.alpinforum.com/attachments/dsc03862-webp.341702/",
-        "https://www.alpinforum.com/attachments/dsc03872-webp.341712/"
+        "https://media.alpinfans.com/studio/287/20261207-094015-136bf1d7_l.jpg",
+        "https://media.alpinfans.com/studio/287/20261207-094101-f6764307_l.jpg",
+        "https://media.alpinfans.com/studio/287/20261207-100500-c59c1504_l.jpg",
+        "https://media.alpinfans.com/studio/287/20261207-100511-1c45c161_l.jpg",
+        "https://media.alpinfans.com/studio/287/20261207-100607-5c3142e4_l.jpg",
+        "https://media.alpinfans.com/studio/287/20261207-100629-1b57bafd_l.jpg"
       ]
     }
   ],
   "tips": [
     {
-      "headline": "Gratis-Parken in Kitzbühel vor dem 19. Dezember nutzen",
-      "summary": "Wer früh in der Saison im Skigebiet KitzSki unterwegs ist, spart an der Fleckalmbahn Parkgebühren: Bis zum 19. Dezember ist das Parken dort noch kostenfrei, danach werden täglich 4 Euro fällig.",
-      "source_url": "https://www.alpinforum.com/threads/33/page-216"
+      "headline": "Garmisch Classic: Saisoneröffnung mit Kindertarif für alle",
+      "summary": "Vom 11. bis 17. Dezember eröffnet das Skigebiet Garmisch Classic den Winterbetrieb an Hausbergbahn, Kreuzwankl und Kochelberg-Abfahrt (Dreh) zu stark vergünstigten Konditionen: Erwachsene fahren in dieser Phase zum pauschalen Kindertarif von 43 Euro.",
+      "source_url": "https://www.alpinforum.com/threads/72470/"
     },
     {
-      "headline": "P+R Küblis als entspannte Alternative für die Anreise nach Klosters",
-      "summary": "Um den Andrang an den Talstationen und Parkplätzen in Klosters zu vermeiden, empfiehlt sich das Park-and-Ride in Küblis. Die Weiterfahrt mit der Rätischen Bahn ist im Skipass enthalten.",
-      "source_url": "https://alpinfans.com/viewtopic.php?t=37&start=325"
+      "headline": "Val d'Anniviers: Bequemer ÖV-Einstieg über die Sesselbahn Tsapé",
+      "summary": "Für die Anreise nach St. Luc mit dem Postbus aus Sierre empfiehlt sich der direkte Zustieg an der Sesselbahn Tsapé statt an der Standseilbahn. Die Bushaltestelle liegt unmittelbar an der Talstation, wodurch lange Fußwege und unregelmäßige Ortsbusverbindungen am Nachmittag vermieden werden.",
+      "source_url": "https://alpinfans.com/viewtopic.php?t=3916"
+    },
+    {
+      "headline": "Seiser Alm: Skibus überbrückt geschlossene Verbindung nach Compatsch",
+      "summary": "Solange die Steger-Dellai-Bahn noch geschlossen ist, sichert ein kostenloser Skibus-Ersatzverkehr zwischen dem Hotel Icaro und Panorama/Compatsch im 15-Minuten-Takt die Verbindung für Wintersportler aus St. Ulrich.",
+      "source_url": "https://www.funiforum.org/funiforum/node/318985/page4"
     }
   ],
   "controversial": [
     {
-      "headline": "Ersatz der Gotschnabahn Klosters: Komfortable Umlaufbahn vs. Erhalt der Mittelstation Gotschnaboden",
+      "headline": "Frühbucherrabatte bei Skipässen: Echte Ersparnis oder Risiko für Familien?",
       "pro": [
-        "Eine durchgehende Umlaufbahn verhindert Wartezeiten und zeitraubendes Umsteigen an der Mittelstation.",
-        "Die Aufhebung der alten Mittelstation beseitigt ein erhebliches Risiko im instabilen Rutschhang und der Lawinenzone.",
-        "Eine schnellere und komfortablere Verbindung steigert die Attraktivität der ÖV-Anreise via Rätische Bahn."
+        "Planungssicherheit für Urlauber und bis zu 10 Prozent Ersparnis in einzelnen Skidestinationen bei rechtzeitigem Kauf",
+        "Schutz vor kurzfristigen Preisaufschlägen an beliebten Hochsaisontagen mit hoher Nachfrage"
       ],
       "contra": [
-        "Mit dem Wegfall der Mittelstation verliert die beliebte 4 km lange Schlittenbahn ihre direkte Erschließung.",
-        "Bikestrecken und Zwischeneinstiege am Gotschnaboden können ohne eigenständige Bahn nicht mehr wie gewohnt betrieben werden."
+        "Aktuelle Preisvergleiche zeigen bei vielen großen Skigebieten kaum spürbare Differenzen von oft nur rund 1 Franken pro Tag",
+        "Das gesamte Wetter- und Krankheitsrisiko verbleibt beim Gast, während Bergbahnen feste Einnahmen ohne Rückerstattung generieren"
       ],
-      "source_url": "https://alpinfans.com/viewtopic.php?t=37&start=325"
+      "source_url": "https://alpinfans.com/viewtopic.php?t=4368"
     },
     {
-      "headline": "Zentimetergenaue Schneeprognosen in Wettermodellen: Wertvolle Orientierung oder Verunsicherung?",
+      "headline": "Magic-Pass-Boom: Zukunftsmodell für Regionalgebiete oder Preisfalle bei Tageskarten?",
       "pro": [
-        "Bieten Wintersportlern eine frühzeitige und anschauliche Tendenz für die Wochenend- und Tourenplanung.",
-        "Moderne Hauptläufe erfassen großräumige Niederschlagsfelder und Kältebrüche immer verlässlicher."
+        "Erhöhte Kundenbindung mit über 45.000 Passinhabern, die neue, unbekannte Skiregionen intensiv erkunden",
+        "Finanzielle Grundabsicherung für teilnehmende Bergbahnen über einen garantierten Umsatzpool von mindestens 40 Millionen Franken"
       ],
       "contra": [
-        "Große Modellstreuungen führen wenige Tage vor dem Ereignis oft zu starken Korrekturen und Enttäuschungen.",
-        "Punktgenaue Zentimeterangaben täuschen eine Sicherheit vor, die bei Grenzwetterlagen mit Regengefahr schlicht nicht gegeben ist."
+        "Nicht teilnehmende Skigebiete geraten unter massiven wirtschaftlichen Verdrängungsdruck",
+        "Klassische Einzeltageskarten wirken im Vergleich exorbitant teuer und schrecken Gelegenheitsfahrer ab"
       ],
-      "source_url": "https://www.alpinforum.com/threads/3911/page-1718"
+      "source_url": "https://alpinfans.com/viewtopic.php?t=987&start=450"
     }
   ]
 }

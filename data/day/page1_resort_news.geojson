@@ -6,6 +6,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          11.9102193,
+          46.5646703
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "08.12.2026 02:03 Uhr",
+        "name": "Alta Badia",
+        "headline": "Alta Badia: Zusätzliche Pistenvariante am Arlara umgeht den oberen Steilhang",
+        "summary": "Wintersportler in Alta Badia berichten von einer reaktivierten Pistenvariante an der Sesselbahn Arlara. Die Umfahrung ermöglicht eine entspanntere Abfahrt am oberen Steilstück und entlastet das bisherige Nadelöhr.",
+        "source_url": "https://alpinfans.com/viewtopic.php?t=172&start=25",
+        "image_url": "https://alpinfans.com/download/file.php?id=127665&mode=view"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           9.5660244,
           46.7548885
         ]
@@ -92,11 +111,11 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "29.11.2026 13:29 Uhr",
+        "recency": "breaking",
+        "timestamp": "08.12.2026 02:03 Uhr",
         "name": "3 Zinnen Dolomiten – Helm/Stiergarten/Rotwand/Kreuzbergpass",
-        "headline": "Rückzug der Ausbaupläne für Skiverbindung Sillian–Sexten",
-        "summary": "Die Hochgruben Seilbahnen GmbH hat ihren UVP-Antrag für den grenzüberschreitenden Zusammenschluss von Sillian und Sexten offiziell zurückgezogen. Grund sind explodierende Kosten und ungelöste Verhandlungen mit privaten Grundeigentümern auf österreichischer Seite, obschon in Südtirol bereits eine Genehmigung vorlag. Die Betreibergesellschaft bleibt bestehen und prüft künftig adaptierte Alternativen.",
+        "headline": "3 Zinnen Dolomiten: Neuer Stützpunkt der Pisten-Carabinieri am Haunold eröffnet",
+        "summary": "Direkt am Pistenrand im Skigebiet Haunold in Innichen wurde eine neue Dienststelle der Carabinieri eingeweiht. Das Holzgebäude im alpinen Stil soll die Pistenüberwachung optimieren und die Einsatzzeiten bei Rettungs- und Hilfeeinsätzen im Skigebiet verkürzen.",
         "source_url": "https://www.alpinforum.com/threads/1756/page-43"
       }
     },
@@ -201,7 +220,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "07.12.2026 02:03 Uhr",
         "name": "Harz / Wurmberg",
         "headline": "Wurmberg Braunlage: Verkaufsabsicht für 4er-Sessellift Hexenritt signalisiert KSB-Neubau",
@@ -237,7 +256,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "07.12.2026 02:03 Uhr",
         "name": "Kitzbühel / Kirchberg",
         "headline": "KitzSki: Neuer Skitunnel am Jufenhang entlastet Nadelöhr zur Brunn-Abfahrt",
@@ -366,7 +385,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "07.12.2026 02:03 Uhr",
         "name": "Lienz: Zettersfeld / Hochstein",
         "headline": "Zettersfeld Lienz: Pistenplan erstrahlt in modernem Design",
@@ -398,18 +417,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.756415,
-          44.246681
+          7.935193850154844,
+          45.8532827638812
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "29.11.2026 13:29 Uhr",
-        "name": "Mondolè Ski – Artesina/Frabosa Soprana/Prato Nevoso",
-        "headline": "Prato Nevoso: Rückbau abgeschlossen und Countdown für neue 8-CLD Blu",
-        "summary": "Im Sektor Conca von Prato Nevoso wurde der alte Lift restlos demontiert, während die Arbeiten an der neuen 8er-Sesselbahn Blu von Leitner auf die Zielgerade biegen. Rund 150 Schneeerzeuger bereiten das Skigebiet derzeit intensiv auf den bevorstehenden Eröffnungstag vor.",
-        "source_url": "https://www.funiforum.org/funiforum/node/10432/page30",
-        "image_url": "https://www.funiforum.org/immagini_forum/26/20261129123608_20261129123608_Screenshot20261129123501.jpg"
+        "recency": "breaking",
+        "timestamp": "08.12.2026 02:03 Uhr",
+        "name": "Alagna Valsesia/Gressoney-La-Trinité/Champoluc/Frachey (Monterosa Ski)",
+        "headline": "Monterosa Ski: Großauftrag für neue 10er-Gondelbahn Alpe Mandria an Leitner vergeben",
+        "summary": "Für die Modernisierung der meistfrequentierten Seilbahnanlage im Monterosa-Gebiet wurde der Bauauftrag über 34,3 Millionen Euro an Leitner vergeben. Die neue 10er-Gondelbahn ersetzt eine 4er-Sesselbahn in Ayas, die pro Wintersaison mehr als 730.000 Fahrten verzeichnet.",
+        "source_url": "https://www.funiforum.org/funiforum/node/336078/page3"
       }
     },
     {
@@ -429,6 +447,43 @@
         "summary": "Die Fertigstellung der versetzten 4er-Sesselbahn Colletto Verde in Claviere verzögert sich weiter. Während die Arbeiten am Lift ruhen, wurden im vergangenen Sommer umfangreiche Erneuerungen an der Beschneiungsanlage der Piste La Coche–Claviere umgesetzt.",
         "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=41824&st=100",
         "image_url": "https://www.remontees-mecaniques.net/galerie/pictures/3477e7ef-a6cf-4d47-a9b9-862401321380/10_1200.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.8392428,
+          46.4978958
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "08.12.2026 02:03 Uhr",
+        "name": "Oberengadin / St. Moritz",
+        "headline": "Engadin St. Moritz: Neue Lagalb-Pendelbahnkabine im frischen Design vorgestellt",
+        "summary": "Die Lagalbbahn erhält eine optisch runderneuerte Kabine. Nachdem ein Transportschaden während des Abladens für Gesprächsstoff sorgte, wurden nun Fotos des neuen Designs und der Testkabine veröffentlicht.",
+        "source_url": "https://alpinfans.com/viewtopic.php?t=812&start=125"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.3119292,
+          47.3708539
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "08.12.2026 02:03 Uhr",
+        "name": "Oberstdorf / Kleinwalsertal",
+        "headline": "Fellhorn: Neue Pistenführung an der Schwandhütte entschärft Steilstufe",
+        "summary": "Im Skigebiet Fellhorn/Kanzelwand wurde der Pistenverlauf im Bereich der Schwandhütte modifiziert. Statt der früheren Linienführung leitet nun eine sanftere Trasse über zwei Geländewellen zur blauen Zufahrt, wodurch der steile Hang vor dem Seeeck umfahren wird.",
+        "source_url": "https://www.alpinforum.com/threads/72486/page-2",
+        "image_url": "https://www.alpinforum.com/attachments/img_5311-webp.341850/"
       }
     },
     {
@@ -482,16 +537,7 @@
         "name": "Ponte di Legno/Tonale/Presena Gletscher/Temù (Pontedilegno-Tonale)",
         "headline": "Neue 10er-Gondelbahn Valbiolo in Pontedilegno-Tonale in Betrieb",
         "summary": "In Pontedilegno-Tonale hat die neue 10er-Gondelbahn Valbiolo ihren Betrieb aufgenommen und steht den Wintersportlern zur Verfügung.",
-        "source_url": "https://www.alpinforum.com/threads/11916/page-10",
-        "older_news": [
-          {
-            "recency": "weekly",
-            "timestamp": "29.11.2026 13:29 Uhr",
-            "headline": "Ponte di Legno: Neuer Zeitplan für 10er-Gondelbahn zum Corno d'Aola",
-            "summary": "Der anspruchsvolle Bau der neuen 10er-Kabinenbahn von Ponte di Legno über Valbione zum Corno d'Aola soll trotz aufwendiger Erdarbeiten und logistischer Herausforderungen noch bis Weihnachten oder zum Jahresende abgeschlossen werden. Die Berggastronomie rüstet sich bereits für den anvisierten Winterbetrieb.",
-            "source_url": "https://www.funiforum.org/funiforum/node/293393/page7"
-          }
-        ]
+        "source_url": "https://www.alpinforum.com/threads/11916/page-10"
       }
     },
     {
@@ -535,6 +581,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          10.491183,
+          46.8050368
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "08.12.2026 02:03 Uhr",
+        "name": "Schöneben–Haideralm / Reschenpass",
+        "headline": "Schöneben-Haideralm: Neue Umlaufbahn nimmt Betrieb mit modernisierten Stationen auf",
+        "summary": "Am Reschenpass dokumentieren aktuelle Bilder die fertiggestellte Trasse und Stationen der neuen Einseilumlaufbahn. Wintersportler berichten zudem über einen besonders zügigen und flüssigen Kabinenumlauf in den neuen Stationsgebäuden.",
+        "source_url": "https://www.alpinforum.com/threads/22055/page-30",
+        "image_url": "https://www.alpinforum.com/attachments/img_20261206_124035-webp.341894/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           8.0189339,
           47.8563733
         ]
@@ -558,7 +623,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "07.12.2026 02:03 Uhr",
         "name": "Serfaus-Fiss-Ladis",
         "headline": "Serfaus-Fiss-Ladis: Demogondel für die neue Möseralmbahn zur Ansicht ausgestellt",
@@ -595,12 +660,12 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "29.11.2026 13:29 Uhr",
+        "recency": "breaking",
+        "timestamp": "08.12.2026 02:03 Uhr",
         "name": "Snow Space Salzburg – Flachau/Wagrain/St. Johann-Alpendorf",
-        "headline": "Snow Space Salzburg: Baubeginn für Ersatz des Achterjets in Flachau",
-        "summary": "In Flachau sind unbemerkt die Bauarbeiten für die neue Ersatzanlage des traditionsreichen Achterjets angelaufen. Unterhalb der Bergstation wurden bereits die ersten beiden Stützenfundamente betoniert, wobei der Trassenverlauf beibehalten wird. Zudem entstand am Grafenberg neben der neuen Gondelbahn ein zusätzlicher, verlängerter Schlepplift inklusive Skimovie-Strecke.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=1359"
+        "headline": "Snow Space Salzburg: Vorarbeiten zum Achterjet-Neubau und Start der neuen Grafenbergbahn",
+        "summary": "Die neue Grafenbergbahn in Wagrain überzeugt im Praxisbetrieb mit hohem Tempo und einer spürbar entspannteren Anbindung an den G-Link. Zeitgleich zeichnen sich in Flachau an den Fundamenten bereits die leicht versetzten Stationen für den künftigen Achterjet ab.",
+        "source_url": "https://www.alpinforum.com/threads/2511/page-162"
       }
     },
     {
@@ -649,22 +714,13 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "07.12.2026 02:03 Uhr",
         "name": "Les Trois Vallées",
         "headline": "Les 3 Vallées: Neue Gondelkabinen für die EUB La Tania geliefert",
         "summary": "In Courchevel wurden an der Bergstation der Gondelbahn La Tania die neuen Kabinen angeliefert und montiert. Zudem wurde das Bergstationsplateau an der TC Chenus neu gestaltet.",
         "source_url": "https://www.alpinforum.com/threads/456/page-100",
-        "image_url": "https://www.alpinforum.com/proxy.php?image=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55693320904_b3cb4c12d7_o.jpg&hash=f3f3687c0bd1c23b70fe39ec081f5c5e",
-        "older_news": [
-          {
-            "recency": "weekly",
-            "timestamp": "29.11.2026 13:29 Uhr",
-            "headline": "Vallée des Belleville: Neues Taktbus-Netz für Skifahrer und Einheimische",
-            "summary": "Das Tal der Belleville verbessert seine Mobilität drastisch: Ab sofort verkehren kostenlose Shuttlebusse zwischen Saint-Martin-de-Belleville, Les Menuires und Val Thorens ganztägig von 7:30 bis 20:00 Uhr im verlässlichen Stundentakt, zu den Hauptverkehrszeiten sogar halbstündlich. Erstmals werden auch tiefer gelegene Weiler wie Saint-Jean-de-Belleville angebunden.",
-            "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=28415&st=880"
-          }
-        ]
+        "image_url": "https://www.alpinforum.com/proxy.php?image=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55693320904_b3cb4c12d7_o.jpg&hash=f3f3687c0bd1c23b70fe39ec081f5c5e"
       }
     },
     {
