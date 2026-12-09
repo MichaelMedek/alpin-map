@@ -11,7 +11,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "08.12.2026 02:03 Uhr",
         "name": "Alta Badia",
         "headline": "Alta Badia: Zusätzliche Pistenvariante am Arlara umgeht den oberen Steilhang",
@@ -70,6 +70,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          10.1042528,
+          47.4657467
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "09.12.2026 02:03 Uhr",
+        "name": "Balderschwang – Hochschelpen / Riedberger Horn",
+        "headline": "Balderschwang: Gemeinde übernimmt Mehrheit und plant Fusion mit Grasgehren",
+        "summary": "Die Gemeinde Balderschwang hat als Mehrheitsgesellschafter die Führung der Bergbahnen übernommen, um die Zukunft des Gebiets abzusichern. Zugleich wird die geplante Fusion mit dem Nachbarskigebiet Grasgehren am Riedberger Horn weiter vorangetrieben.",
+        "source_url": "https://www.alpinforum.com/threads/12782/page-28"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           8.9984978,
           46.9392639
         ]
@@ -88,30 +106,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.0937739,
-          46.4023224
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "30.11.2026 02:03 Uhr",
-        "name": "Ski Civetta",
-        "headline": "Ski Civetta: Neue 10er-Gondelbahn Pian del Crep in finaler Gestaltung",
-        "summary": "Die neue 10er-Kabinenbahn Pian del Crep in Zoldo hat ihre finale Kabinen-Lackierung erhalten und nähert sich der Vollendung.",
-        "source_url": "https://www.funiforum.org/funiforum/node/290836/page6"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           12.356835,
           46.697662
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "08.12.2026 02:03 Uhr",
         "name": "3 Zinnen Dolomiten – Helm/Stiergarten/Rotwand/Kreuzbergpass",
         "headline": "3 Zinnen Dolomiten: Neuer Stützpunkt der Pisten-Carabinieri am Haunold eröffnet",
@@ -326,24 +326,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.847838,
-          45.6285962
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "30.11.2026 02:03 Uhr",
-        "name": "La Rosière / La Thuile",
-        "headline": "La Thuile: Technische Details zur neuen 10er-Gondelbahn Vedette",
-        "summary": "Beim Neubau der Kabinenbahn Vedette zwischen Les Suches und Chaz Dura stehen betriebliche Details zur Garagierung der Gondeln bei hohen Fahrgeschwindigkeiten im Fokus.",
-        "source_url": "https://www.funiforum.org/funiforum/node/297995/page7"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           6.4562373,
           45.4781616
         ]
@@ -404,12 +386,22 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "05.12.2026 02:03 Uhr",
+        "recency": "breaking",
+        "timestamp": "09.12.2026 02:03 Uhr",
         "name": "Megève / Évasion Mont-Blanc",
-        "headline": "Évasion Mont-Blanc: Sessel an der neuen KSB Radaz eingehängt",
-        "summary": "An der Neubaustelle der kuppelbaren Sesselbahn Radaz sind die Sessel bereits am Seil montiert worden; die Eröffnung der neuen Anlage ist für den 19. Dezember geplant.",
-        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=1456&st=720"
+        "headline": "Évasion Mont-Blanc: Neue 10er-Gondelbahn Gorge vor Eröffnung und 80-Jahr-Feier",
+        "summary": "In Les Contamines-Montjoie steht der Neubau der 10er-Gondelbahn Gorge vor der Betriebsaufnahme am 12. Dezember. Die moderne Anlage mit Diamond-Evo-Kabinen ersetzt die alte Bahn und wird am Eröffnungsabend im Rahmen des 80-jährigen Bestehens der Bergbahngesellschaft SECMH eingeweiht.",
+        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=42300&st=60",
+        "image_url": "https://rodoaf.remontees-mecaniques.net/france/contamines/tcd10go/dec%20(1).jpg",
+        "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "05.12.2026 02:03 Uhr",
+            "headline": "Évasion Mont-Blanc: Sessel an der neuen KSB Radaz eingehängt",
+            "summary": "An der Neubaustelle der kuppelbaren Sesselbahn Radaz sind die Sessel bereits am Seil montiert worden; die Eröffnung der neuen Anlage ist für den 19. Dezember geplant.",
+            "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=1456&st=720"
+          }
+        ]
       }
     },
     {
@@ -422,7 +414,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "08.12.2026 02:03 Uhr",
         "name": "Alagna Valsesia/Gressoney-La-Trinité/Champoluc/Frachey (Monterosa Ski)",
         "headline": "Monterosa Ski: Großauftrag für neue 10er-Gondelbahn Alpe Mandria an Leitner vergeben",
@@ -440,13 +432,23 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "02.12.2026 02:03 Uhr",
+        "recency": "breaking",
+        "timestamp": "09.12.2026 02:03 Uhr",
         "name": "Montgenèvre / Via Lattea",
-        "headline": "Verzögerung bei der Sesselbahn Colletto Verde und Beschneiungsausbau in Claviere",
-        "summary": "Die Fertigstellung der versetzten 4er-Sesselbahn Colletto Verde in Claviere verzögert sich weiter. Während die Arbeiten am Lift ruhen, wurden im vergangenen Sommer umfangreiche Erneuerungen an der Beschneiungsanlage der Piste La Coche–Claviere umgesetzt.",
-        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=41824&st=100",
-        "image_url": "https://www.remontees-mecaniques.net/galerie/pictures/3477e7ef-a6cf-4d47-a9b9-862401321380/10_1200.jpg"
+        "headline": "Montgenèvre: Neuartige Sommerrodel-Transportgehänge an der Chalvet-Gondelbahn montiert",
+        "summary": "An der neuen 10er-Gondelbahn Chalvet wurden bei Testläufen spezielle Transportgehänge gesichtet. Die Konstruktionen sollen den automatisierten Rücktransport der Sommerrodeln ermöglichen und unterstreichen die Ausrichtung auf einen zukunftsfähigen Ganzjahresbetrieb.",
+        "source_url": "https://www.alpinforum.com/threads/5492/page-10",
+        "image_url": "https://www.alpinforum.com/attachments/image-webp.341990/",
+        "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "02.12.2026 02:03 Uhr",
+            "headline": "Verzögerung bei der Sesselbahn Colletto Verde und Beschneiungsausbau in Claviere",
+            "summary": "Die Fertigstellung der versetzten 4er-Sesselbahn Colletto Verde in Claviere verzögert sich weiter. Während die Arbeiten am Lift ruhen, wurden im vergangenen Sommer umfangreiche Erneuerungen an der Beschneiungsanlage der Piste La Coche–Claviere umgesetzt.",
+            "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=41824&st=100",
+            "image_url": "https://www.remontees-mecaniques.net/galerie/pictures/3477e7ef-a6cf-4d47-a9b9-862401321380/10_1200.jpg"
+          }
+        ]
       }
     },
     {
@@ -459,7 +461,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "08.12.2026 02:03 Uhr",
         "name": "Oberengadin / St. Moritz",
         "headline": "Engadin St. Moritz: Neue Lagalb-Pendelbahnkabine im frischen Design vorgestellt",
@@ -478,12 +480,21 @@
       },
       "properties": {
         "recency": "breaking",
-        "timestamp": "08.12.2026 02:03 Uhr",
+        "timestamp": "09.12.2026 02:03 Uhr",
         "name": "Oberstdorf / Kleinwalsertal",
-        "headline": "Fellhorn: Neue Pistenführung an der Schwandhütte entschärft Steilstufe",
-        "summary": "Im Skigebiet Fellhorn/Kanzelwand wurde der Pistenverlauf im Bereich der Schwandhütte modifiziert. Statt der früheren Linienführung leitet nun eine sanftere Trasse über zwei Geländewellen zur blauen Zufahrt, wodurch der steile Hang vor dem Seeeck umfahren wird.",
-        "source_url": "https://www.alpinforum.com/threads/72486/page-2",
-        "image_url": "https://www.alpinforum.com/attachments/img_5311-webp.341850/"
+        "headline": "Fellhorn: Neuer Sessellift erstmals voll bestückt",
+        "summary": "Am Fellhorn konnte die Montage der Sessel abgeschlossen werden. Sämtliche Fahrzeuge hängen am Förderseil, womit die finale Inbetriebnahme und die behördlichen Abnahmefahrten unmittelbar bevorstehen.",
+        "source_url": "https://www.alpinforum.com/threads/1062/page-189",
+        "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "08.12.2026 02:03 Uhr",
+            "headline": "Fellhorn: Neue Pistenführung an der Schwandhütte entschärft Steilstufe",
+            "summary": "Im Skigebiet Fellhorn/Kanzelwand wurde der Pistenverlauf im Bereich der Schwandhütte modifiziert. Statt der früheren Linienführung leitet nun eine sanftere Trasse über zwei Geländewellen zur blauen Zufahrt, wodurch der steile Hang vor dem Seeeck umfahren wird.",
+            "source_url": "https://www.alpinforum.com/threads/72486/page-2",
+            "image_url": "https://www.alpinforum.com/attachments/img_5311-webp.341850/"
+          }
+        ]
       }
     },
     {
@@ -563,6 +574,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          0.3219538,
+          42.816936
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "09.12.2026 02:03 Uhr",
+        "name": "Pyrénées",
+        "headline": "Les Angles: 20-Millionen-Euro-Großprojekt zur Modernisierung der Skilifte",
+        "summary": "Im französischen Pyrenäengebiet Les Angles läuft das Vergabeverfahren für eine umfassende Modernisierung. Vorgesehen sind unter anderem der Ersatz alter Schlepplifte durch moderne Sesselbahnen in den Sektoren Balcère und Roc d'Aude sowie die Erweiterung der Schneeanlagen.",
+        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=3524&st=2400"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           12.6519221,
           47.406831
         ]
@@ -586,7 +615,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "08.12.2026 02:03 Uhr",
         "name": "Schöneben–Haideralm / Reschenpass",
         "headline": "Schöneben-Haideralm: Neue Umlaufbahn nimmt Betrieb mit modernisierten Stationen auf",
@@ -660,7 +689,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "08.12.2026 02:03 Uhr",
         "name": "Snow Space Salzburg – Flachau/Wagrain/St. Johann-Alpendorf",
         "headline": "Snow Space Salzburg: Vorarbeiten zum Achterjet-Neubau und Start der neuen Grafenbergbahn",
@@ -691,36 +720,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.1172229,
-          46.9918843
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "30.11.2026 02:03 Uhr",
-        "name": "Stubaier Gletscher",
-        "headline": "Stubaier Gletscher plant umfassende Modernisierungsschritte",
-        "summary": "Nach dem Umbau der Eisjochbahn stehen die Verlängerung des Wildspitzlifts, ein neues Skischulhaus am Gamsgarten sowie ein Neubau der Bergstation Schaufeljoch mit Gastronomie an.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=1046&start=100"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           6.5666055,
           45.399064
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "07.12.2026 02:03 Uhr",
+        "recency": "breaking",
+        "timestamp": "09.12.2026 02:03 Uhr",
         "name": "Les Trois Vallées",
-        "headline": "Les 3 Vallées: Neue Gondelkabinen für die EUB La Tania geliefert",
-        "summary": "In Courchevel wurden an der Bergstation der Gondelbahn La Tania die neuen Kabinen angeliefert und montiert. Zudem wurde das Bergstationsplateau an der TC Chenus neu gestaltet.",
-        "source_url": "https://www.alpinforum.com/threads/456/page-100",
-        "image_url": "https://www.alpinforum.com/proxy.php?image=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55693320904_b3cb4c12d7_o.jpg&hash=f3f3687c0bd1c23b70fe39ec081f5c5e"
+        "headline": "Les 3 Vallées: Bergstation der Gondelbahn Rhodos in Méribel erneuert",
+        "summary": "In Méribel wurde die Bergstation der Umlaufbahn Rhodos einer umfassenden Modernisierung unterzogen. Das Gebäude präsentiert sich nun mit frischer Fassade, neu gestalteter Garagierung sowie optimierten Durchgängen für Skifahrer und Fußgänger.",
+        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=28416&st=1280",
+        "image_url": "https://live.staticflickr.com/65535/55697218511_a30ee3fdab_o.jpg",
+        "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "07.12.2026 02:03 Uhr",
+            "headline": "Les 3 Vallées: Neue Gondelkabinen für die EUB La Tania geliefert",
+            "summary": "In Courchevel wurden an der Bergstation der Gondelbahn La Tania die neuen Kabinen angeliefert und montiert. Zudem wurde das Bergstationsplateau an der TC Chenus neu gestaltet.",
+            "source_url": "https://www.alpinforum.com/threads/456/page-100",
+            "image_url": "https://www.alpinforum.com/proxy.php?image=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55693320904_b3cb4c12d7_o.jpg&hash=f3f3687c0bd1c23b70fe39ec081f5c5e"
+          }
+        ]
       }
     },
     {
@@ -728,35 +749,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.5430879,
-          46.2828775
+          6.9325221,
+          45.2509937
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "30.11.2026 02:03 Uhr",
-        "name": "Val di Fiemme / Obereggen",
-        "headline": "Obereggen: Kapazitätsausbau durch neue 8er-Sesselbahn",
-        "summary": "Die bisherige 4er-Sesselbahn in Obereggen wird durch eine moderne 8er-Sesselbahn von Leitner ersetzt, um Wartezeiten an der Hauptachse deutlich zu reduzieren.",
-        "source_url": "https://www.funiforum.org/funiforum/node/331481/page2"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.6616265,
-          47.1485594
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "30.11.2026 02:03 Uhr",
-        "name": "Venet",
-        "headline": "Neue Pendelbahn am Venet nimmt Mitte Dezember den Betrieb auf",
-        "summary": "Die umfassend erneuerte Pendelbahn am Venet steht kurz vor der Fertigstellung. Der offizielle Betriebsstart ist für den 19. Dezember terminiert.",
-        "source_url": "https://www.alpinforum.com/threads/72850/"
+        "recency": "breaking",
+        "timestamp": "09.12.2026 02:03 Uhr",
+        "name": "Val Cenis",
+        "headline": "Val Cenis: Neue Fassadengestaltung in wetterfester Holzoptik",
+        "summary": "In Val Cenis erhalten die Seilbahnstationen eine witterungsbeständige Aufwertung. Speziell beschichtete Metallpaneele mit naturgetreuer Holzimitation schützen die Gebäudestruktur und werten das alpine Erscheinungsbild der Stationen nachhaltig auf.",
+        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=16882&st=560",
+        "image_url": "https://www.remontees-mecaniques.net/galerie/pictures/eb4fb66d-3116-4e05-b12a-45542c8e9d46/17_1200.jpg"
       }
     },
     {
@@ -776,24 +780,6 @@
         "summary": "Auf der Schmittenhöhe in Zell am See wurde die neue Kapellenbahn in Betrieb genommen. Die moderne Sesselbahn erschließt einen neu angelegten, großzügig trassierten Pistenabschnitt. Entgegen anfänglicher Befürchtungen im Forum erweist sich der Hang als angenehm breit und mäßig geneigt, sodass auch weniger geübte Wintersportler ihn problemlos bewältigen können.",
         "source_url": "https://www.alpinforum.com/threads/1404/page-69",
         "image_url": "https://www.alpinforum.com/attachments/img_4837-webp.341213/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          11.8641909,
-          47.1671149
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "30.11.2026 02:03 Uhr",
-        "name": "Zillertal 3000",
-        "headline": "Mayrhofen: Neue Gastronomie-Hütte an der Möslbahn",
-        "summary": "An der Bergstation der Möslbahn im Sektor Penken ist ein stattlicher Hüttenneubau entstanden, der das Gastronomieangebot im Skigebiet erweitert.",
-        "source_url": "https://www.alpinforum.com/threads/26963/page-108"
       }
     }
   ]

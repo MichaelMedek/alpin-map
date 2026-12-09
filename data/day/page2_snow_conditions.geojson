@@ -80,12 +80,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          8.5948148,
+          46.6340499
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "09.12.2026 02:03 Uhr",
+        "name": "Andermatt–Sedrun–Disentis",
+        "headline": "Andermatt-Sedrun-Disentis: Saisonstart im Oberland vor angekündigtem Nordstau",
+        "summary": "Während Sedrun und Nätschen den Liftbetrieb am Wochenende aufnehmen, zeigt sich das Gelände in Disentis am Cuolm da Vi noch steinig und benötigt eine solide Unterlage. Meteorologen rechnen für die Region bis zum Wochenende mit bis zu einem Meter Neuschnee in Hochlagen.",
+        "source_url": "https://alpinfans.com/viewtopic.php?t=3953&start=50"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           9.5660244,
           46.7548885
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "08.12.2026 02:03 Uhr",
         "name": "Arosa Lenzerheide",
         "headline": "Arosa Lenzerheide: Ungestörter Pistengenuss an der Lenzerheide Ost",
@@ -145,6 +163,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.8888542,
+          47.3461952
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "09.12.2026 02:03 Uhr",
+        "name": "Damüls / Mellau / Faschina",
+        "headline": "Damüls: Knüppelharte Pisten und schmale Schneeauflage zum Auftakt",
+        "summary": "Damüls ist mit den zentralen Anlagen in die Saison gestartet. Vor dem erwarteten Nordstau präsentieren sich die Pistenbänder allerdings noch schmal und extrem hart, mit vereinzeltem Steinkontakt abseits der Hauptachsen. Rund 40 neu aufgestellte Lanzen stehen für Kältephasen bereit.",
+        "source_url": "https://www.alpinforum.com/threads/72906/",
+        "image_url": "https://www.alpinforum.com/attachments/1000250106-webp.342108/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           9.8171312,
           46.805189
         ]
@@ -164,31 +201,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.356835,
-          46.697662
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "30.11.2026 02:03 Uhr",
-        "name": "3 Zinnen Dolomiten – Helm/Stiergarten/Rotwand/Kreuzbergpass",
-        "headline": "3 Zinnen Dolomiten: Angebot im Sektor Stiergarten erweitert",
-        "summary": "Neben der roten Abfahrt nach Vierschach ist nun auch die direkte rote Piste vom Hasenköpfel Richtung Stiergarten freigegeben.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3935",
-        "image_url": "https://alpinfans.com/download/file.php?id=127105&mode=view"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           8.4043996,
           46.8223497
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "08.12.2026 02:03 Uhr",
         "name": "Engelberg / Titlis–Brunni",
         "headline": "Engelberg-Titlis: Jochpass-Pisten griffig, Rotegg erfordert noch Neuschnee",
@@ -220,37 +238,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.4810866,
-          46.025975
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "30.11.2026 02:03 Uhr",
-        "name": "Espace Dent Blanche",
-        "headline": "Arolla: Hervorragende Bedingungen auf der Langlaufloipe Satarma",
-        "summary": "Auf der Satarma-Runde in Arolla stehen für Klassik- und Skatingläufer bereits mehrere top präparierte Runden zur Verfügung.",
-        "source_url": "https://www.alpinforum.com/threads/72574/",
-        "image_url": "https://www.alpinforum.com/attachments/img_3962-webp.340383/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           11.6987026,
           46.4489728
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "07.12.2026 02:03 Uhr",
+        "recency": "breaking",
+        "timestamp": "09.12.2026 02:03 Uhr",
         "name": "Val di Fassa / Karerpass",
-        "headline": "Passo San Pellegrino: La Volata in Topform und gute Bedingungen am Plateau",
-        "summary": "Am Passo San Pellegrino sind die geöffneten Pisten in gutem Zustand, allen voran die Rennstrecke La Volata. Die Talabfahrt nach Falcade befindet sich aktuell noch in Präparierung.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3924",
-        "image_url": "https://alpinfans.com/download/file.php?id=127540&mode=view"
+        "headline": "Val di Fassa: Beste Bedingungen auf der Route von Monte Pana bis Buffaure",
+        "summary": "Im Fassatal und den angrenzenden Sella-Hängen herrschen auf den geöffneten Verbindungen top Verhältnisse. Die Pisten an Ciampac und Buffaure sind trotz aufziehender Schleierwolken sehr kompakt, griffig und ohne nennenswerte Wartezeiten befahrbar.",
+        "source_url": "https://www.alpinforum.com/threads/72465/page-2",
+        "image_url": "https://www.alpinforum.com/attachments/20261208_100914-webp.341977/",
+        "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "07.12.2026 02:03 Uhr",
+            "headline": "Passo San Pellegrino: La Volata in Topform und gute Bedingungen am Plateau",
+            "summary": "Am Passo San Pellegrino sind die geöffneten Pisten in gutem Zustand, allen voran die Rennstrecke La Volata. Die Talabfahrt nach Falcade befindet sich aktuell noch in Präparierung.",
+            "source_url": "https://alpinfans.com/viewtopic.php?t=3924",
+            "image_url": "https://alpinfans.com/download/file.php?id=127540&mode=view"
+          }
+        ]
       }
     },
     {
@@ -277,18 +286,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.9143318,
-          46.69476
+          9.2765899,
+          47.0828502
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "30.11.2026 02:03 Uhr",
-        "name": "Gerlitzen",
-        "headline": "Gerlitzen: Klösterle-Talabfahrt und Neugarten-Sessel in Betrieb",
-        "summary": "Auf der Gerlitzen sorgt die neue Kanzelbahn II für komfortablen Aufstieg, während am Neugarten und der Klösterle-Talabfahrt gute Verhältnisse herrschen.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=4310",
-        "image_url": "https://media.alpinfans.com/live/210/20261129-112425-6ac1505a_l.jpg"
+        "recency": "breaking",
+        "timestamp": "09.12.2026 02:03 Uhr",
+        "name": "Flumserberg",
+        "headline": "Flumserberg: Kompakte Vormittagshänge bei konzentriertem Pistenangebot",
+        "summary": "Am Flumserberg boten die präparierten Pisten am frühen Vormittag guten Halt, konzentrierten den Besucherstrom mangels offener Nebenabfahrten jedoch spürbar auf wenige Trassen. Am Leist und in unbeschneiten Lagen wird der angekündigte Neuschnee dringend gebraucht.",
+        "source_url": "https://alpinfans.com/viewtopic.php?t=3961",
+        "image_url": "https://media.alpinfans.com/live/288/20261208-095514-ff98390d_l.jpg"
       }
     },
     {
@@ -353,18 +362,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.8756311,
-          47.2888083
+          12.908973,
+          47.389699
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "30.11.2026 02:03 Uhr",
-        "name": "Hochzillertal / Hochfügen",
-        "headline": "Hochfügen: Beste Pistenverhältnisse bei Sonnenschein",
-        "summary": "In Hochfügen sorgen Temperaturen um den Gefrierpunkt und gute Präparierung für beste Bedingungen bei minimalen Wartezeiten am Nachmittag.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3989",
-        "image_url": "https://media.hitparade.ch/849e37e8d3fb0aee620ce4e510638e12c066bc3e/687474703a2f2f7777772e6b616c64696e692e64652f686f636866756567656e2f686f636866756567656e5f3239313132362d312e6a7067"
+        "recency": "breaking",
+        "timestamp": "09.12.2026 02:03 Uhr",
+        "name": "Hochkönig – Maria Alm/Dienten/Mühlbach",
+        "headline": "Hochkönig: Griffige Pisten und leere Hänge an Hochmais und Aberg",
+        "summary": "Hervorragende Vorsaison-Verhältnisse am Hochkönig: Während die Pisten an Zachhofalm, Abergalm und Hochmais sehr griffig und in bestem Zustand waren, präsentierte sich das Gebiet fast menschenleer. Lediglich die Talabfahrt nach Mühlbach zeigte sich nachmittags abgerutscht.",
+        "source_url": "https://www.alpinforum.com/threads/72904/",
+        "image_url": "https://www.alpinforum.com/attachments/20261208_124205-webp.342062/"
       }
     },
     {
@@ -452,7 +461,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "08.12.2026 02:03 Uhr",
         "name": "Kronplatz / Plan de Corones",
         "headline": "Kronplatz: Fast kompletter Vollbetrieb und top Verhältnisse bis zum Liftschluss",
@@ -602,7 +611,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "08.12.2026 02:03 Uhr",
         "name": "Paznauntal / Ischgl–Samnaun",
         "headline": "Ischgl/Samnaun: Griffige Teppiche am Palinkopf und sonnige Pisten auf Schweizer Seite",
@@ -645,17 +654,7 @@
         "headline": "Erstklassige Bedingungen und offene Talabfahrt Schönleiten im Skicircus",
         "summary": "Der Skicircus Saalbach Hinterglemm Leogang Fieberbrunn bietet bei wolkenlosem Wetter hervorragende Pistenverhältnisse. Neben den Höhenlagen am Asitzkogel und Magic 6er ist nun auch die Talabfahrt am Schönleiten offiziell geöffnet.",
         "source_url": "https://alpinfans.com/viewtopic.php?t=3941",
-        "image_url": "https://media.alpinfans.com/live/67/20261201-161847-8abd0dbd_l.jpg",
-        "older_news": [
-          {
-            "recency": "weekly",
-            "timestamp": "30.11.2026 02:03 Uhr",
-            "headline": "Saalbach: Gelungener Auftakt am Zwölferkogel und Schönleiten",
-            "summary": "Die geöffneten Pisten am 12er Kogel sowie im Sektor Schönleiten präsentieren sich in sehr gutem Zustand mit griffigen Carving-Hängen.",
-            "source_url": "https://www.alpinforum.com/threads/72847/",
-            "image_url": "https://www.alpinforum.com/attachments/20261129_092404-webp.340357/"
-          }
-        ]
+        "image_url": "https://media.alpinfans.com/live/67/20261201-161847-8abd0dbd_l.jpg"
       }
     },
     {
@@ -799,7 +798,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "08.12.2026 02:03 Uhr",
         "name": "SkiWelt Wilder Kaiser-Brixental",
         "headline": "SkiWelt Wilder Kaiser-Brixental: Kaiserwetter, Carving-Hänge und sonnige Nachmittagsabfahrten",
@@ -887,25 +886,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.5666055,
-          45.399064
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "30.11.2026 02:03 Uhr",
-        "name": "Les Trois Vallées",
-        "headline": "Les Trois Vallées: Ausgezeichnete Verhältnisse in Orelle",
-        "summary": "In Orelle und Val Thorens präsentieren sich die geöffneten Pisten perfekt präpariert; auch die Peyron-Sesselbahn konnte überraschend öffnen.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3972",
-        "image_url": "https://media.alpinfans.com/live/968/20261129-144652-07b79707_l.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           11.5430879,
           46.2828775
         ]
@@ -930,7 +910,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "08.12.2026 02:03 Uhr",
         "name": "Vars / Risoul",
         "headline": "Vars/Risoul: Große Kontraste bei der Präparierung zum Saisonstart",
