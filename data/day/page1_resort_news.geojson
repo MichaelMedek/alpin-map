@@ -6,6 +6,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          15.2327923,
+          47.5609747
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "10.12.2026 02:03 Uhr",
+        "name": "Aflenz Bürgeralm",
+        "headline": "Aflenz Bürgeralm: Demontage der Sessel markiert weiteren Umbauschritt",
+        "summary": "Auf der Aflenz Bürgeralm schreiten die Maßnahmen an den Liftanlagen sichtbar voran. Vor Ort wurden die historischen Sessel bereits komplett vom Förderseil abgenommen und für den weiteren Abtransport bereitgestellt.",
+        "source_url": "https://www.alpinforum.com/threads/2347/page-8",
+        "image_url": "https://www.alpinforum.com/attachments/img_2764-webp.342186/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           11.9102193,
           46.5646703
         ]
@@ -75,7 +94,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "09.12.2026 02:03 Uhr",
         "name": "Balderschwang – Hochschelpen / Riedberger Horn",
         "headline": "Balderschwang: Gemeinde übernimmt Mehrheit und plant Fusion mit Grasgehren",
@@ -111,12 +130,22 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "08.12.2026 02:03 Uhr",
+        "recency": "breaking",
+        "timestamp": "10.12.2026 02:03 Uhr",
         "name": "3 Zinnen Dolomiten – Helm/Stiergarten/Rotwand/Kreuzbergpass",
-        "headline": "3 Zinnen Dolomiten: Neuer Stützpunkt der Pisten-Carabinieri am Haunold eröffnet",
-        "summary": "Direkt am Pistenrand im Skigebiet Haunold in Innichen wurde eine neue Dienststelle der Carabinieri eingeweiht. Das Holzgebäude im alpinen Stil soll die Pistenüberwachung optimieren und die Einsatzzeiten bei Rettungs- und Hilfeeinsätzen im Skigebiet verkürzen.",
-        "source_url": "https://www.alpinforum.com/threads/1756/page-43"
+        "headline": "3 Zinnen Dolomiten: Neuer Helmissimo-Sessellift und Piste 11c eingeweiht",
+        "summary": "Im Skigebiet 3 Zinnen Dolomiten nimmt der neue Sessellift Helmissimo seinen Betrieb auf. Skifahrer profitieren zudem von der neu angelegten Piste 11c, die als rote Umfahrungsvariante den steilen Abschnitt der Trasse 11b direkt ab der Helmjet-Bergstation entschärft.",
+        "source_url": "https://alpinfans.com/viewtopic.php?t=4351&start=50",
+        "image_url": "https://media.alpinfans.com/live/59/20261209-103627-06dbbfc6_l.jpg",
+        "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "08.12.2026 02:03 Uhr",
+            "headline": "3 Zinnen Dolomiten: Neuer Stützpunkt der Pisten-Carabinieri am Haunold eröffnet",
+            "summary": "Direkt am Pistenrand im Skigebiet Haunold in Innichen wurde eine neue Dienststelle der Carabinieri eingeweiht. Das Holzgebäude im alpinen Stil soll die Pistenüberwachung optimieren und die Einsatzzeiten bei Rettungs- und Hilfeeinsätzen im Skigebiet verkürzen.",
+            "source_url": "https://www.alpinforum.com/threads/1756/page-43"
+          }
+        ]
       }
     },
     {
@@ -160,6 +189,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.2171807,
+          46.849618
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "10.12.2026 02:03 Uhr",
+        "name": "Flims–Laax–Falera",
+        "headline": "Flims Laax Falera: Traditionsreiches Hotel Vorab schließt im Frühjahr 2027",
+        "summary": "Eine Ära im regionalen Beherbergungsgewerbe geht zu Ende: Das über Generationen familiengeführte Hotel Vorab stellt mangels Nachfolge zum 29. März 2027 seinen Hotelbetrieb ein. Die beliebte hauseigene Pizzeria Veneziana bleibt Gästen jedoch weiterhin erhalten.",
+        "source_url": "https://www.alpinforum.com/threads/1169/page-302"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           13.9143318,
           46.69476
         ]
@@ -190,6 +237,24 @@
         "headline": "Gitschberg Jochtal: Neue Sechsersesselbahn Gitsch halbiert Fahrzeit",
         "summary": "In Rio Pusteria geht die neue 6er-Sesselbahn Gitsch an den Start, welche die Fahrzeit zum Gipfel im Vergleich zur Altanlage halbiert.",
         "source_url": "https://www.alpinforum.com/threads/196/page-17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5283837,
+          47.2075977
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "10.12.2026 02:03 Uhr",
+        "name": "Glungezer",
+        "headline": "Glungezer: Schartenkogelbahn vor Fertigstellung und behördlicher Abnahme",
+        "summary": "Am Glungezer biegen die Arbeiten an der neuen Schartenkogelbahn auf die Zielgerade ein. Die behördliche Abnahme ist für den 15. Dezember terminiert, die Inbetriebnahme für den 18. oder 19. Dezember vorgesehen. Die Bergstation besticht durch eine markante Holzoptik im Stil einer traditionellen Alpenvereinshütte, ergänzt durch ein modernes Panoramarestaurant.",
+        "source_url": "https://alpinfans.com/viewtopic.php?t=1104&start=25"
       }
     },
     {
@@ -289,25 +354,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.958311,
-          46.7387791
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "01.12.2026 02:03 Uhr",
-        "name": "Kronplatz / Plan de Corones",
-        "headline": "Neue Trassenführung und Umsteigestation am Kronplatz",
-        "summary": "Am Kronplatz wird die Piste 2A mit neuer Trassenführung angepasst, zudem wurde bei der Gipfelbahn eine Umsteigemöglichkeit an der Mittelstation eingerichtet.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3906",
-        "image_url": "https://alpinfans.com/download/file.php?id=127131&mode=view"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           11.0234047,
           47.2136222
         ]
@@ -386,7 +432,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "09.12.2026 02:03 Uhr",
         "name": "Megève / Évasion Mont-Blanc",
         "headline": "Évasion Mont-Blanc: Neue 10er-Gondelbahn Gorge vor Eröffnung und 80-Jahr-Feier",
@@ -432,7 +478,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "09.12.2026 02:03 Uhr",
         "name": "Montgenèvre / Via Lattea",
         "headline": "Montgenèvre: Neuartige Sommerrodel-Transportgehänge an der Chalvet-Gondelbahn montiert",
@@ -479,7 +525,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "09.12.2026 02:03 Uhr",
         "name": "Oberstdorf / Kleinwalsertal",
         "headline": "Fellhorn: Neuer Sessellift erstmals voll bestückt",
@@ -495,24 +541,6 @@
             "image_url": "https://www.alpinforum.com/attachments/img_5311-webp.341850/"
           }
         ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.7049123,
-          45.5042986
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "01.12.2026 02:03 Uhr",
-        "name": "Paradiski / La Plagne",
-        "headline": "Öffentliche Untersuchung zum Ersatz der Gondelbahn Champagny",
-        "summary": "In La Plagne (Paradiski) wurde die offizielle öffentliche Untersuchung für das geplante Erneuerungsprojekt der Télécabine de Champagny gestartet.",
-        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=2982&st=520"
       }
     },
     {
@@ -538,48 +566,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.571827,
-          46.256767
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "01.12.2026 02:03 Uhr",
-        "name": "Ponte di Legno/Tonale/Presena Gletscher/Temù (Pontedilegno-Tonale)",
-        "headline": "Neue 10er-Gondelbahn Valbiolo in Pontedilegno-Tonale in Betrieb",
-        "summary": "In Pontedilegno-Tonale hat die neue 10er-Gondelbahn Valbiolo ihren Betrieb aufgenommen und steht den Wintersportlern zur Verfügung.",
-        "source_url": "https://www.alpinforum.com/threads/11916/page-10"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.5694854,
-          46.1574674
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "01.12.2026 02:03 Uhr",
-        "name": "Praz de Lys / Sommand",
-        "headline": "Neuer 4er-Sessellift Brésy in Praz de Lys fertiggestellt",
-        "summary": "Die Bauarbeiten am neuen 4er-Sessellift Brésy in Praz de Lys wurden erfolgreich abgeschlossen und die Anlage steht vor der Eröffnung.",
-        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=42281"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           0.3219538,
           42.816936
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "09.12.2026 02:03 Uhr",
         "name": "Pyrénées",
         "headline": "Les Angles: 20-Millionen-Euro-Großprojekt zur Modernisierung der Skilifte",
@@ -622,24 +614,6 @@
         "summary": "Am Reschenpass dokumentieren aktuelle Bilder die fertiggestellte Trasse und Stationen der neuen Einseilumlaufbahn. Wintersportler berichten zudem über einen besonders zügigen und flüssigen Kabinenumlauf in den neuen Stationsgebäuden.",
         "source_url": "https://www.alpinforum.com/threads/22055/page-30",
         "image_url": "https://www.alpinforum.com/attachments/img_20261206_124035-webp.341894/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.0189339,
-          47.8563733
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "01.12.2026 02:03 Uhr",
-        "name": "Schwarzwald / Feldberg",
-        "headline": "Ausbau der Beschneiung und neuer Skiverleih im Schwarzwald",
-        "summary": "In Waldau wurden rund 500.000 Euro in die Modernisierung der Beschneiungsanlage investiert, während am Skilift Weissenbach ein neuer Skiverleih direkt an der Piste entsteht.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=2642&start=50"
       }
     },
     {
@@ -725,7 +699,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "09.12.2026 02:03 Uhr",
         "name": "Les Trois Vallées",
         "headline": "Les 3 Vallées: Bergstation der Gondelbahn Rhodos in Méribel erneuert",
@@ -754,7 +728,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "09.12.2026 02:03 Uhr",
         "name": "Val Cenis",
         "headline": "Val Cenis: Neue Fassadengestaltung in wetterfester Holzoptik",
@@ -780,6 +754,25 @@
         "summary": "Auf der Schmittenhöhe in Zell am See wurde die neue Kapellenbahn in Betrieb genommen. Die moderne Sesselbahn erschließt einen neu angelegten, großzügig trassierten Pistenabschnitt. Entgegen anfänglicher Befürchtungen im Forum erweist sich der Hang als angenehm breit und mäßig geneigt, sodass auch weniger geübte Wintersportler ihn problemlos bewältigen können.",
         "source_url": "https://www.alpinforum.com/threads/1404/page-69",
         "image_url": "https://www.alpinforum.com/attachments/img_4837-webp.341213/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.7163465,
+          45.9609858
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "10.12.2026 02:03 Uhr",
+        "name": "Matterhorn: Zermatt / Breuil-Cervinia / Valtournenche",
+        "headline": "Zermatt: Neue 6er-Sesselbahn Patrullarve startet am 12. Dezember",
+        "summary": "Die Zermatt Bergbahnen nehmen am 12. Dezember die neue 6er-Sesselbahn Patrullarve feierlich in Betrieb. Zur Jungfernfahrt wartet auf Gäste eine süße Überraschung. Die mit Wetterschutzhauben ausgestattete Anlage sorgt künftig für deutlich mehr Fahrkomfort in den oft schattigen und kalten Hangabschnitten des Frühwinters.",
+        "source_url": "https://alpinfans.com/viewtopic.php?t=3908&start=175",
+        "image_url": "https://alpinfans.com/download/file.php?id=127722&mode=view"
       }
     }
   ]

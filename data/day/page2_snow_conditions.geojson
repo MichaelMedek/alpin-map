@@ -85,7 +85,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "09.12.2026 02:03 Uhr",
         "name": "Andermatt–Sedrun–Disentis",
         "headline": "Andermatt-Sedrun-Disentis: Saisonstart im Oberland vor angekündigtem Nordstau",
@@ -145,30 +145,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.0622332,
-          46.7674063
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "01.12.2026 02:03 Uhr",
-        "name": "Brigels / Waltensburg / Andiast",
-        "headline": "Brigels startet mit Gratis-Tickets für Kinder ins Pre-Opening",
-        "summary": "Das Skigebiet Brigels öffnet an den kommenden Wochenenden im Pre-Opening. Kinder und Jugendliche bis 16 Jahre fahren an diesen Tagen kostenlos.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=4002"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           9.8888542,
           47.3461952
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "09.12.2026 02:03 Uhr",
         "name": "Damüls / Mellau / Faschina",
         "headline": "Damüls: Knüppelharte Pisten und schmale Schneeauflage zum Auftakt",
@@ -244,13 +226,21 @@
       },
       "properties": {
         "recency": "breaking",
-        "timestamp": "09.12.2026 02:03 Uhr",
+        "timestamp": "10.12.2026 02:03 Uhr",
         "name": "Val di Fassa / Karerpass",
-        "headline": "Val di Fassa: Beste Bedingungen auf der Route von Monte Pana bis Buffaure",
-        "summary": "Im Fassatal und den angrenzenden Sella-Hängen herrschen auf den geöffneten Verbindungen top Verhältnisse. Die Pisten an Ciampac und Buffaure sind trotz aufziehender Schleierwolken sehr kompakt, griffig und ohne nennenswerte Wartezeiten befahrbar.",
-        "source_url": "https://www.alpinforum.com/threads/72465/page-2",
-        "image_url": "https://www.alpinforum.com/attachments/20261208_100914-webp.341977/",
+        "headline": "Carezza: Zunehmend griffige Hänge an Paolina und Pra di Tori",
+        "summary": "Am Karerpass präsentieren sich die Abfahrten nach den milderen Vortagen wieder deutlich kompakter und griffiger. Sowohl an der Paolina als auch am Pra di Tori herrschen hervorragende Schneeverhältnisse, während der Hang am Rosengarten vereinzelt noch etwas knollig ausfällt.",
+        "source_url": "https://alpinfans.com/viewtopic.php?t=3921",
+        "image_url": "https://alpinfans.com/download/file.php?id=127699&mode=view",
         "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "09.12.2026 02:03 Uhr",
+            "headline": "Val di Fassa: Beste Bedingungen auf der Route von Monte Pana bis Buffaure",
+            "summary": "Im Fassatal und den angrenzenden Sella-Hängen herrschen auf den geöffneten Verbindungen top Verhältnisse. Die Pisten an Ciampac und Buffaure sind trotz aufziehender Schleierwolken sehr kompakt, griffig und ohne nennenswerte Wartezeiten befahrbar.",
+            "source_url": "https://www.alpinforum.com/threads/72465/page-2",
+            "image_url": "https://www.alpinforum.com/attachments/20261208_100914-webp.341977/"
+          },
           {
             "recency": "weekly",
             "timestamp": "07.12.2026 02:03 Uhr",
@@ -291,7 +281,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "09.12.2026 02:03 Uhr",
         "name": "Flumserberg",
         "headline": "Flumserberg: Kompakte Vormittagshänge bei konzentriertem Pistenangebot",
@@ -343,31 +333,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.6648069,
-          47.0857251
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "01.12.2026 02:03 Uhr",
-        "name": "Hintertuxer Gletscher",
-        "headline": "Talabfahrt Schwarze Pfanne am Hintertuxer Gletscher freigegeben",
-        "summary": "Am Hintertuxer Gletscher ist die Talabfahrt Schwarze Pfanne ab sofort befahrbar. Zudem überzeugt die neue 10er-Gondelbahn Tuxer Ferner durch ruhigen Betrieb.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3948&start=350",
-        "image_url": "https://media.alpinfans.com/live/159/20261130-074256-dccbcee1_l.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           12.908973,
           47.389699
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "09.12.2026 02:03 Uhr",
         "name": "Hochkönig – Maria Alm/Dienten/Mühlbach",
         "headline": "Hochkönig: Griffige Pisten und leere Hänge an Hochmais und Aberg",
@@ -393,24 +364,6 @@
         "summary": "In den Hochlagen am Schilthorn herrschen weiterhin sehr gute, griffige Schneeverhältnisse. Dank technischer Beschneiung ist die anspruchsvolle Kanonenrohr-Piste (Nr. 16) bis nach Mürren bereits freigegeben.",
         "source_url": "https://www.alpinforum.com/threads/72493/page-2",
         "image_url": "https://media.alpinfans.com/studio/255/20261204-213431-4ef0126d_l.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.7045488,
-          46.8541825
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "01.12.2026 02:03 Uhr",
-        "name": "Kaunertaler Gletscher",
-        "headline": "Weissseejochbahn im Kaunertal geöffnet",
-        "summary": "Am Kaunertaler Gletscher ist die Weissseejoch-Gondelbahn in den Betrieb gegangen, während die Sektion Ochsenalm 1 noch auf ihre Öffnung wartet.",
-        "source_url": "https://www.alpinforum.com/threads/72463/page-4"
       }
     },
     {
@@ -625,24 +578,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.8776109,
-          46.9096745
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "01.12.2026 02:03 Uhr",
-        "name": "Pitztaler Gletscher",
-        "headline": "Früherer Betriebsbeginn am Pitztaler Gletscher",
-        "summary": "Der Pitztaler Gletscher nimmt seinen täglichen Skibetrieb ab sofort bereits morgens ab 8:40 Uhr auf.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3942&start=175"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           12.6519221,
           47.406831
         ]
@@ -662,37 +597,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.9247055,
-          46.107342
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "01.12.2026 02:03 Uhr",
-        "name": "Saastal",
-        "headline": "Ausgezeichnete Schneelage und freie Pisten in Saas-Fee",
-        "summary": "Saas-Fee bietet in den oberen Sektoren beste Schneeverhältnisse und kaum Wartezeiten. Auch die Talabfahrt ist inoffiziell bereits fahrbar.",
-        "source_url": "https://www.alpinforum.com/threads/72482/",
-        "image_url": "https://www.alpinforum.com/attachments/whatsapp-image-2026-11-30-at-06-47-08-1-webp.340478/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           13.9157865,
           47.4443516
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "03.12.2026 02:03 Uhr",
+        "recency": "breaking",
+        "timestamp": "10.12.2026 02:03 Uhr",
         "name": "Schladming 4 Berge",
-        "headline": "Schladming 4-Berge: Durchgehende Skiverbindung startet am Wochenende",
-        "summary": "Auf Planai, Hauser Kaibling und Reiteralm herrscht bereits hervorragender Betrieb mit geöffneten Talabfahrten.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=4030",
-        "image_url": "https://media.alpinfans.com/live/67/20261202-161100-7dfd680e_l.jpg"
+        "headline": "Hauser Kaibling & Planai: Griffiger Vormittag auf voller Pistenbreite",
+        "summary": "Am Hauser Kaibling und auf der Planai überzeugten die geöffneten Pisten am Vormittag mit voller Breite und einer feinen Pulverauflage auf kompaktem Kunstschneefundament. An steileren Schattenhängen und auf stark frequentierten Talabfahrten traten am Nachmittag vermehrt abgerutschte Passagen zutage.",
+        "source_url": "https://www.alpinforum.com/threads/72912/",
+        "image_url": "https://www.alpinforum.com/attachments/20261207_102221-webp.342214/",
+        "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "03.12.2026 02:03 Uhr",
+            "headline": "Schladming 4-Berge: Durchgehende Skiverbindung startet am Wochenende",
+            "summary": "Auf Planai, Hauser Kaibling und Reiteralm herrscht bereits hervorragender Betrieb mit geöffneten Talabfahrten.",
+            "source_url": "https://alpinfans.com/viewtopic.php?t=4030",
+            "image_url": "https://media.alpinfans.com/live/67/20261202-161100-7dfd680e_l.jpg"
+          }
+        ]
       }
     },
     {
@@ -760,13 +686,22 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "06.12.2026 02:03 Uhr",
+        "recency": "breaking",
+        "timestamp": "10.12.2026 02:03 Uhr",
         "name": "Ski Arlberg",
-        "headline": "Ski Arlberg: Warth startet in den Winter – Auenfeldjet schließt Verbindung nach Lech",
-        "summary": "In Warth-Schröcken wurden die ersten Schwünge auf überwiegend maschinell beschneiten, griffigen Pisten gezogen. Mit der für Sonntag bestätigten Öffnung der Verbindungsbahn Auenfeldjet wird der Skiverbund zwischen Warth und Lech Zürs nahtlos hergestellt, was das verfügbare Areal deutlich erweitert.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3939",
-        "image_url": "https://alpinfans.com/download/file.php?id=127376&mode=view"
+        "headline": "Warth-Schröcken: Frischer Pulverschnee sorgt für Winterstimmung am Salober",
+        "summary": "Im Skigebiet Warth genossen Wintersportler bei sehr geringem Andrang griffige Pistenverhältnisse. Einsetzender Schneefall sorgte für eine angenehme Neuschneeauflage, wenngleich aufkommender Wind im oberen Sektor zeitweise die Bodensicht beeinträchtigte.",
+        "source_url": "https://www.alpinforum.com/threads/72460/page-5",
+        "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "06.12.2026 02:03 Uhr",
+            "headline": "Ski Arlberg: Warth startet in den Winter – Auenfeldjet schließt Verbindung nach Lech",
+            "summary": "In Warth-Schröcken wurden die ersten Schwünge auf überwiegend maschinell beschneiten, griffigen Pisten gezogen. Mit der für Sonntag bestätigten Öffnung der Verbindungsbahn Auenfeldjet wird der Skiverbund zwischen Warth und Lech Zürs nahtlos hergestellt, was das verfügbare Areal deutlich erweitert.",
+            "source_url": "https://alpinfans.com/viewtopic.php?t=3939",
+            "image_url": "https://alpinfans.com/download/file.php?id=127376&mode=view"
+          }
+        ]
       }
     },
     {
@@ -805,24 +740,6 @@
         "summary": "Rund um die Hohe Salve präsentieren sich geöffnete Sektoren wie Fleiding und Foisching in hervorragendem Zustand. Nachmittags gelten die Pisten an der Rigi und die Abfahrt 40 als Geheimtipps, während schattige Talabfahrten wie nach Itter recht hart und eisig sind.",
         "source_url": "https://www.alpinforum.com/threads/72688/page-4",
         "image_url": "https://www.alpinforum.com/attachments/live-1-webp.341798/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          11.0072845,
-          46.9666319
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "01.12.2026 02:03 Uhr",
-        "name": "Sölden",
-        "headline": "Sölden startet schrittweise Öffnung der Talabfahrten",
-        "summary": "In Sölden gehen ab Mitte der Woche die Heidebahn sowie die Talabfahrten 21a, 22 und in Folge die Pisten 7, 7a und 9 in den Wintersportbetrieb.",
-        "source_url": "https://www.alpinforum.com/threads/72461/page-10"
       }
     },
     {
@@ -886,18 +803,47 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          10.559721,
+          47.4939211
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "10.12.2026 02:03 Uhr",
+        "name": "Tannheimer Tal / Hahnenkamm Reutte",
+        "headline": "Hahnenkamm Reutte: Sonnige Höhenpisten und kompakte Maschinenschneeunterlage",
+        "summary": "Am Hahnenkamm bei Reutte ermöglichte eine solide Beschneiung den gelungenen Saisonstart im Höhenbereich bei strahlendem Kaiserwetter. Während die Gratabfahrt offiziell noch gesperrt bleibt, reicht der Naturschnee abseits bereits für erste Schwünge mit Fernsicht bis ins Tal.",
+        "source_url": "https://www.alpinforum.com/threads/72485/",
+        "image_url": "https://www.alpinforum.com/attachments/20261206_102743-webp.342187/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           11.5430879,
           46.2828775
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "06.12.2026 02:03 Uhr",
+        "recency": "breaking",
+        "timestamp": "10.12.2026 02:03 Uhr",
         "name": "Val di Fiemme / Obereggen",
-        "headline": "Latemar / Obereggen: Nahezu Vollbetrieb und hervorragende Pisten bis Gardoné",
-        "summary": "Im Ski Center Latemar sind bis auf einen Schlepplift sämtliche Liftanlagen in Betrieb. Die Pistenverhältnisse waren am Vormittag ausgezeichnet und griffig, auch anspruchsvolle Varianten wie die rote und schwarze Abfahrt nach Gardoné präsentierten sich in sehr gutem Zustand bei lediglich kurzen Wartezeiten an der Sesselbahn Absam-Meierl.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3938",
-        "image_url": "https://alpinfans.com/download/file.php?id=127404&mode=view"
+        "headline": "Alpe Cermis: Hervorragende Carving-Teppiche und fast vollständiges Pistenangebot",
+        "summary": "Auf der Alpe Cermis herrschen erstklassige Pistenverhältnisse. Mit Ausnahme der Talabfahrt Olympia III und der blauen Waldabfahrten ist das gesamte Areal geöffnet. Dank harter, griffiger Maschinenschneeunterlagen und geringer Besucherfrequenz finden Wintersportler perfekte Bedingungen für dynamisches Carven vor.",
+        "source_url": "https://alpinfans.com/viewtopic.php?t=3937",
+        "image_url": "https://alpinfans.com/download/file.php?id=127723&mode=view",
+        "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "06.12.2026 02:03 Uhr",
+            "headline": "Latemar / Obereggen: Nahezu Vollbetrieb und hervorragende Pisten bis Gardoné",
+            "summary": "Im Ski Center Latemar sind bis auf einen Schlepplift sämtliche Liftanlagen in Betrieb. Die Pistenverhältnisse waren am Vormittag ausgezeichnet und griffig, auch anspruchsvolle Varianten wie die rote und schwarze Abfahrt nach Gardoné präsentierten sich in sehr gutem Zustand bei lediglich kurzen Wartezeiten an der Sesselbahn Absam-Meierl.",
+            "source_url": "https://alpinfans.com/viewtopic.php?t=3938",
+            "image_url": "https://alpinfans.com/download/file.php?id=127404&mode=view"
+          }
+        ]
       }
     },
     {
@@ -935,25 +881,6 @@
         "summary": "Griffiger Schnee, wenig Andrang und bestens fahrbare Pisten bieten auf Attelas und Lac de Vaux tollen Pistenspaß.",
         "source_url": "https://alpinfans.com/viewtopic.php?t=3918",
         "image_url": "https://media.alpinfans.com/live/76/20261202-113907-ca15fb77_l.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          7.054939392135699,
-          46.30370202011029
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "01.12.2026 02:03 Uhr",
-        "name": "Villars/Gryon/Les Diablerets",
-        "headline": "Sonnenschein und griffige Pisten auf Glacier 3000",
-        "summary": "Auf Glacier 3000 präsentieren sich die Schlepplifte und die Red-Run-Abfahrt bis zur Mittelstation in sehr gutem und griffigem Zustand.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3957",
-        "image_url": "https://alpinfans.com/download/file.php?id=127138&mode=view"
       }
     },
     {
