@@ -11,7 +11,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "10.12.2026 02:03 Uhr",
         "name": "Aflenz Bürgeralm",
         "headline": "Aflenz Bürgeralm: Demontage der Sessel markiert weiteren Umbauschritt",
@@ -130,7 +130,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "10.12.2026 02:03 Uhr",
         "name": "3 Zinnen Dolomiten – Helm/Stiergarten/Rotwand/Kreuzbergpass",
         "headline": "3 Zinnen Dolomiten: Neuer Helmissimo-Sessellift und Piste 11c eingeweiht",
@@ -158,12 +158,12 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "02.12.2026 02:03 Uhr",
+        "recency": "breaking",
+        "timestamp": "11.12.2026 02:03 Uhr",
         "name": "Elm",
-        "headline": "120 Schneekanonen in Elm für Beschneiung einsatzbereit",
-        "summary": "Das Skigebiet Elm bereitet sich intensiv auf die Wintersaison vor. Insgesamt 120 Schneekanonen stehen parat, um bei anhaltenden Minusgraden zeitnah eine tragfähige Pistenunterlage zu produzieren.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=977"
+        "headline": "Elm: Großprojekt für technische Beschneiung mit 120 Schneeerzeugern abgeschlossen",
+        "summary": "Die Sportbahnen Elm haben ihr 25 Millionen Franken schweres Beschneiungsprojekt in Zusammenarbeit mit TechnoAlpin fertiggestellt. Mit 10 Kilometern neuen Leitungen, 196 Schächten und 120 Schneekanonen können künftig rund 80 Prozent der Pisten technisch beschneit werden.",
+        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=43656"
       }
     },
     {
@@ -189,12 +189,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.4810866,
+          46.025975
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "11.12.2026 02:03 Uhr",
+        "name": "Espace Dent Blanche",
+        "headline": "Espace Dent Blanche: Blanchalpe stimmt engerer Kooperation mit Evolène und Arolla zu",
+        "summary": "Die Betreibergesellschaft Blanchalpe SA in La Forclaz hat einem engen operativen Schulterschluss mit Télé-Evolène und Arolla zugestimmt. Durch gemeinsame Materialbeschaffung und flexiblen Personalaustausch sollen die kleinen Stationen im Val d'Hérens wirtschaftlich stabilisiert werden.",
+        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=34620&st=180"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           9.2171807,
           46.849618
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "10.12.2026 02:03 Uhr",
         "name": "Flims–Laax–Falera",
         "headline": "Flims Laax Falera: Traditionsreiches Hotel Vorab schließt im Frühjahr 2027",
@@ -249,7 +267,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "10.12.2026 02:03 Uhr",
         "name": "Glungezer",
         "headline": "Glungezer: Schartenkogelbahn vor Fertigstellung und behördlicher Abnahme",
@@ -372,24 +390,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.4562373,
-          45.4781616
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "02.12.2026 02:03 Uhr",
-        "name": "Le Grand Domaine",
-        "headline": "Montagearbeiten am Seil der neuen 10er-Gondelbahn Combelouvière im Le Grand Domaine",
-        "summary": "Im Le Grand Domaine schreiten die Arbeiten an der neuen 10er-Gondelbahn Combelouvière zügig voran. Aktuell wird das Förderseil auf der gesamten Trasse eingezogen und gespannt, um den termingerechten Betriebsstart vorzubereiten.",
-        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=42968&st=60"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           6.2682259,
           45.2401623
         ]
@@ -484,17 +484,7 @@
         "headline": "Montgenèvre: Neuartige Sommerrodel-Transportgehänge an der Chalvet-Gondelbahn montiert",
         "summary": "An der neuen 10er-Gondelbahn Chalvet wurden bei Testläufen spezielle Transportgehänge gesichtet. Die Konstruktionen sollen den automatisierten Rücktransport der Sommerrodeln ermöglichen und unterstreichen die Ausrichtung auf einen zukunftsfähigen Ganzjahresbetrieb.",
         "source_url": "https://www.alpinforum.com/threads/5492/page-10",
-        "image_url": "https://www.alpinforum.com/attachments/image-webp.341990/",
-        "older_news": [
-          {
-            "recency": "weekly",
-            "timestamp": "02.12.2026 02:03 Uhr",
-            "headline": "Verzögerung bei der Sesselbahn Colletto Verde und Beschneiungsausbau in Claviere",
-            "summary": "Die Fertigstellung der versetzten 4er-Sesselbahn Colletto Verde in Claviere verzögert sich weiter. Während die Arbeiten am Lift ruhen, wurden im vergangenen Sommer umfangreiche Erneuerungen an der Beschneiungsanlage der Piste La Coche–Claviere umgesetzt.",
-            "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=41824&st=100",
-            "image_url": "https://www.remontees-mecaniques.net/galerie/pictures/3477e7ef-a6cf-4d47-a9b9-862401321380/10_1200.jpg"
-          }
-        ]
+        "image_url": "https://www.alpinforum.com/attachments/image-webp.341990/"
       }
     },
     {
@@ -507,12 +497,21 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "08.12.2026 02:03 Uhr",
+        "recency": "breaking",
+        "timestamp": "11.12.2026 02:03 Uhr",
         "name": "Oberengadin / St. Moritz",
-        "headline": "Engadin St. Moritz: Neue Lagalb-Pendelbahnkabine im frischen Design vorgestellt",
-        "summary": "Die Lagalbbahn erhält eine optisch runderneuerte Kabine. Nachdem ein Transportschaden während des Abladens für Gesprächsstoff sorgte, wurden nun Fotos des neuen Designs und der Testkabine veröffentlicht.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=812&start=125"
+        "headline": "Lagalb: Pendelbahn startet mit Dummy-Gegengewicht und 20-Minuten-Takt",
+        "summary": "Nachdem eine der beiden Kabinen der Lagalbbahn beim sommerlichen Rücktransport beschädigt wurde, kommt diesen Winter eine unbemannte Dummy-Kabine als reines Ausgleichsgewicht zum Einsatz. Der Personenverkehr wird mit nur einer Gondel abgewickelt, wodurch sich der Fahrplantakt auf 20 Minuten verlängert.",
+        "source_url": "https://www.alpinforum.com/threads/2535/page-107",
+        "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "08.12.2026 02:03 Uhr",
+            "headline": "Engadin St. Moritz: Neue Lagalb-Pendelbahnkabine im frischen Design vorgestellt",
+            "summary": "Die Lagalbbahn erhält eine optisch runderneuerte Kabine. Nachdem ein Transportschaden während des Abladens für Gesprächsstoff sorgte, wurden nun Fotos des neuen Designs und der Testkabine veröffentlicht.",
+            "source_url": "https://alpinfans.com/viewtopic.php?t=812&start=125"
+          }
+        ]
       }
     },
     {
@@ -559,6 +558,25 @@
         "headline": "Pitztal: Neue Beschneiung an der Rifflsee-Talabfahrt im Test",
         "summary": "Im Skigebiet Rifflsee läuft die neu installierte Schneeanlage entlang der Talabfahrt bereits auf Hochtouren, um rechtzeitig vor dem geplanten Teilbetrieb am 12. Dezember eine solide Pistenunterlage zu schaffen.",
         "source_url": "https://www.alpinforum.com/threads/72462/page-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.571827,
+          46.256767
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "11.12.2026 02:03 Uhr",
+        "name": "Ponte di Legno/Tonale/Presena Gletscher/Temù (Pontedilegno-Tonale)",
+        "headline": "Passo del Tonale: Neue 10er-Gondelbahn Malga Valbiolo vor Fertigstellung",
+        "summary": "Am Passo del Tonale biegt der Neubau der 10er-Gondelbahn Malga Valbiolo auf die Zielgerade ein. Die moderne Leitner-Umlaufbahn ersetzt die alte kuppelbare 4er-Sesselbahn und soll zur Wintersaison den Komfort für Anfänger und Skischulen maßgeblich verbessern.",
+        "source_url": "https://www.funiforum.org/funiforum/node/306463/page6",
+        "image_url": "https://www.funiforum.org/immagini_forum/26/20261210221600_4f8575cbad5044c5984b16eb8a8e9abe.jpeg"
       }
     },
     {
@@ -633,24 +651,6 @@
         "summary": "An der Talstation in Fiss wurde eine Demokabine der künftigen Möseralmbahn aufgestellt. Die neue Gondel soll Gästen einen ersten Eindruck vom Design und Komfort der geplanten Erneuerung vermitteln.",
         "source_url": "https://www.alpinforum.com/threads/3483/page-374",
         "image_url": "https://www.alpinforum.com/attachments/img_4934-webp.341733/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.2490297,
-          47.4578352
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "02.12.2026 02:03 Uhr",
-        "name": "SkiWelt Wilder Kaiser-Brixental",
-        "headline": "SkiWelt bereitet Großauftakt vor und diskutiert Salven-Erweiterung",
-        "summary": "Die SkiWelt Wilder Kaiser-Brixental startet mit einem umfangreichen Lift- und Pistenangebot in die neue Wintersaison. Parallel wird in der Community über eine künftige Gondelverlängerung von Brixen direkt auf die Hohe Salve diskutiert.",
-        "source_url": "https://www.alpinforum.com/threads/72688/page-2"
       }
     },
     {
@@ -766,7 +766,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "10.12.2026 02:03 Uhr",
         "name": "Matterhorn: Zermatt / Breuil-Cervinia / Valtournenche",
         "headline": "Zermatt: Neue 6er-Sesselbahn Patrullarve startet am 12. Dezember",
