@@ -158,7 +158,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "11.12.2026 02:03 Uhr",
         "name": "Elm",
         "headline": "Elm: Großprojekt für technische Beschneiung mit 120 Schneeerzeugern abgeschlossen",
@@ -194,7 +194,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "11.12.2026 02:03 Uhr",
         "name": "Espace Dent Blanche",
         "headline": "Espace Dent Blanche: Blanchalpe stimmt engerer Kooperation mit Evolène und Arolla zu",
@@ -218,43 +218,6 @@
         "headline": "Flims Laax Falera: Traditionsreiches Hotel Vorab schließt im Frühjahr 2027",
         "summary": "Eine Ära im regionalen Beherbergungsgewerbe geht zu Ende: Das über Generationen familiengeführte Hotel Vorab stellt mangels Nachfolge zum 29. März 2027 seinen Hotelbetrieb ein. Die beliebte hauseigene Pizzeria Veneziana bleibt Gästen jedoch weiterhin erhalten.",
         "source_url": "https://www.alpinforum.com/threads/1169/page-302"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          13.9143318,
-          46.69476
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "03.12.2026 02:03 Uhr",
-        "name": "Gerlitzen",
-        "headline": "Gerlitzen: Neue 10er-Kanzelbahn 2 im Winterbetrieb bewährt",
-        "summary": "Die neue Kanzelbahn 2 überzeugt als komfortable Wiederholungsbahn und sorgt für eine deutliche Komfortsteigerung im Skigebiet.",
-        "source_url": "https://www.alpinforum.com/threads/3461/page-22",
-        "image_url": "https://www.alpinforum.com/proxy.php?image=https%3A%2F%2Fimagizer.imageshack.com%2Fimg922%2F121%2FOLFIgk.jpg&hash=053d386ebe0119d0342b7e1d98cd7256"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          11.6656657,
-          46.8339065
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "03.12.2026 02:03 Uhr",
-        "name": "Gitschberg Jochtal",
-        "headline": "Gitschberg Jochtal: Neue Sechsersesselbahn Gitsch halbiert Fahrzeit",
-        "summary": "In Rio Pusteria geht die neue 6er-Sesselbahn Gitsch an den Start, welche die Fahrzeit zum Gipfel im Vergleich zur Altanlage halbiert.",
-        "source_url": "https://www.alpinforum.com/threads/196/page-17"
       }
     },
     {
@@ -309,24 +272,6 @@
         "headline": "Wurmberg Braunlage: Verkaufsabsicht für 4er-Sessellift Hexenritt signalisiert KSB-Neubau",
         "summary": "Nach der vollständigen Entschuldung prüft die Wurmberg Seilbahn den Verkauf der 4SB Hexenritt, um den Weg für eine leistungsstärkere 6er-Sesselbahn und den Ausbau der Sommernutzung einzuleiten.",
         "source_url": "https://www.alpinforum.com/threads/595/page-34"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          13.9982088,
-          47.8016337
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "03.12.2026 02:03 Uhr",
-        "name": "Kasberg / Grünau",
-        "headline": "Kasberg: Neue Eigentümer planen Ausbau der Beschneiungs-Infrastruktur",
-        "summary": "Nach der Übernahme durch die OÖ Seilbahnholding werden am Kasberg Investitionen in die Beschneiung und neue Verbindungskonzepte diskutiert.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=1054"
       }
     },
     {
@@ -497,7 +442,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "11.12.2026 02:03 Uhr",
         "name": "Oberengadin / St. Moritz",
         "headline": "Lagalb: Pendelbahn startet mit Dummy-Gegengewicht und 20-Minuten-Takt",
@@ -547,6 +492,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          10.2881895,
+          47.0097538
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "12.12.2026 02:03 Uhr",
+        "name": "Paznauntal / Ischgl–Samnaun",
+        "headline": "Paznaun: Neue Skibrücke entschärft Talabfahrt im Skigebiet See",
+        "summary": "Im Skigebiet See wurde eine neue Skibrücke über die Straße fertiggestellt. Skifahrer müssen am Ende der Talabfahrt nicht mehr abschnallen und die Fahrbahn queren, sondern gleiten direkt zur Talstation.",
+        "source_url": "https://www.alpinforum.com/threads/462/page-67"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.8776109,
           46.9096745
         ]
@@ -570,7 +533,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "11.12.2026 02:03 Uhr",
         "name": "Ponte di Legno/Tonale/Presena Gletscher/Temù (Pontedilegno-Tonale)",
         "headline": "Passo del Tonale: Neue 10er-Gondelbahn Malga Valbiolo vor Fertigstellung",
@@ -639,6 +602,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          8.0189339,
+          47.8563733
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "12.12.2026 02:03 Uhr",
+        "name": "Schwarzwald / Feldberg",
+        "headline": "Schwarzwald: Schlepplift Stübenwasen in Todtnauberg steht zum Verkauf",
+        "summary": "In Todtnauberg steht der 1.000 Meter lange Doppelmayr-Schlepplift Stübenwasen ab April 2027 zum Verkauf, was auf bevorstehende infrastrukturelle Veränderungen im Skigebiet hinweist.",
+        "source_url": "https://www.alpinforum.com/threads/68418/page-4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.5729763,
           47.0495139
         ]
@@ -658,6 +639,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.9646,
+          47.022277
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "12.12.2026 02:03 Uhr",
+        "name": "Silvretta Montafon",
+        "headline": "Partenen: Bürgerinitiative sichert Wiederinbetriebnahme des Lifinar-Lifts",
+        "summary": "Nachdem der traditionsreiche Dorflift Lifinar in Partenen jahrelang wegen Schneemangels stillstand, sorgt ein neu formiertes Beschneiungsteam für die Reaktivierung des beliebten Übungshangs.",
+        "source_url": "https://www.alpinforum.com/threads/72638/page-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           13.308631984828244,
           47.334001977900066
         ]
@@ -669,24 +668,6 @@
         "headline": "Snow Space Salzburg: Vorarbeiten zum Achterjet-Neubau und Start der neuen Grafenbergbahn",
         "summary": "Die neue Grafenbergbahn in Wagrain überzeugt im Praxisbetrieb mit hohem Tempo und einer spürbar entspannteren Anbindung an den G-Link. Zeitgleich zeichnen sich in Flachau an den Fundamenten bereits die leicht versetzten Stationen für den künftigen Achterjet ab.",
         "source_url": "https://www.alpinforum.com/threads/2511/page-162"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.4283177,
-          47.4846642
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "03.12.2026 02:03 Uhr",
-        "name": "St. Johann in Tirol / Harschbichl",
-        "headline": "St. Johann in Tirol: Neue 10er-Gondelbahn Jodlalmbahn geht in Betrieb",
-        "summary": "Ab dem 6. Dezember nimmt die brandneue 10er-Gondelbahn Jodlalmbahn in St. Johann in Tirol den durchgehenden Betrieb auf und ersetzt die alte Infrastruktur.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3996"
       }
     },
     {
@@ -735,6 +716,42 @@
         "summary": "In Val Cenis erhalten die Seilbahnstationen eine witterungsbeständige Aufwertung. Speziell beschichtete Metallpaneele mit naturgetreuer Holzimitation schützen die Gebäudestruktur und werten das alpine Erscheinungsbild der Stationen nachhaltig auf.",
         "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=16882&st=560",
         "image_url": "https://www.remontees-mecaniques.net/galerie/pictures/eb4fb66d-3116-4e05-b12a-45542c8e9d46/17_1200.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.8700009,
+          45.9230969
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "12.12.2026 02:03 Uhr",
+        "name": "Vallée de Chamonix",
+        "headline": "Chamonix: Neue 6er-Sesselbahn Col de Balme geht in Betrieb",
+        "summary": "Im Sektor Balme/Le Tour wird am 12. Dezember die neu errichtete kuppelbare 6er-Sesselbahn Col de Balme pünktlich für den Wintersportbetrieb freigegeben und optimiert die Verbindung am Pass.",
+        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=43458&st=60"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.276507,
+          46.1003545
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "12.12.2026 02:03 Uhr",
+        "name": "4 Vallées / Verbier",
+        "headline": "4 Vallées: Neue Kombibahn nach Savoleyres verbindet Verbier und La Tzoumaz",
+        "summary": "Am 12. Dezember nimmt die neue Télémixte-Bahn Esserts–Planards–Savoleyres ihren Betrieb auf. Die 2,7 Kilometer lange Anlage mit 6er-Sesseln und 10er-Gondeln schließt die historische Lücke zwischen Verbier und La Tzoumaz direkt auf Skiern ohne Skibusse.",
+        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=41319&st=100"
       }
     },
     {

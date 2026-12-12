@@ -128,16 +128,25 @@
         "headline": "Bad Kleinkirchheim: Kaiserwetter und griffiger Schnee am Brunnach",
         "summary": "Ausgezeichnete Bedingungen bei strahlendem Sonnenschein: Die Hänge an Brunnachalm, Spitzegg-, Wiesernock- und Schartenbahn bieten kompakte, griffige Pisten ohne Wartezeiten.",
         "source_url": "https://www.alpinforum.com/threads/72868/",
-        "image_url": "https://www.alpinforum.com/attachments/image-webp.340919/",
-        "older_news": [
-          {
-            "recency": "weekly",
-            "timestamp": "03.12.2026 02:03 Uhr",
-            "headline": "Bad Kleinkirchheim: Start in die Skisaison mit Hauptanlagen",
-            "summary": "Ab 4. Dezember starten unter anderem die Wiesernock- und Brunnachbahn sowie die Seen- und Schartenabfahrt in den Betrieb.",
-            "source_url": "https://www.alpinforum.com/threads/72822/"
-          }
+        "image_url": "https://www.alpinforum.com/attachments/image-webp.340919/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.1042528,
+          47.4657467
         ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "12.12.2026 02:03 Uhr",
+        "name": "Balderschwang – Hochschelpen / Riedberger Horn",
+        "headline": "Balderschwang & Grasgehren: Ausbau des Pistenangebots am Wochenende",
+        "summary": "Balderschwang öffnet ab Samstag die Schelpenbahn und den Höflelift. Im benachbarten Grasgehren ist die Hörnleabfahrt bis zum Gipfel präpariert und wird durch die Familienabfahrt ergänzt.",
+        "source_url": "https://www.alpinforum.com/threads/72794/"
       }
     },
     {
@@ -188,7 +197,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "11.12.2026 02:03 Uhr",
         "name": "3 Zinnen Dolomiten – Helm/Stiergarten/Rotwand/Kreuzbergpass",
         "headline": "3 Zinnen Dolomiten: Vollbetrieb mit Holzriese und schwarzer Talabfahrt Vierschach",
@@ -220,30 +229,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.9547281,
-          50.4291364
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "03.12.2026 02:03 Uhr",
-        "name": "Erzgebirge / Fichtelberg",
-        "headline": "Erzgebirge: Gelungener Auftakt und schrittweise Ausweitung des Liftangebots",
-        "summary": "Sehr gute Bedingungen in Eibenstock und bevorstehende Öffnungen in weiteren Teilgebieten erfreuen Wintersportler im Erzgebirge.",
-        "source_url": "https://www.alpinforum.com/threads/72645/page-2"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           11.6987026,
           46.4489728
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "11.12.2026 02:03 Uhr",
         "name": "Val di Fassa / Karerpass",
         "headline": "Val di Fassa: Ciampac-Talabfahrt in Bestform – Rosengarten-Talseite noch zu",
@@ -397,18 +388,35 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.756534,
-          47.27388
+          13.9982088,
+          47.8016337
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "03.12.2026 02:03 Uhr",
-        "name": "Kitzsteinhorn/Maiskogel – Kaprun",
-        "headline": "Kitzsteinhorn: Traumhafter Skitag bei wolkenlosem Himmel",
-        "summary": "Perfekt präparierte Gletscherpisten und der Einsatz der neuen Langwiedbahn überzeugen am Kapruner Hausberg.",
-        "source_url": "https://www.alpinforum.com/threads/72419/page-6",
-        "image_url": "https://www.alpinforum.com/attachments/20261202_084828-webp.340805/"
+        "recency": "breaking",
+        "timestamp": "12.12.2026 02:03 Uhr",
+        "name": "Kasberg / Grünau",
+        "headline": "Kasberg: Saisonstart mit EUB und Ochsenboden-Sesselbahn",
+        "summary": "Der Kasberg startet am Samstag in den Winterbetrieb: Geöffnet sind die 8er-Gondelbahn, die Gruppenumlaufbahn, die 4er-Sesselbahn Ochsenboden sowie die Pisten Ochsenboden direkt, Farrenau und Regenkar.",
+        "source_url": "https://www.alpinforum.com/threads/72818/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.3972359,
+          47.3664103
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "12.12.2026 02:03 Uhr",
+        "name": "Kitzbühel / Kirchberg",
+        "headline": "KitzSki: Durchgehende Skiverbindung von Tirol bis Salzburg geöffnet",
+        "summary": "Ab Samstag, 12. Dezember, nimmt die 3S-Bahn den Winterbetrieb auf und verbindet alle Skigebietsteile. Wintersportler können vom Hahnenkamm über Pengelstein und Jochberg bis zur Resterhöhe durchgehend auf Skiern abfahren.",
+        "source_url": "https://www.alpinforum.com/threads/72632/page-2"
       }
     },
     {
@@ -440,30 +448,12 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "11.12.2026 02:03 Uhr",
         "name": "Lauchernalp",
         "headline": "Lauchernalp: Tägliche Öffnung mit allen Bergbahnanlagen startet am Samstag",
         "summary": "Auf der Lauchernalp im Lötschental beginnt am Samstag der tägliche Winterskibetrieb. Dank ausreichender Schneelage gehen sämtliche Liftanlagen und Pisten des Gebiets gleichzeitig an den Start.",
         "source_url": "https://alpinfans.com/viewtopic.php?t=4210"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.2695375,
-          46.7741051
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "03.12.2026 02:03 Uhr",
-        "name": "Melchsee-Frutt",
-        "headline": "Melchsee-Frutt: Umfangreiches Pistenangebot zum Vorsaison-Auftakt",
-        "summary": "Zum Start am Wochenende öffnen nahezu sämtliche Sesselbahnen und Hauptpisten auf Melchsee-Frutt.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3954"
       }
     },
     {
@@ -483,25 +473,6 @@
         "summary": "Bei geringem Andrang startete das Nassfeld mit gutem Angebot in die Saison. Die neue Anlage an der Sonnleitn überzeugt auf ganzer Linie, am Gartnerkofel sind die Verhältnisse ideal, während am Rudnigsattel intensiv gewalzt wird.",
         "source_url": "https://www.alpinforum.com/threads/72869/",
         "image_url": "https://www.alpinforum.com/attachments/threema-20261204-113010-webp.340981/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          9.8392428,
-          46.4978958
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "03.12.2026 02:03 Uhr",
-        "name": "Oberengadin / St. Moritz",
-        "headline": "Oberengadin: Traumhafte Pistenverhältnisse auf Corviglia und Corvatsch",
-        "summary": "Hervorragend präparierte Hänge und bereits geöffnete Talabfahrten sorgen in St. Moritz für beste Bedingungen.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3903&start=25",
-        "image_url": "https://alpinfans.com/download/file.php?id=127193&mode=view"
       }
     },
     {
@@ -558,17 +529,7 @@
         "headline": "Hauser Kaibling & Planai: Griffiger Vormittag auf voller Pistenbreite",
         "summary": "Am Hauser Kaibling und auf der Planai überzeugten die geöffneten Pisten am Vormittag mit voller Breite und einer feinen Pulverauflage auf kompaktem Kunstschneefundament. An steileren Schattenhängen und auf stark frequentierten Talabfahrten traten am Nachmittag vermehrt abgerutschte Passagen zutage.",
         "source_url": "https://www.alpinforum.com/threads/72912/",
-        "image_url": "https://www.alpinforum.com/attachments/20261207_102221-webp.342214/",
-        "older_news": [
-          {
-            "recency": "weekly",
-            "timestamp": "03.12.2026 02:03 Uhr",
-            "headline": "Schladming 4-Berge: Durchgehende Skiverbindung startet am Wochenende",
-            "summary": "Auf Planai, Hauser Kaibling und Reiteralm herrscht bereits hervorragender Betrieb mit geöffneten Talabfahrten.",
-            "source_url": "https://alpinfans.com/viewtopic.php?t=4030",
-            "image_url": "https://media.alpinfans.com/live/67/20261202-161100-7dfd680e_l.jpg"
-          }
-        ]
+        "image_url": "https://www.alpinforum.com/attachments/20261207_102221-webp.342214/"
       }
     },
     {
@@ -695,7 +656,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "11.12.2026 02:03 Uhr",
         "name": "Sölden",
         "headline": "Sölden: Gute Bedingungen im Winterskigebiet bei sturmbedingter Gletschersperre",
@@ -714,7 +675,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "11.12.2026 02:03 Uhr",
         "name": "Sörenberg",
         "headline": "Sörenberg: Konzentriertes Pistenangebot im Sektor Eisee",
@@ -783,6 +744,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          10.8877611,
+          47.3989427
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "12.12.2026 02:03 Uhr",
+        "name": "Tiroler Zugspitz Arena",
+        "headline": "Tiroler Zugspitz Arena: Neuschnee-Saisonstart an Ehrwalder Alm und Grubigstein",
+        "summary": "Mit ergiebigem Neuschneezuwachs haben Ehrwald und Lermoos den Skibetrieb aufgenommen. Am Wochenende folgen Berwang und die Zugspitzbahn, während die Superskiwochen zusätzliche Preisvorteile bieten.",
+        "source_url": "https://www.alpinforum.com/threads/72922/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           11.5430879,
           46.2828775
         ]
@@ -830,18 +809,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.276507,
-          46.1003545
+          6.8776965,
+          48.0705772
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "03.12.2026 02:03 Uhr",
-        "name": "4 Vallées / Verbier",
-        "headline": "Verbier / 4 Vallées: Exzellente Bedingungen im Sektor Lac de Vaux",
-        "summary": "Griffiger Schnee, wenig Andrang und bestens fahrbare Pisten bieten auf Attelas und Lac de Vaux tollen Pistenspaß.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3918",
-        "image_url": "https://media.alpinfans.com/live/76/20261202-113907-ca15fb77_l.jpg"
+        "recency": "breaking",
+        "timestamp": "12.12.2026 02:03 Uhr",
+        "name": "Vosges",
+        "headline": "Vogesen: La Bresse Lispach öffnet erste Loipenkilometer",
+        "summary": "Trotz vorangegangener milder Westwetterlage startet La Bresse Lispach überraschend früh mit den ersten gespurten Langlaufloipen, die durch effektive technische Beschneiung gesichert wurden.",
+        "source_url": "https://alpinfans.com/viewtopic.php?t=4114"
       }
     },
     {
