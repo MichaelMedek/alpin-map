@@ -6,24 +6,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.5161584,
-          46.462958
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "05.12.2026 02:03 Uhr",
-        "name": "Adelboden-Lenk",
-        "headline": "Adelboden-Lenk: Hauptgebiet nimmt Betrieb auf",
-        "summary": "Das Skigebiet Adelboden-Lenk ist offiziell mit seinen zentralen Anlagen gestartet. Die Sektoren Aebi sowie Chuenisbärgli und Luegli folgen planmäßig am 12. bzw. 19. Dezember.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3955"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           11.9436461,
           46.9882921
         ]
@@ -55,24 +37,6 @@
         "summary": "Mit der Zuschaltung von Bettmeralp und Riederalp ist die Aletsch Arena in den Verbundbetrieb gestartet. Trotz milder Temperaturen präsentieren sich die Pisten an Moosfluh, Blausee und Bettmerhorn kompakt und griffig. Auf der Fiescheralp läuft der Vierersessel Flesch mit breitem Pistenangebot, während in den tiefen Lagen unter 1.900 Metern noch Naturschnee fehlt.",
         "source_url": "https://alpinfans.com/viewtopic.php?t=3909",
         "image_url": "https://media.alpinfans.com/studio/255/20261205-215511-59a75c74_l.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.0699443,
-          45.092401
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "05.12.2026 02:03 Uhr",
-        "name": "Alpe d'Huez",
-        "headline": "Alpe d'Huez: Starker Auftakt mit 39 Liften und Sarenne",
-        "summary": "Alpe d'Huez meldet einen beeindruckenden Saisonstart: Direkt zum Auftakt gehen 39 Lifte und 52 Pisten in Betrieb, darunter auch die berühmte 16 Kilometer lange Sarenne-Abfahrt.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=4315"
       }
     },
     {
@@ -122,13 +86,13 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "05.12.2026 02:03 Uhr",
+        "recency": "breaking",
+        "timestamp": "13.12.2026 02:03 Uhr",
         "name": "Bad Kleinkirchheim",
-        "headline": "Bad Kleinkirchheim: Kaiserwetter und griffiger Schnee am Brunnach",
-        "summary": "Ausgezeichnete Bedingungen bei strahlendem Sonnenschein: Die Hänge an Brunnachalm, Spitzegg-, Wiesernock- und Schartenbahn bieten kompakte, griffige Pisten ohne Wartezeiten.",
-        "source_url": "https://www.alpinforum.com/threads/72868/",
-        "image_url": "https://www.alpinforum.com/attachments/image-webp.340919/"
+        "headline": "Bad Kleinkirchheim: Traumhafte Kulisse und breites Pistenangebot in den Nockbergen",
+        "summary": "Bei wolkenlosem Himmel und kalten Temperaturen sind zentrale Anlagen wie Brunnachalm-, Spitzegg- und Nockalmbahn in Betrieb. Die Pisten zeigen sich hervorragend präpariert, während an weiteren Verbindungsabfahrten bereits beschneit wird.",
+        "source_url": "https://www.alpinforum.com/threads/72929/",
+        "image_url": "https://www.alpinforum.com/attachments/img_2431-webp.342418/"
       }
     },
     {
@@ -141,12 +105,31 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "12.12.2026 02:03 Uhr",
         "name": "Balderschwang – Hochschelpen / Riedberger Horn",
         "headline": "Balderschwang & Grasgehren: Ausbau des Pistenangebots am Wochenende",
         "summary": "Balderschwang öffnet ab Samstag die Schelpenbahn und den Höflelift. Im benachbarten Grasgehren ist die Hörnleabfahrt bis zum Gipfel präpariert und wird durch die Familienabfahrt ergänzt.",
         "source_url": "https://www.alpinforum.com/threads/72794/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.7529301,
+          47.1166893
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "13.12.2026 02:03 Uhr",
+        "name": "Brandnertal",
+        "headline": "Brandnertal: Gute Schneelage am Loischkopf und Vollgas-Beschneiung",
+        "summary": "Am Loisch liegen bis zu 80 Zentimeter Schnee, sodass die Pisten trotz noch unruhiger Passagen eine solide Frühwinterbasis aufweisen. Am Bürserberg läuft die technische Beschneiung auf Hochtouren, um Verbindungswege zu schließen.",
+        "source_url": "https://www.alpinforum.com/threads/72754/",
+        "image_url": "https://www.alpinforum.com/attachments/26909-webp.342361/"
       }
     },
     {
@@ -229,6 +212,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.4810866,
+          46.025975
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "13.12.2026 02:03 Uhr",
+        "name": "Espace Dent Blanche",
+        "headline": "Espace Dent Blanche: Herrlicher Neuschneeauftakt in Arolla",
+        "summary": "Frischer Naturschnee sorgt in Arolla für hochwinterliche Verhältnisse. Neben den Loipen in Satarma sind die Skilifte Fontanesses 1 bis 3 und Torrent sowie die Hauptabfahrten mit griffigem Pulverschnee im oberen Bereich geöffnet.",
+        "source_url": "https://www.alpinforum.com/threads/72574/",
+        "image_url": "https://www.alpinforum.com/attachments/img_4047-webp.342423/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           11.6987026,
           46.4489728
         ]
@@ -279,13 +281,13 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "05.12.2026 02:03 Uhr",
+        "recency": "breaking",
+        "timestamp": "13.12.2026 02:03 Uhr",
         "name": "Flims–Laax–Falera",
-        "headline": "LAAX: Schmale Pistenbänder und selektives Angebot",
-        "summary": "Ernüchternder Auftakt in Laax mit harten, schmalen Pistenabschnitten nach Curnius und Plaun. Mutta und die Talabfahrten bleiben mangels Schnee geschlossen, Nagens geht am Samstag zusätzlich in Betrieb.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3901&start=125",
-        "image_url": "https://alpinfans.com/download/file.php?id=127288&mode=view"
+        "headline": "Flims Laax Falera: Rund ein Meter Schnee und Vorbereitung der Höhenpisten",
+        "summary": "Rund ein Meter Schnee an den Messstationen sorgt für tiefe Winterlandschaften. Während Routen wie Stretg und Alp Dado bereits intensiv befahren werden, laufen an Sektoren wie Treis Palas und La Siala Ost die Grundpräparierungen.",
+        "source_url": "https://alpinfans.com/viewtopic.php?t=3901&start=150",
+        "image_url": "https://media.alpinfans.com/live/140/20261212-095237-a029b9ad_l.jpg"
       }
     },
     {
@@ -305,6 +307,25 @@
         "summary": "Am Flumserberg boten die präparierten Pisten am frühen Vormittag guten Halt, konzentrierten den Besucherstrom mangels offener Nebenabfahrten jedoch spürbar auf wenige Trassen. Am Leist und in unbeschneiten Lagen wird der angekündigte Neuschnee dringend gebraucht.",
         "source_url": "https://alpinfans.com/viewtopic.php?t=3961",
         "image_url": "https://media.alpinfans.com/live/288/20261208-095514-ff98390d_l.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6656657,
+          46.8339065
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "13.12.2026 02:03 Uhr",
+        "name": "Gitschberg Jochtal",
+        "headline": "Gitschberg Jochtal: Nahezu Vollbetrieb bei sonnigem Winterwetter",
+        "summary": "Das Skigebiet präsentiert sich mit geöffneten Hauptabfahrten und ganztägigem Sonnenschein. Auf kompakter, harter Maschinenschneeunterlage bieten die modernen Sesselbahnen und Gondeln beste Bedingungen bei flotter Pistenbeschaffenheit.",
+        "source_url": "https://www.alpinforum.com/threads/72932/",
+        "image_url": "https://www.alpinforum.com/attachments/110830-webp.342491/"
       }
     },
     {
@@ -350,6 +371,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          11.6648069,
+          47.0857251
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "13.12.2026 02:03 Uhr",
+        "name": "Hintertuxer Gletscher",
+        "headline": "Hintertuxer Gletscher: Frischer Schnee, eisige Höhengrade und offene Eggalm-Runde",
+        "summary": "Nach starkem Schneefall und Wind waren die Hänge am Vormittag weich und schnell zerfahren mit teils eisigen Untergründen. Bei extrem frostigen Temperaturen auf dem Gletscher ist auch die Verbindung zur Eggalm befahrbar.",
+        "source_url": "https://www.alpinforum.com/threads/72464/page-6"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           12.908973,
           47.389699
         ]
@@ -369,31 +408,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.9613132,
-          46.5852463
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "05.12.2026 02:03 Uhr",
-        "name": "Jungfrau Region",
-        "headline": "Mürren-Schilthorn: Kanonenrohr bis ins Tal nach Mürren fahrbar",
-        "summary": "In den Hochlagen am Schilthorn herrschen weiterhin sehr gute, griffige Schneeverhältnisse. Dank technischer Beschneiung ist die anspruchsvolle Kanonenrohr-Piste (Nr. 16) bis nach Mürren bereits freigegeben.",
-        "source_url": "https://www.alpinforum.com/threads/72493/page-2",
-        "image_url": "https://media.alpinfans.com/studio/255/20261204-213431-4ef0126d_l.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           13.9982088,
           47.8016337
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "12.12.2026 02:03 Uhr",
         "name": "Kasberg / Grünau",
         "headline": "Kasberg: Saisonstart mit EUB und Ochsenboden-Sesselbahn",
@@ -411,7 +431,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "12.12.2026 02:03 Uhr",
         "name": "Kitzbühel / Kirchberg",
         "headline": "KitzSki: Durchgehende Skiverbindung von Tirol bis Salzburg geöffnet",
@@ -461,18 +481,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.2745415,
-          46.5638824
+          9.0691602,
+          46.7235762
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "05.12.2026 02:03 Uhr",
-        "name": "Nassfeld",
-        "headline": "Nassfeld: Entspannter Eröffnungstag mit neuer Sonnleitn-Bahn",
-        "summary": "Bei geringem Andrang startete das Nassfeld mit gutem Angebot in die Saison. Die neue Anlage an der Sonnleitn überzeugt auf ganzer Linie, am Gartnerkofel sind die Verhältnisse ideal, während am Rudnigsattel intensiv gewalzt wird.",
-        "source_url": "https://www.alpinforum.com/threads/72869/",
-        "image_url": "https://www.alpinforum.com/attachments/threema-20261204-113010-webp.340981/"
+        "recency": "breaking",
+        "timestamp": "13.12.2026 02:03 Uhr",
+        "name": "Obersaxen / Mundaun / Val Lumnezia",
+        "headline": "Obersaxen Mundaun: Gelungener Saisonauftakt und Vorbereitung nach Vella",
+        "summary": "Schönste Winterstimmung empfing Skifahrer zum Saisonstart auf griffigen Pisten, die nachmittags leicht anzogen. An der Verbindung in Richtung Vella wird intensiv beschneit, um das Pistennetz zum kommenden Wochenende nahtlos zu erweitern.",
+        "source_url": "https://alpinfans.com/viewtopic.php?t=3999",
+        "image_url": "https://alpinfans.com/download/file.php?id=127943&mode=view"
       }
     },
     {
@@ -548,17 +568,7 @@
         "headline": "Nordschwarzwald: Reiner Maschinenschnee-Genuss am Seibelseckle über dem Nebelmeer",
         "summary": "Am Seibelseckle hat der Skibetrieb auf einer rund 25 cm starken Maschinenschneeauflage begonnen. Wintersportler profitierten bei einer ausgeprägten Inversionswetterlage von wolkenlosem Himmel über dem Hochnebel und völlig leeren Pisten ohne jede Wartezeit, während am benachbarten Unterstmatt die Beschneier für das kommende Wochenende vorarbeiten.",
         "source_url": "https://alpinfans.com/viewtopic.php?t=4099",
-        "image_url": "https://alpinfans.com/imageproxy/6aa2479a174ab178a6c5393794a44d7037e5403c/687474703a2f2f7777772e6861727a77696e7465722e64652f616c70696e666f72756d2f73656962656c7365636b6c652f32365f31325f30355f73656962656c7365636b6c655f30312e6a7067",
-        "older_news": [
-          {
-            "recency": "weekly",
-            "timestamp": "05.12.2026 02:03 Uhr",
-            "headline": "Feldberg: Lkw-Schneetransporte sichern das Kinderland",
-            "summary": "Um Skikurse vor den Feiertagen abzusichern, transportieren Lastwagen rund 500 Kubikmeter überschüssigen Kunstschnee von der Hochfirstschanze in Titisee direkt an den Resilift auf den Feldberg.",
-            "source_url": "https://www.alpinforum.com/threads/72701/page-6",
-            "image_url": "https://www.alpinforum.com/proxy.php?image=https%3A%2F%2Fimages.swr.de%2Fimage%2F8688b0b9-88a9-477c-b550-4b003c970ae9%2FAAABokI3xgM%2FAAABknV5FpI%2F16x9-L%2Fschneetransport-titsee-feldberg-100.jpg&hash=8e0c2dfed18cdc9b8a46846f3d16f92f&return_error=1"
-          }
-        ]
+        "image_url": "https://alpinfans.com/imageproxy/6aa2479a174ab178a6c5393794a44d7037e5403c/687474703a2f2f7777772e6861727a77696e7465722e64652f616c70696e666f72756d2f73656962656c7365636b6c652f32365f31325f30355f73656962656c7365636b6c655f30312e6a7067"
       }
     },
     {
@@ -707,24 +717,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.5842617,
-          46.5280433
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "05.12.2026 02:03 Uhr",
-        "name": "Sulden am Ortler / Solda all'Ortles",
-        "headline": "Sulden am Ortler: Kanzelbahn erweitert Pistenangebot",
-        "summary": "Im hochalpinen Sulden nimmt ab Samstag die Kanzelbahn den regulären Skibetrieb auf und ergänzt das bestehende Angebot am Madritschgebiet.",
-        "source_url": "https://www.alpinforum.com/threads/72466/page-3"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           10.559721,
           47.4939211
         ]
@@ -749,12 +741,31 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "12.12.2026 02:03 Uhr",
         "name": "Tiroler Zugspitz Arena",
         "headline": "Tiroler Zugspitz Arena: Neuschnee-Saisonstart an Ehrwalder Alm und Grubigstein",
         "summary": "Mit ergiebigem Neuschneezuwachs haben Ehrwald und Lermoos den Skibetrieb aufgenommen. Am Wochenende folgen Berwang und die Zugspitzbahn, während die Superskiwochen zusätzliche Preisvorteile bieten.",
         "source_url": "https://www.alpinforum.com/threads/72922/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.8700009,
+          45.9230969
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "13.12.2026 02:03 Uhr",
+        "name": "Vallée de Chamonix",
+        "headline": "Vallée de Chamonix: Abwechslungsreicher Wintertag in Brévent-Flégère",
+        "summary": "Die Höhenabfahrten unterhalb der Felsnadeln präsentieren sich in gutem Zustand. Während die rote Piste präpariert ist, bietet die schwarze Floria puren Tiefschneegenuss für sportliche Fahrer vor spektakulärer Mont-Blanc-Kulisse.",
+        "source_url": "https://alpinfans.com/viewtopic.php?t=4246",
+        "image_url": "https://alpinfans.com/download/file.php?id=127909&mode=view"
       }
     },
     {
@@ -814,30 +825,12 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "12.12.2026 02:03 Uhr",
         "name": "Vosges",
         "headline": "Vogesen: La Bresse Lispach öffnet erste Loipenkilometer",
         "summary": "Trotz vorangegangener milder Westwetterlage startet La Bresse Lispach überraschend früh mit den ersten gespurten Langlaufloipen, die durch effektive technische Beschneiung gesichert wurden.",
         "source_url": "https://alpinfans.com/viewtopic.php?t=4114"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.7376171,
-          47.3293614
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "05.12.2026 02:03 Uhr",
-        "name": "Zell am See / Schmittenhöhe",
-        "headline": "Schmittenhöhe: Saisonstart mit areitXpress und Kapellenbahn",
-        "summary": "In Zell am See wurde der Skibetrieb mit den Hauptanlagen areitXpress, trassXpress, Breiteck-, Ketting- und der verlängerten Kapellenbahn aufgenommen. Die Glocknerbahn folgt am Wochenende, die weiteren Talzubringer Mitte Dezember.",
-        "source_url": "https://www.alpinforum.com/threads/72870/"
       }
     },
     {
@@ -856,25 +849,6 @@
         "headline": "Matterhorn Ski Paradise: Piste Reine Blanche bis Valtournenche geöffnet",
         "summary": "Im italienischen Gebietsteil wurde die Abfahrt Reine Blanche freigegeben, womit der tiefste Punkt des zusammenhängenden Skigebiets befahrbar ist. Die obere Ventina bleibt wegen Geländepräparierung in Arbeit.",
         "source_url": "https://www.alpinforum.com/threads/72469/page-3"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          11.8641909,
-          47.1671149
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "05.12.2026 02:03 Uhr",
-        "name": "Zillertal 3000",
-        "headline": "Mayrhofen: Top-Pistenverhältnisse an Penken und Horberg",
-        "summary": "Dank intensiver Maschinenschneeproduktion präsentieren sich die Pisten an Penken und Horberg brettleben und griffig. Auch die Harakiri ist bereits grundpräpariert und der Devils Run steht kurz vor der Freigabe.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3991",
-        "image_url": "https://media.alpinfans.com/live/216/20261204-122011-31674d39_l.jpg"
       }
     }
   ]
