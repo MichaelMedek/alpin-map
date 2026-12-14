@@ -30,13 +30,22 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "08.12.2026 02:03 Uhr",
+        "recency": "breaking",
+        "timestamp": "14.12.2026 02:03 Uhr",
         "name": "Alta Badia",
-        "headline": "Alta Badia: Zusätzliche Pistenvariante am Arlara umgeht den oberen Steilhang",
-        "summary": "Wintersportler in Alta Badia berichten von einer reaktivierten Pistenvariante an der Sesselbahn Arlara. Die Umfahrung ermöglicht eine entspanntere Abfahrt am oberen Steilstück und entlastet das bisherige Nadelöhr.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=172&start=25",
-        "image_url": "https://alpinfans.com/download/file.php?id=127665&mode=view"
+        "headline": "Alta Badia: Fundamentarbeiten für Neubau der Kabinenbahn Piz Sorega angelaufen",
+        "summary": "In San Cassiano kündigen sich große Infrastruktur-Investitionen an: Vor der Bergstation wurden erste Betonarbeiten für die Tal- und Bergstationsbereiche ausgeführt und Infotafeln für den geplanten Neubau der Piz-Sorega-Umlaufbahn durch Leitner mit einer Förderkapazität von 4.330 Personen pro Stunde aufgestellt.",
+        "source_url": "https://www.funiforum.org/funiforum/node/215834/page8",
+        "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "08.12.2026 02:03 Uhr",
+            "headline": "Alta Badia: Zusätzliche Pistenvariante am Arlara umgeht den oberen Steilhang",
+            "summary": "Wintersportler in Alta Badia berichten von einer reaktivierten Pistenvariante an der Sesselbahn Arlara. Die Umfahrung ermöglicht eine entspanntere Abfahrt am oberen Steilstück und entlastet das bisherige Nadelöhr.",
+            "source_url": "https://alpinfans.com/viewtopic.php?t=172&start=25",
+            "image_url": "https://alpinfans.com/download/file.php?id=127665&mode=view"
+          }
+        ]
       }
     },
     {
@@ -44,17 +53,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.5660244,
-          46.7548885
+          6.4239011,
+          45.9043659
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "06.12.2026 02:03 Uhr",
-        "name": "Arosa Lenzerheide",
-        "headline": "Arosa Lenzerheide: Tschuggen-Ost-Sesselbahn für Biketransport im Gespräch",
-        "summary": "Die Arosa Bergbahnen prüfen die technische Umrüstung der Sesselbahn Tschuggen Ost für den Mountainbike-Transport, um die neu entstehenden Bike-Trails am Tschuggen zu erschließen. Gleichzeitig wurde bestätigt, dass das vor einigen Jahren diskutierte Hotel- und Resortprojekt an der Talstation des Hörnli Express endgültig ad acta gelegt wurde.",
-        "source_url": "https://www.alpinforum.com/threads/2017/page-85"
+        "recency": "breaking",
+        "timestamp": "14.12.2026 02:03 Uhr",
+        "name": "Aravis",
+        "headline": "Aravis: Öffentliche Auflage für Ersatz der Sesselbahn Terre Rouge in Le Grand-Bornand",
+        "summary": "Die Bergbahnen von Le Grand-Bornand treiben die Modernisierung voran: Vom 11. Januar bis 12. Februar findet die öffentliche Untersuchung für den Ersatz des Sessellifts Terre Rouge sowie die umfassende Neuprofilierung und Anpassung der Piste du Lac statt.",
+        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=5553&st=3880"
       }
     },
     {
@@ -67,11 +76,11 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "06.12.2026 02:03 Uhr",
+        "recency": "breaking",
+        "timestamp": "14.12.2026 02:03 Uhr",
         "name": "Bad Kleinkirchheim",
-        "headline": "Bad Kleinkirchheim: Priedröflift weicht moderner 6er-Sesselbahn mit Gipfelverlängerung",
-        "summary": "In Bad Kleinkirchheim stehen die Modernisierungsentscheidungen fest: Im kommenden Jahr soll der Priedröflift durch eine moderne Sechsersesselbahn ersetzt werden, deren Bergstation rund 150 Meter höher bis unmittelbar an das Gipfelkreuz führt. Die Anlage wird technisch für eine spätere Umrüstung zur Kombibahn vorbereitet und durch eine neue Piste ergänzt, während der Hirschsprunglift gestrichen wird.",
+        "headline": "Bad Kleinkirchheim: Zukunftspläne für Priedröf-Kombibahn und Hotelprojekt",
+        "summary": "In Bad Kleinkirchheim zeichnen sich konkrete Weichenstellungen ab: Lokale Planungen sehen für 2027 den Bau einer modernen Kombibahn anstelle des Priedröflifts mit Sesseln und Gondeln sowie eines neuen Speicherteichs vor, während die Nockalmbahn durch ein Hotel- und Chalet-Projekt langfristig gesichert werden soll.",
         "source_url": "https://www.alpinforum.com/threads/748/page-55"
       }
     },
@@ -91,24 +100,6 @@
         "headline": "Balderschwang: Gemeinde übernimmt Mehrheit und plant Fusion mit Grasgehren",
         "summary": "Die Gemeinde Balderschwang hat als Mehrheitsgesellschafter die Führung der Bergbahnen übernommen, um die Zukunft des Gebiets abzusichern. Zugleich wird die geplante Fusion mit dem Nachbarskigebiet Grasgehren am Riedberger Horn weiter vorangetrieben.",
         "source_url": "https://www.alpinforum.com/threads/12782/page-28"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.9984978,
-          46.9392639
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "06.12.2026 02:03 Uhr",
-        "name": "Braunwald",
-        "headline": "Braunwald: Akute Finanznot stoppt Winterbetrieb der Sportbahnen",
-        "summary": "Die Sportbahnen Braunwald können die Wintersaison mangels finanzieller Mittel vorerst nicht aufnehmen. Da die nötige Liquidität fehlt, bleiben die verbliebenen Liftanlagen im Glarner Traditionsgebiet vorerst stillgelegt. In der Community herrscht großes Bedauern über die sich zuspitzende Krise des autofreien Höhenkurorts.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3607&start=50"
       }
     },
     {
@@ -185,7 +176,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "13.12.2026 02:03 Uhr",
         "name": "Val di Fassa / Karerpass",
         "headline": "Val di Fassa: Neue 10er-Gondelbahn Col de Valvacin am Buffaure eröffnet",
@@ -272,17 +263,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.0234047,
-          47.2136222
+          11.958311,
+          46.7387791
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "06.12.2026 02:03 Uhr",
-        "name": "Kühtai",
-        "headline": "Kühtai: Neue alpine Photovoltaikanlage liefert drei Millionen Kilowattstunden Sonnenstrom",
-        "summary": "Die Bergbahnen Kühtai haben auf 2.350 Metern Seehöhe eine großflächige Photovoltaikanlage in Betrieb genommen. Das hochalpine Sonnenkraftwerk soll jährlich rund drei Millionen Kilowattstunden Strom erzeugen – etwa 60 Prozent davon während des Winterhalbjahrs, wenn der Energiebedarf für Seilbahnen und Beschneiung im Skigebiet am höchsten ist.",
-        "source_url": "https://www.alpinforum.com/threads/1610/page-21"
+        "recency": "breaking",
+        "timestamp": "14.12.2026 02:03 Uhr",
+        "name": "Kronplatz / Plan de Corones",
+        "headline": "Kronplatz: Neue Sesselbahn Dolomiti schließt und verriegelt Wetterschutzhauben automatisch",
+        "summary": "Am Kronplatz sorgt die neue Sesselbahn Dolomiti für technische Diskussionen: Die Sessel verfügen über automatische Schließbügel und zwangsverriegelnde Hauben, die während der Fahrt geschlossen bleiben und Wind sowie Kälte zuverlässig abhalten.",
+        "source_url": "https://alpinfans.com/viewtopic.php?t=816&start=25",
+        "image_url": "https://alpinfans.com/download/file.php?id=128017&mode=view"
       }
     },
     {
@@ -500,13 +492,20 @@
       },
       "properties": {
         "recency": "breaking",
-        "timestamp": "13.12.2026 02:03 Uhr",
+        "timestamp": "14.12.2026 02:03 Uhr",
         "name": "Schwarzwald / Feldberg",
-        "headline": "Nordschwarzwald: Innenausbau der neuen Gastronomie am Seibelseckle verzögert sich",
-        "summary": "Das neu errichtete Gastronomiegebäude am Skilift Seibelseckle befindet sich weiterhin im fortgeschrittenen Innenausbau. Beobachter vor Ort bezweifeln, dass die Eröffnung wie ursprünglich erhofft noch vor dem Weihnachtswochenende erfolgen kann.",
-        "source_url": "https://www.alpinforum.com/threads/72735/page-4",
-        "image_url": "https://www.alpinforum.com/proxy.php?image=http%3A%2F%2Fwww.harzwinter.de%2Falpinforum%2Fseibelseckle%2F26_12_12_seibelseckle_01.jpg&hash=bbba9065e7a76ba501eadd1c33049060",
+        "headline": "Südschwarzwald: Gemeinde Wieden übernimmt zwei Skilifte am Wiedener Eck",
+        "summary": "Die Gemeinde Wieden rettet wichtige Teile des Verbundskigebiets Münstertal-Wieden und hat den Wiedener Eck-Lift sowie den Rollspitzlift erworben, um sie künftig in Eigenregie mit dem bisherigen Liftpersonal weiterzubetreiben, während das Restgebiet als Skilift Münstertal-Heidstein firmiert.",
+        "source_url": "https://www.alpinforum.com/threads/72935/",
         "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "13.12.2026 02:03 Uhr",
+            "headline": "Nordschwarzwald: Innenausbau der neuen Gastronomie am Seibelseckle verzögert sich",
+            "summary": "Das neu errichtete Gastronomiegebäude am Skilift Seibelseckle befindet sich weiterhin im fortgeschrittenen Innenausbau. Beobachter vor Ort bezweifeln, dass die Eröffnung wie ursprünglich erhofft noch vor dem Weihnachtswochenende erfolgen kann.",
+            "source_url": "https://www.alpinforum.com/threads/72735/page-4",
+            "image_url": "https://www.alpinforum.com/proxy.php?image=http%3A%2F%2Fwww.harzwinter.de%2Falpinforum%2Fseibelseckle%2F26_12_12_seibelseckle_01.jpg&hash=bbba9065e7a76ba501eadd1c33049060"
+          },
           {
             "recency": "weekly",
             "timestamp": "12.12.2026 02:03 Uhr",
@@ -611,7 +610,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "13.12.2026 02:03 Uhr",
         "name": "Val Cenis",
         "headline": "Val Cenis: Umbau der Kombibahn Ramasse im finalen Testbetrieb",
@@ -664,25 +663,6 @@
         "headline": "4 Vallées: Neue Kombibahn nach Savoleyres verbindet Verbier und La Tzoumaz",
         "summary": "Am 12. Dezember nimmt die neue Télémixte-Bahn Esserts–Planards–Savoleyres ihren Betrieb auf. Die 2,7 Kilometer lange Anlage mit 6er-Sesseln und 10er-Gondeln schließt die historische Lücke zwischen Verbier und La Tzoumaz direkt auf Skiern ohne Skibusse.",
         "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=41319&st=100"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.7376171,
-          47.3293614
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "06.12.2026 02:03 Uhr",
-        "name": "Zell am See / Schmittenhöhe",
-        "headline": "Schmittenhöhe: Neue Kapellenbahn und breite Familienpiste überzeugen im Ersteinsatz",
-        "summary": "Auf der Schmittenhöhe in Zell am See wurde die neue Kapellenbahn in Betrieb genommen. Die moderne Sesselbahn erschließt einen neu angelegten, großzügig trassierten Pistenabschnitt. Entgegen anfänglicher Befürchtungen im Forum erweist sich der Hang als angenehm breit und mäßig geneigt, sodass auch weniger geübte Wintersportler ihn problemlos bewältigen können.",
-        "source_url": "https://www.alpinforum.com/threads/1404/page-69",
-        "image_url": "https://www.alpinforum.com/attachments/img_4837-webp.341213/"
       }
     },
     {
