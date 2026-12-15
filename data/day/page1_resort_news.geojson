@@ -30,7 +30,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "14.12.2026 02:03 Uhr",
         "name": "Alta Badia",
         "headline": "Alta Badia: Fundamentarbeiten für Neubau der Kabinenbahn Piz Sorega angelaufen",
@@ -58,7 +58,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "14.12.2026 02:03 Uhr",
         "name": "Aravis",
         "headline": "Aravis: Öffentliche Auflage für Ersatz der Sesselbahn Terre Rouge in Le Grand-Bornand",
@@ -76,7 +76,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "14.12.2026 02:03 Uhr",
         "name": "Bad Kleinkirchheim",
         "headline": "Bad Kleinkirchheim: Zukunftspläne für Priedröf-Kombibahn und Hotelprojekt",
@@ -226,74 +226,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.6182077,
-          51.7565187
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "07.12.2026 02:03 Uhr",
-        "name": "Harz / Wurmberg",
-        "headline": "Wurmberg Braunlage: Verkaufsabsicht für 4er-Sessellift Hexenritt signalisiert KSB-Neubau",
-        "summary": "Nach der vollständigen Entschuldung prüft die Wurmberg Seilbahn den Verkauf der 4SB Hexenritt, um den Weg für eine leistungsstärkere 6er-Sesselbahn und den Ausbau der Sommernutzung einzuleiten.",
-        "source_url": "https://www.alpinforum.com/threads/595/page-34"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.3972359,
-          47.3664103
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "07.12.2026 02:03 Uhr",
-        "name": "Kitzbühel / Kirchberg",
-        "headline": "KitzSki: Neuer Skitunnel am Jufenhang entlastet Nadelöhr zur Brunn-Abfahrt",
-        "summary": "Am Jufenhang wurde ein rund 60 Meter langer Skitunnel fertiggestellt. Er führt direkt vom Ziehweg unterhalb des Jufens auf die blaue Brunn-Abfahrt und verbessert den Verkehrsfluss im Gebiet.",
-        "source_url": "https://www.alpinforum.com/threads/33/page-216",
-        "image_url": "https://www.alpinforum.com/attachments/img_1588-webp.341646/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           11.958311,
           46.7387791
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "14.12.2026 02:03 Uhr",
         "name": "Kronplatz / Plan de Corones",
         "headline": "Kronplatz: Neue Sesselbahn Dolomiti schließt und verriegelt Wetterschutzhauben automatisch",
         "summary": "Am Kronplatz sorgt die neue Sesselbahn Dolomiti für technische Diskussionen: Die Sessel verfügen über automatische Schließbügel und zwangsverriegelnde Hauben, die während der Fahrt geschlossen bleiben und Wind sowie Kälte zuverlässig abhalten.",
         "source_url": "https://alpinfans.com/viewtopic.php?t=816&start=25",
         "image_url": "https://alpinfans.com/download/file.php?id=128017&mode=view"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.7681269,
-          46.8298662
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "07.12.2026 02:03 Uhr",
-        "name": "Lienz: Zettersfeld / Hochstein",
-        "headline": "Zettersfeld Lienz: Pistenplan erstrahlt in modernem Design",
-        "summary": "Die Skigebiete am Lienz Zettersfeld haben ihren Pistenplan grafisch komplett überarbeitet und präsentieren die Abfahrten nun in einer übersichtlichen, modernen Panoramakarte.",
-        "source_url": "https://www.alpinforum.com/threads/2581/page-15",
-        "image_url": "https://vcdn.bergfex.at/images/resized/da/1998491e193720da_848c6fc1377c3ba4@2x.jpg"
       }
     },
     {
@@ -343,13 +287,22 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "09.12.2026 02:03 Uhr",
+        "recency": "breaking",
+        "timestamp": "15.12.2026 02:04 Uhr",
         "name": "Montgenèvre / Via Lattea",
-        "headline": "Montgenèvre: Neuartige Sommerrodel-Transportgehänge an der Chalvet-Gondelbahn montiert",
-        "summary": "An der neuen 10er-Gondelbahn Chalvet wurden bei Testläufen spezielle Transportgehänge gesichtet. Die Konstruktionen sollen den automatisierten Rücktransport der Sommerrodeln ermöglichen und unterstreichen die Ausrichtung auf einen zukunftsfähigen Ganzjahresbetrieb.",
-        "source_url": "https://www.alpinforum.com/threads/5492/page-10",
-        "image_url": "https://www.alpinforum.com/attachments/image-webp.341990/"
+        "headline": "Claviere: Vorbereitung für Lawinenauslösesystem an der Sesselbahn Colletto Verde",
+        "summary": "Im Skigebiet Claviere im Verbund der Via Lattea laufen Schneeräum- und Sicherungsarbeiten zur Fertigstellung der Gasex-Lawinenschutzanlage an der künftigen 4er-Sesselbahn Colletto Verde.",
+        "source_url": "https://www.funiforum.org/funiforum/node/259940/page37",
+        "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "09.12.2026 02:03 Uhr",
+            "headline": "Montgenèvre: Neuartige Sommerrodel-Transportgehänge an der Chalvet-Gondelbahn montiert",
+            "summary": "An der neuen 10er-Gondelbahn Chalvet wurden bei Testläufen spezielle Transportgehänge gesichtet. Die Konstruktionen sollen den automatisierten Rücktransport der Sommerrodeln ermöglichen und unterstreichen die Ausrichtung auf einen zukunftsfähigen Ganzjahresbetrieb.",
+            "source_url": "https://www.alpinforum.com/threads/5492/page-10",
+            "image_url": "https://www.alpinforum.com/attachments/image-webp.341990/"
+          }
+        ]
       }
     },
     {
@@ -412,17 +365,44 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.7049123,
+          45.5042986
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "15.12.2026 02:04 Uhr",
+        "name": "Paradiski / La Plagne",
+        "headline": "La Plagne: Bau der neuen 10er-Kabinenbahn Télévillage schreitet voran",
+        "summary": "In Paradiski entsteht mit der 10er-Gondelbahn Télévillage ein moderner Zubringer mit weißen Multix-Stationen, der eine in die Jahre gekommene Anlage ablöst.",
+        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=43049&st=20"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.2881895,
           47.0097538
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "12.12.2026 02:03 Uhr",
+        "recency": "breaking",
+        "timestamp": "15.12.2026 02:04 Uhr",
         "name": "Paznauntal / Ischgl–Samnaun",
-        "headline": "Paznaun: Neue Skibrücke entschärft Talabfahrt im Skigebiet See",
-        "summary": "Im Skigebiet See wurde eine neue Skibrücke über die Straße fertiggestellt. Skifahrer müssen am Ende der Talabfahrt nicht mehr abschnallen und die Fahrbahn queren, sondern gleiten direkt zur Talstation.",
-        "source_url": "https://www.alpinforum.com/threads/462/page-67"
+        "headline": "Ischgl: Schwingungsprobleme an neuer Höllkarbahn erfordern Sommerumbau",
+        "summary": "Aufgrund von Berechnungsfehlern bei der Windlast der Sessel mit Wetterschutzhauben kommt es an der neuen Höllkarbahn zu Schwingungen, weshalb im kommenden Sommer zusätzliche Stützen nachgerüstet werden müssen.",
+        "source_url": "https://www.alpinforum.com/threads/285/page-338",
+        "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "12.12.2026 02:03 Uhr",
+            "headline": "Paznaun: Neue Skibrücke entschärft Talabfahrt im Skigebiet See",
+            "summary": "Im Skigebiet See wurde eine neue Skibrücke über die Straße fertiggestellt. Skifahrer müssen am Ende der Talabfahrt nicht mehr abschnallen und die Fahrbahn queren, sondern gleiten direkt zur Talstation.",
+            "source_url": "https://www.alpinforum.com/threads/462/page-67"
+          }
+        ]
       }
     },
     {
@@ -467,6 +447,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          12.6519221,
+          47.406831
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "15.12.2026 02:04 Uhr",
+        "name": "Saalbach Hinterglemm Leogang Fieberbrunn",
+        "headline": "Hinterglemm: Neue 10er-Gondelbahn Reiterkogel feierlich eröffnet",
+        "summary": "Im Skicircus Saalbach Hinterglemm Leogang Fieberbrunn wurde die neue Reiterkogelbahn offiziell in Betrieb genommen und ersetzt die bisherige Zubringeranlage.",
+        "source_url": "https://www.alpinforum.com/threads/792/page-320"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.491183,
           46.8050368
         ]
@@ -491,7 +489,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "14.12.2026 02:03 Uhr",
         "name": "Schwarzwald / Feldberg",
         "headline": "Südschwarzwald: Gemeinde Wieden übernimmt zwei Skilifte am Wiedener Eck",
@@ -514,25 +512,6 @@
             "source_url": "https://www.alpinforum.com/threads/68418/page-4"
           }
         ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.5729763,
-          47.0495139
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "07.12.2026 02:03 Uhr",
-        "name": "Serfaus-Fiss-Ladis",
-        "headline": "Serfaus-Fiss-Ladis: Demogondel für die neue Möseralmbahn zur Ansicht ausgestellt",
-        "summary": "An der Talstation in Fiss wurde eine Demokabine der künftigen Möseralmbahn aufgestellt. Die neue Gondel soll Gästen einen ersten Eindruck vom Design und Komfort der geplanten Erneuerung vermitteln.",
-        "source_url": "https://www.alpinforum.com/threads/3483/page-374",
-        "image_url": "https://www.alpinforum.com/attachments/img_4934-webp.341733/"
       }
     },
     {
@@ -587,17 +566,7 @@
         "headline": "Les 3 Vallées: Bergstation der Gondelbahn Rhodos in Méribel erneuert",
         "summary": "In Méribel wurde die Bergstation der Umlaufbahn Rhodos einer umfassenden Modernisierung unterzogen. Das Gebäude präsentiert sich nun mit frischer Fassade, neu gestalteter Garagierung sowie optimierten Durchgängen für Skifahrer und Fußgänger.",
         "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=28416&st=1280",
-        "image_url": "https://live.staticflickr.com/65535/55697218511_a30ee3fdab_o.jpg",
-        "older_news": [
-          {
-            "recency": "weekly",
-            "timestamp": "07.12.2026 02:03 Uhr",
-            "headline": "Les 3 Vallées: Neue Gondelkabinen für die EUB La Tania geliefert",
-            "summary": "In Courchevel wurden an der Bergstation der Gondelbahn La Tania die neuen Kabinen angeliefert und montiert. Zudem wurde das Bergstationsplateau an der TC Chenus neu gestaltet.",
-            "source_url": "https://www.alpinforum.com/threads/456/page-100",
-            "image_url": "https://www.alpinforum.com/proxy.php?image=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55693320904_b3cb4c12d7_o.jpg&hash=f3f3687c0bd1c23b70fe39ec081f5c5e"
-          }
-        ]
+        "image_url": "https://live.staticflickr.com/65535/55697218511_a30ee3fdab_o.jpg"
       }
     },
     {

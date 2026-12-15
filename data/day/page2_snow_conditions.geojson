@@ -202,14 +202,6 @@
             "summary": "Im Fassatal und den angrenzenden Sella-Hängen herrschen auf den geöffneten Verbindungen top Verhältnisse. Die Pisten an Ciampac und Buffaure sind trotz aufziehender Schleierwolken sehr kompakt, griffig und ohne nennenswerte Wartezeiten befahrbar.",
             "source_url": "https://www.alpinforum.com/threads/72465/page-2",
             "image_url": "https://www.alpinforum.com/attachments/20261208_100914-webp.341977/"
-          },
-          {
-            "recency": "weekly",
-            "timestamp": "07.12.2026 02:03 Uhr",
-            "headline": "Passo San Pellegrino: La Volata in Topform und gute Bedingungen am Plateau",
-            "summary": "Am Passo San Pellegrino sind die geöffneten Pisten in gutem Zustand, allen voran die Rennstrecke La Volata. Die Talabfahrt nach Falcade befindet sich aktuell noch in Präparierung.",
-            "source_url": "https://alpinfans.com/viewtopic.php?t=3924",
-            "image_url": "https://alpinfans.com/download/file.php?id=127540&mode=view"
           }
         ]
       }
@@ -276,44 +268,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.573539,
-          46.176183
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "07.12.2026 02:03 Uhr",
-        "name": "Grimentz/Zinal",
-        "headline": "Val d'Anniviers: Griffige Pisten und tolle Verhältnisse in Grimentz und Zinal",
-        "summary": "Zum Auftakt überzeugten die Piste am Col in Zinal sowie der Sektor Tsayet in Grimentz mit hervorragender Schneeauflage und Panoramablicken auf den noch eisfreien Lac de Moiry.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3916",
-        "image_url": "https://media.alpinfans.com/live/61/20261206-153951-1ffd7c30_l.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          11.0282497,
-          46.8711626
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "07.12.2026 02:03 Uhr",
-        "name": "Gurgl",
-        "headline": "Gurgl: Perfektes Kaiserwetter und hervorragende Pisten zum Saisonauftakt",
-        "summary": "Beim Start in Hochgurgl überzeugten bestens präparierte Carving-Pisten an Wurmkogl 1 und Kirchenkarbahn. Lediglich an exponierten Stellen am Wurmkogl 2 traten vereinzelt Steine auf.",
-        "source_url": "https://www.alpinforum.com/threads/72890/",
-        "image_url": "https://www.alpinforum.com/attachments/dsc03858-webp.341698/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           11.6648069,
           47.0857251
         ]
@@ -356,7 +310,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "14.12.2026 02:03 Uhr",
         "name": "Jungfrau Region",
         "headline": "Jungfrau Region: Gelungener Auftakt am Männlichen bei kompakten Pisten",
@@ -443,6 +397,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          10.8270157,
+          46.2269942
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "15.12.2026 02:04 Uhr",
+        "name": "Madonna di Campiglio / Pinzolo / Folgàrida / Marilleva",
+        "headline": "Madonna di Campiglio / Folgarida: Griffige Maschinenschneepisten und Traumkulisse",
+        "summary": "Trotz geringerer Naturschneemengen als im Norden sorgen die Bergbahnen für gut fahrbare Pisten mit geringem Andrang und freiem Blick auf die Brenta-Dolomiten.",
+        "source_url": "https://www.alpinforum.com/threads/72775/",
+        "image_url": "https://www.alpinforum.com/attachments/live-1-webp.342713/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           9.0691602,
           46.7235762
         ]
@@ -500,6 +473,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          10.5729763,
+          47.0495139
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "15.12.2026 02:04 Uhr",
+        "name": "Serfaus-Fiss-Ladis",
+        "headline": "Serfaus-Fiss-Ladis: Anhaltende Schneefälle bis ins Tal sorgen für Winterlandschaft",
+        "summary": "Frische Schneefälle bis in die Talorte bringen beste Bedingungen auf den Höhenpisten, während an einzelnen Talabfahrten wie in Fiss noch an der finalen Präparation gearbeitet wird.",
+        "source_url": "https://www.alpinforum.com/threads/72761/page-3",
+        "image_url": "https://www.alpinforum.com/attachments/1000057714-webp.342753/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.1404336,
           47.1826543
         ]
@@ -523,23 +515,13 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "14.12.2026 02:03 Uhr",
         "name": "Ski Juwel Alpbachtal Wildschönau",
         "headline": "Ski Juwel Alpbachtal Wildschönau: Frischer Neuschnee und grundpräparierte Varianten am Schatzberg",
         "summary": "Im Ski Juwel sorgen die jüngsten Schneefälle für weiche, bestens fahrbare Pisten an der Wiedersbergerhornbahn und Gipfelbahn; am Schatzberg sind zudem bereits mehrere unbeschneite Variantenabfahrten für den Saisonstart grundpräpariert worden.",
         "source_url": "https://alpinfans.com/viewtopic.php?t=3992",
-        "image_url": "https://alpinfans.com/download/file.php?id=128111&mode=view",
-        "older_news": [
-          {
-            "recency": "weekly",
-            "timestamp": "07.12.2026 02:03 Uhr",
-            "headline": "Ski Juwel Alpbachtal: Griffige Hänge an der Gmahbahn und top Talabfahrt",
-            "summary": "In Alpbach boten die Pisten rund um die Gmahbahn sowie die Talabfahrt nach Inneralpbach auch nachmittags hervorragende Bedingungen. Nur die geöffnete Piste am 2000er war etwas abgefahren.",
-            "source_url": "https://www.alpinforum.com/threads/72749/",
-            "image_url": "https://www.alpinforum.com/attachments/live-1-webp.341526/"
-          }
-        ]
+        "image_url": "https://alpinfans.com/download/file.php?id=128111&mode=view"
       }
     },
     {
@@ -608,7 +590,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "14.12.2026 02:03 Uhr",
         "name": "Stubaier Gletscher",
         "headline": "Stubaier Gletscher: Frühe Vollöffnung am Gaiskarferner und Pfaffengrat",
@@ -714,6 +696,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.276507,
+          46.1003545
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "15.12.2026 02:04 Uhr",
+        "name": "4 Vallées / Verbier",
+        "headline": "4 Vallées: Perfekter Pistenteppich am Plan du Fou und Verbindung nach La Tzoumaz offen",
+        "summary": "Bei sonnigen Abschnitten präsentieren sich die Pisten am Plan du Fou und Lac de Vaux in hervorragendem, griffigem Zustand; die neue Verbindung nach La Tzoumaz ist geöffnet, während Nendaz und Thyon unter der Woche noch ruhen.",
+        "source_url": "https://alpinfans.com/viewtopic.php?t=3918",
+        "image_url": "https://media.alpinfans.com/live/76/20261214-114447-a6583e3e_l.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           6.8776965,
           48.0705772
         ]
@@ -737,7 +738,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "14.12.2026 02:03 Uhr",
         "name": "Zell am See / Schmittenhöhe",
         "headline": "Schmittenhöhe: Traumhafter Pulverschnee und griffige Trass-Abfahrt in voller Breite",
@@ -751,30 +752,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.7163465,
-          45.9609858
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "07.12.2026 02:03 Uhr",
-        "name": "Matterhorn: Zermatt / Breuil-Cervinia / Valtournenche",
-        "headline": "Matterhorn Ski Paradise: Piste Reine Blanche bis Valtournenche geöffnet",
-        "summary": "Im italienischen Gebietsteil wurde die Abfahrt Reine Blanche freigegeben, womit der tiefste Punkt des zusammenhängenden Skigebiets befahrbar ist. Die obere Ventina bleibt wegen Geländepräparierung in Arbeit.",
-        "source_url": "https://www.alpinforum.com/threads/72469/page-3"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           11.8641909,
           47.1671149
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "14.12.2026 02:03 Uhr",
         "name": "Zillertal 3000",
         "headline": "Zillertal 3000: Top-Bedingungen am Penken und frischer Maschinenschnee am Devils Run",
@@ -793,7 +776,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "14.12.2026 02:03 Uhr",
         "name": "Zillertal Arena – Zell am Ziller/Gerlos/Königsleiten/Hochkrimml",
         "headline": "Zillertal Arena: Tiefwinterliche Verhältnisse und Pulverschnee am Kapauns",

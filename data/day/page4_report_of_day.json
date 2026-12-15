@@ -1,3 +1,517 @@
 {
-  "generated_at": "2026-12-14T01:03:00Z"
+  "generated_at": "2026-12-15T01:04:00Z",
+  "report": {
+    "post_id": 5517542,
+    "title": "Lagorai am Passo Brocon: Ruhiger Skitag mit Traum этим",
+    "author": "Snowworld-Warth",
+    "forum": "alpinforum",
+    "source_url": "https://www.alpinforum.com/posts/5517542/",
+    "date": "2026-12-14",
+    "post_date": "2026-12-14",
+    "text": "Heute Mittag wechselte ich vom Skigebiet LeMelette nach Lagorai und damit von Venetien zurück ins Trentino. Dieses Skigebiet liegt etwas versteckt am schmalen Bergpass Brocon (etwa 1600 m Passhöhe) und bietet drei 4SB, von denen zwei bereits geöffnet sind. Skibetrieb ist bereits täglich und Mittwoch und Freitag abends gibt's sogar schon Nachtski. Offen waren insgesamt fünf Pisten. Der höchste Lift war leider noch geschlossen, dürfte aber bald mit mindestens einer Piste öffnen. Ansonsten ist auch hier das Panorama sehr abwechslungsreich und spannend, mit Aussichten Richtung Dolomiten und in die tiefen Täler des südlichen Trentinos. Los war nur wenig und so war selbst am Nachmittag der Schnee noch wenig zerfahren, teilweise sogar noch Pistenraupenspuren. Der Kunstschneeanteil auch hier ziemlich hoch."
+  },
+  "center": [
+    46.10701649999999,
+    11.65817125
+  ],
+  "placed_count": 16,
+  "photos": [
+    {
+      "url": "https://www.alpinforum.com/attachments/111577-webp.342799/",
+      "description": "Los war nur wenig und so war selbst am Nachmittag der Schnee noch wenig zerfahren, teilweise sogar noch Pistenraupenspuren. Der Kunstschneeanteil auch hier ziemlich hoch.",
+      "geo": {
+        "latitude": 46.107924000000004,
+        "longitude": 11.656039,
+        "elevation_m": 1855.1,
+        "captured_at": "2026-12-14T14:25:55"
+      },
+      "placed": true,
+      "lift": {
+        "id": 92289742,
+        "name": "",
+        "cat": "SB",
+        "dist": 2
+      },
+      "piste": {
+        "name": "Bosco",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 23
+      },
+      "n": 0
+    },
+    {
+      "url": "https://www.alpinforum.com/attachments/111583-webp.342800/",
+      "description": null,
+      "geo": {
+        "latitude": 46.105688,
+        "longitude": 11.654827000000001,
+        "elevation_m": 1902.6,
+        "captured_at": "2026-12-14T14:27:48"
+      },
+      "placed": true,
+      "lift": {
+        "id": 92289742,
+        "name": "",
+        "cat": "SB",
+        "dist": 3
+      },
+      "piste": {
+        "name": "Bosco",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 35
+      },
+      "n": 1
+    },
+    {
+      "url": "https://www.alpinforum.com/attachments/111585-webp.342801/",
+      "description": null,
+      "geo": {
+        "latitude": 46.104911,
+        "longitude": 11.655424,
+        "elevation_m": 1902.6,
+        "captured_at": "2026-12-14T14:29:15"
+      },
+      "placed": true,
+      "lift": {
+        "id": 92289742,
+        "name": "",
+        "cat": "SB",
+        "dist": 70
+      },
+      "piste": {
+        "name": "Paradiso",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 4
+      },
+      "n": 2
+    },
+    {
+      "url": "https://www.alpinforum.com/attachments/111590-webp.342804/",
+      "description": null,
+      "geo": {
+        "latitude": 46.103992,
+        "longitude": 11.660817,
+        "elevation_m": 1843.8,
+        "captured_at": "2026-12-14T14:31:23"
+      },
+      "placed": true,
+      "lift": {
+        "id": 326850880,
+        "name": "",
+        "cat": "SB",
+        "dist": 72
+      },
+      "piste": {
+        "name": "Paradiso",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 9
+      },
+      "n": 3
+    },
+    {
+      "url": "https://www.alpinforum.com/attachments/111591-webp.342802/",
+      "description": null,
+      "geo": {
+        "latitude": 46.10399,
+        "longitude": 11.660835,
+        "elevation_m": 1843.6,
+        "captured_at": "2026-12-14T14:31:26"
+      },
+      "placed": true,
+      "lift": {
+        "id": 326850880,
+        "name": "",
+        "cat": "SB",
+        "dist": 73
+      },
+      "piste": {
+        "name": "Valfontane",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 10
+      },
+      "n": 4
+    },
+    {
+      "url": "https://www.alpinforum.com/attachments/111594-webp.342803/",
+      "description": null,
+      "geo": {
+        "latitude": 46.103988,
+        "longitude": 11.660872000000001,
+        "elevation_m": 1843.2,
+        "captured_at": "2026-12-14T14:31:35"
+      },
+      "placed": true,
+      "lift": {
+        "id": 326850880,
+        "name": "",
+        "cat": "SB",
+        "dist": 73
+      },
+      "piste": {
+        "name": "Valfontane",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 10
+      },
+      "n": 5
+    },
+    {
+      "url": "https://www.alpinforum.com/attachments/111599-webp.342805/",
+      "description": null,
+      "geo": {
+        "latitude": 46.102446,
+        "longitude": 11.664703000000001,
+        "elevation_m": 1771.7,
+        "captured_at": "2026-12-14T14:39:16"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "Malga",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 9
+      },
+      "n": 6
+    },
+    {
+      "url": "https://www.alpinforum.com/attachments/111606-webp.342806/",
+      "description": null,
+      "geo": {
+        "latitude": 46.104676000000005,
+        "longitude": 11.661316000000001,
+        "elevation_m": 1820.3,
+        "captured_at": "2026-12-14T14:48:40"
+      },
+      "placed": true,
+      "lift": {
+        "id": 326850880,
+        "name": "",
+        "cat": "SB",
+        "dist": 2
+      },
+      "piste": {
+        "name": "Matusa",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 32
+      },
+      "n": 7
+    },
+    {
+      "url": "https://www.alpinforum.com/attachments/111613-webp.342807/",
+      "description": null,
+      "geo": {
+        "latitude": 46.104677,
+        "longitude": 11.654356,
+        "elevation_m": 1911.3,
+        "captured_at": "2026-12-14T15:13:56"
+      },
+      "placed": true,
+      "lift": {
+        "id": 92289742,
+        "name": "",
+        "cat": "SB",
+        "dist": 20
+      },
+      "piste": {
+        "name": "Bosco",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 20
+      },
+      "n": 8
+    },
+    {
+      "url": "https://www.alpinforum.com/attachments/111622-webp.342808/",
+      "description": null,
+      "geo": {
+        "latitude": 46.109439,
+        "longitude": 11.657249,
+        "elevation_m": 1802.0,
+        "captured_at": "2026-12-14T15:27:59"
+      },
+      "placed": true,
+      "lift": {
+        "id": 92289742,
+        "name": "",
+        "cat": "SB",
+        "dist": 27
+      },
+      "piste": {
+        "name": "Piloni",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 1
+      },
+      "n": 9
+    },
+    {
+      "url": "https://www.alpinforum.com/attachments/111634-webp.342809/",
+      "description": null,
+      "geo": {
+        "latitude": 46.105568,
+        "longitude": 11.654735,
+        "elevation_m": 1905.3,
+        "captured_at": "2026-12-14T16:04:36"
+      },
+      "placed": true,
+      "lift": {
+        "id": 92289742,
+        "name": "",
+        "cat": "SB",
+        "dist": 5
+      },
+      "piste": {
+        "name": "Bosco",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 43
+      },
+      "n": 10
+    },
+    {
+      "url": "https://www.alpinforum.com/attachments/111642-webp.342810/",
+      "description": null,
+      "geo": {
+        "latitude": 46.113755000000005,
+        "longitude": 11.659159,
+        "elevation_m": 1645.5,
+        "captured_at": "2026-12-14T16:20:12"
+      },
+      "placed": true,
+      "lift": {
+        "id": 92289742,
+        "name": "",
+        "cat": "SB",
+        "dist": 3
+      },
+      "piste": {
+        "name": "Piloni",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 32
+      },
+      "n": 11
+    },
+    {
+      "url": "https://www.alpinforum.com/attachments/111645-webp.342811/",
+      "description": null,
+      "geo": {
+        "latitude": 46.105881000000004,
+        "longitude": 11.654906,
+        "elevation_m": 1899.3,
+        "captured_at": "2026-12-14T16:27:48"
+      },
+      "placed": true,
+      "lift": {
+        "id": 92289742,
+        "name": "",
+        "cat": "SB",
+        "dist": 5
+      },
+      "piste": {
+        "name": "Bosco",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 29
+      },
+      "n": 12
+    },
+    {
+      "url": "https://www.alpinforum.com/attachments/111648-webp.342812/",
+      "description": null,
+      "geo": {
+        "latitude": 46.105377000000004,
+        "longitude": 11.655469,
+        "elevation_m": 1897.9,
+        "captured_at": "2026-12-14T16:30:14"
+      },
+      "placed": true,
+      "lift": {
+        "id": 92289742,
+        "name": "",
+        "cat": "SB",
+        "dist": 55
+      },
+      "piste": {
+        "name": "Bosco",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 11
+      },
+      "n": 13
+    },
+    {
+      "url": "https://www.alpinforum.com/attachments/111651-webp.342813/",
+      "description": null,
+      "geo": {
+        "latitude": 46.114975,
+        "longitude": 11.660032000000001,
+        "elevation_m": 1618.4,
+        "captured_at": "2026-12-14T16:33:47"
+      },
+      "placed": true,
+      "lift": {
+        "id": 92289742,
+        "name": "",
+        "cat": "SB",
+        "dist": 27
+      },
+      "piste": {
+        "name": "Piloni",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 24
+      },
+      "n": 14
+    },
+    {
+      "url": "https://www.alpinforum.com/attachments/111652-webp.342814/",
+      "description": "14.12.2026_14_20_45.gpx",
+      "geo": {
+        "latitude": 46.114977,
+        "longitude": 11.660001000000001,
+        "elevation_m": 1617.7,
+        "captured_at": "2026-12-14T16:33:50"
+      },
+      "placed": true,
+      "lift": {
+        "id": 92289742,
+        "name": "",
+        "cat": "SB",
+        "dist": 25
+      },
+      "piste": {
+        "name": "Piloni",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 24
+      },
+      "n": 15
+    }
+  ],
+  "lifts": [
+    {
+      "id": 92289742,
+      "name": "",
+      "cat": "SB",
+      "coords": [
+        [
+          46.1148157,
+          11.6597665
+        ],
+        [
+          46.1143061,
+          11.6594931
+        ],
+        [
+          46.1135918,
+          11.65911
+        ],
+        [
+          46.1126828,
+          11.6586225
+        ],
+        [
+          46.1121886,
+          11.6583573
+        ],
+        [
+          46.1117021,
+          11.6580964
+        ],
+        [
+          46.1108498,
+          11.6576393
+        ],
+        [
+          46.1099589,
+          11.6571614
+        ],
+        [
+          46.1091927,
+          11.6567505
+        ],
+        [
+          46.1082885,
+          11.6562655
+        ],
+        [
+          46.1074969,
+          11.655841
+        ],
+        [
+          46.1066323,
+          11.6553773
+        ],
+        [
+          46.1056595,
+          11.6548555
+        ],
+        [
+          46.1048478,
+          11.6544202
+        ]
+      ]
+    },
+    {
+      "id": 326850880,
+      "name": "",
+      "cat": "SB",
+      "coords": [
+        [
+          46.1051837,
+          11.6668412
+        ],
+        [
+          46.1051064,
+          11.6659743
+        ],
+        [
+          46.1049743,
+          11.6644943
+        ],
+        [
+          46.1048245,
+          11.6628145
+        ],
+        [
+          46.1047364,
+          11.6618269
+        ],
+        [
+          46.1046727,
+          11.6611136
+        ],
+        [
+          46.1045743,
+          11.6600102
+        ]
+      ]
+    }
+  ],
+  "lift_cats": {
+    "PB": {
+      "label": "Großkabinenbahn",
+      "color": "#3d0a66"
+    },
+    "EUB": {
+      "label": "Kabinenbahn",
+      "color": "#6a1b9a"
+    },
+    "SB": {
+      "label": "Sesselbahn",
+      "color": "#9c27b0"
+    },
+    "SL": {
+      "label": "Schlepplift",
+      "color": "#e0a8ef"
+    }
+  }
 }
