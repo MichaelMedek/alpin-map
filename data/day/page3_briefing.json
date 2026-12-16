@@ -1,56 +1,61 @@
 {
-  "generated_at": "2026-12-15T01:04:00Z",
+  "generated_at": "2026-12-16T01:03:00Z",
   "reports": [
     {
-      "headline": "Geheimtipp Passo Brocon: Einsame Hänge und Dolomitenblick im Lagorai",
-      "summary": "Am schmalen Brocon-Pass im südlichen Trentino auf rund 1.600 Metern Höhe verbirgt sich das kleine, aber feine Skigebiet Lagorai. Mit zwei geöffneten 4er-Sesselbahnen und fünf frisch gewalzten Abfahrten bietet das Areal pure Entschleunigung abseits des Trubels. Selbst am Nachmittag gleitet man hier über kaum zerfahrene Raupenspuren vor der imposanten Kulisse der Dolomiten und der tiefen Trentiner Täler.",
-      "source_url": "https://www.alpinforum.com/threads/72946/",
+      "headline": "Chamrousse: Spielerische Wellenbahnen und Panoramablicke über den Wolken von Grenoble",
+      "summary": "Ein faszinierender Erkundungstag im französischen Belledonne-Massiv hoch über Grenoble: Chamrousse besticht durch seine eigenständige Pistentopografie fernab der üblichen Standard-Autobahnen. Die Hänge präsentieren sich mit natürlichen Senken, Kurven und rhythmischen Geländewellen fast wie ein riesiger natürlicher Snowpark. Bei strahlend blauem Himmel eröffnet sich vom Grat ein weiter Blick über die Inversionswolken bis hinüber zum Pic Blanc in Alpe d'Huez. Zwar treten an windverblasenen Steilstufen nachmittags vereinzelt Steine hervor, doch die herrliche Ruhe und das Panorama machen die Hänge zu einer inspirierenden Entdeckung.",
+      "source_url": "https://alpinfans.com/viewtopic.php?t=4231",
       "image_urls": [
-        "https://www.alpinforum.com/attachments/111577-webp.342799/",
-        "https://www.alpinforum.com/attachments/111583-webp.342800/",
-        "https://www.alpinforum.com/attachments/111594-webp.342803/",
-        "https://www.alpinforum.com/attachments/111599-webp.342805/",
-        "https://www.alpinforum.com/attachments/111606-webp.342806/",
-        "https://www.alpinforum.com/attachments/111613-webp.342807/"
+        "https://media.alpinfans.com/live/968/20261215-172228-7c779572_l.jpg",
+        "https://media.alpinfans.com/live/968/20261215-152222-1c81154b_l.jpg",
+        "https://media.alpinfans.com/live/968/20261215-150908-e4150523_l.jpg",
+        "https://media.alpinfans.com/live/968/20261215-114742-7f058bcf_l.jpg",
+        "https://media.alpinfans.com/live/968/20261215-105003-2cb95873_l.jpg",
+        "https://media.alpinfans.com/live/968/20261215-103453-48c08fbd_l.jpg"
       ]
     }
   ],
   "tips": [
     {
-      "headline": "Skicircus Saalbach: Tagesticket für 50 Euro am 19. Dezember",
-      "summary": "Zum 50. Jubiläum des Skiverbunds Saalbach Hinterglemm Leogang Fieberbrunn kostet der Tagesskipass für Erwachsene an den Kassen einmalig nur 50 Euro, Kinder und Jugendliche zahlen 15 Euro.",
-      "source_url": "https://www.alpinforum.com/threads/72176/page-5"
+      "headline": "Gotschna-Schlitteln: Mit Einzelfahrt starten und flexibel aufwerten",
+      "summary": "Wer die anspruchsvolle Schlittelabfahrt von Gotschna nach Klosters testen möchte, kann an der Kasse zunächst eine Einzelfahrt lösen. Entsprechen Schneelage und Pistenprofil den eigenen Wünschen, lässt sich das Ticket anschließend anrechnend zur Nachmittagskarte ausbauen.",
+      "source_url": "https://alpinfans.com/viewtopic.php?t=3881&start=75"
     },
     {
-      "headline": "Le Melette: Rabattierte Tarife und freie Pisten unter der Woche",
-      "summary": "Das kleine Skigebiet auf der Hochebene von Asiago hat auch werktags geöffnet und bietet bei eingeschränktem Pistenangebot zusätzliche Preisnachlässe auf die Tageskarte.",
-      "source_url": "https://www.alpinforum.com/threads/72945/"
+      "headline": "Buchungsbetrug: Wachsamkeit bei WhatsApp-Nachrichten mit Auslandsnummern",
+      "summary": "Aktuell kursieren betrügerische WhatsApp-Nachrichten mit echten Gast- und Reisedaten aus Buchungssystemen, die von ausländischen Vorwahlen (z. B. +57) versendet werden. Gäste sollten niemals unter vorgeblichem Zeitdruck Links anklicken oder Zahlungsdaten weitergeben.",
+      "source_url": "https://www.alpinforum.com/threads/72948/"
+    },
+    {
+      "headline": "Skicircus Saalbach: Genereller 15-Euro-Tarif für Kinder entlastet Familien",
+      "summary": "Während rabattierte Sondertarife für Erwachsene an Wochenenden für dichten Andrang sorgen können, lohnt sich für Familien ein Blick auf den Nachwuchspreis: Kinder-Tageskarten sind im gesamten Skicircus standardmäßig für 15 Euro erhältlich.",
+      "source_url": "https://www.alpinforum.com/threads/72736/page-3"
     }
   ],
   "controversial": [
     {
-      "headline": "Preisexplosion beim Einkehrschwung: Bis zu 5 Euro für Kaffee auf der Skihütte",
+      "headline": "Betriebsruhe unter der Woche zur Schneedepot-Sicherung in Mittelgebirgen",
       "pro": [
-        "Hohe Personal-, Energie- und Transportkosten in alpiner Höhenlage rechtfertigen höhere Endpreise",
-        "Wirtschaftlicher Betrieb der Gastronomie ist notwendig zur Finanzierung moderner Hütteninfrastruktur"
+        "Schont die verletzliche Maschinenschneeauflage bei Regen, hoher Luftfeuchtigkeit und milden Temperaturen effektiv",
+        "Sichert die Schneebasis für das wirtschaftlich überlebenswichtige Weihnachts- und Feriengeschäft der Betreiber"
       ],
       "contra": [
-        "Preise von über 5 Euro für Kaffee überschreiten die Akzeptanzgrenze vieler Wintersportler deutlich",
-        "Großes Missverhältnis im Vergleich zu italienischen Nachbarregionen, wo hochwertiger Espresso und Cappuccino für unter 3 Euro serviert wird"
+        "Sorgt für Unverständnis und Verärgerung bei Urlaubern sowie Einheimischen, die leere Pisten unter der Woche nutzen wollen",
+        "Widersprüchliche Außenwirkung, wenn einzelne Aufstiegshilfen leer drehen, während fahrbare Hänge gesperrt bleiben"
       ],
-      "source_url": "https://alpinfans.com/viewtopic.php?t=4381"
+      "source_url": "https://www.alpinforum.com/threads/72477/page-12"
     },
     {
-      "headline": "Betriebseinschränkungen und verkürzte Saisonzeiten in Flims-Laax-Falera",
+      "headline": "Dolomiti Superski: Kartell-Rückerstattung als Skipass-Rabatt statt Barauszahlung",
       "pro": [
-        "Ressourcenschonung und wirtschaftliche Anpassung der Liftkapazitäten an schwächere Besuchertage außerhalb der Spitzenzeiten",
-        "Gezielte Vermeidung unnötiger Beschneiungs- und Energiekosten im Sinne nachhaltiger Betriebsführung"
+        "Rund 70 Prozent der Urlauber wählen freiwillig die Gutschein-Option, da der relative Ersparniswert spürbar höher ausfällt",
+        "Unbürokratische und zügige Abwicklung für regelmäßige Dolomiten-Urlauber und Stammgäste"
       ],
       "contra": [
-        "Spürbare Leistungskürzungen trotz hoher Skipasspreise verärgern langjährige Stammgäste",
-        "Gefahr von Gästeverlusten an Skigebiete in Österreich und Graubünden, die verlässlichen Vollbetrieb bieten"
+        "Wird von Kritikern als geschicktes Kundenbindungsinstrument gesehen, durch das das Geld im System des Kartellanten verbleibt",
+        "Gäste, die keine weitere Reise in das Gebiet planen, ziehen aus dem Rabattmodell keinen realen finanziellen Nutzen"
       ],
-      "source_url": "https://alpinfans.com/viewtopic.php?t=4355&start=50"
+      "source_url": "https://www.alpinforum.com/threads/72208/page-2"
     }
   ]
 }

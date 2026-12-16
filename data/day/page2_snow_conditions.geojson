@@ -6,6 +6,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          8.0727454,
+          46.4021759
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "16.12.2026 02:03 Uhr",
+        "name": "Aletsch Arena / Bellwald",
+        "headline": "Aletsch Arena: Traumhafte Carving-Teppiche am Flesch vor sonnigem Aufweichen",
+        "summary": "Am Vormittag boten Flesch und Bettmeralp perfekte Rillen auf breiten Carvingpisten. In den südexponierten Tallagen sorgten die milden Tagestemperaturen ab Mittag für typische Frühlingsskiverhältnisse.",
+        "source_url": "https://alpinfans.com/viewtopic.php?t=3909",
+        "image_url": "https://media.alpinfans.com/live/58/20261215-094423-7f2ee865_l.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.8581671,
+          45.0268538
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "16.12.2026 02:03 Uhr",
+        "name": "Alpe du Grand Serre",
+        "headline": "Alpe du Grand Serre: Saisonstart witterungsbedingt verschoben",
+        "summary": "Aufgrund der milden Witterung und unzureichender Schneereserven in den unteren Hanglagen musste der für das Wochenende geplante Saisonauftakt in Alpe du Grand Serre vorerst abgesagt werden.",
+        "source_url": "https://alpinfans.com/viewtopic.php?t=4245"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           8.5948148,
           46.6340499
         ]
@@ -17,25 +54,6 @@
         "headline": "Andermatt-Sedrun-Disentis: Saisonstart im Oberland vor angekündigtem Nordstau",
         "summary": "Während Sedrun und Nätschen den Liftbetrieb am Wochenende aufnehmen, zeigt sich das Gelände in Disentis am Cuolm da Vi noch steinig und benötigt eine solide Unterlage. Meteorologen rechnen für die Region bis zum Wochenende mit bis zu einem Meter Neuschnee in Hochlagen.",
         "source_url": "https://alpinfans.com/viewtopic.php?t=3953&start=50"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          9.5660244,
-          46.7548885
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "08.12.2026 02:03 Uhr",
-        "name": "Arosa Lenzerheide",
-        "headline": "Arosa Lenzerheide: Ungestörter Pistengenuss an der Lenzerheide Ost",
-        "summary": "Auf der Ostseite von Lenzerheide begeisterten frisch präparierte Pisten über 1000 Höhenmeter bei wolkenlosem Himmel und sehr geringem Andrang. Wintersportler erlebten perfekte Carving-Verhältnisse fast für sich allein.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3902&start=25",
-        "image_url": "https://media.alpinfans.com/live/220/20261207-140209-7becc88e_l.jpg"
       }
     },
     {
@@ -99,6 +117,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          12.1323186,
+          46.5685125
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "16.12.2026 02:03 Uhr",
+        "name": "Cortina d'Ampezzo",
+        "headline": "Cortina d'Ampezzo: Hervorragend präparierte Hauptachsen bei Teilöffnung",
+        "summary": "Mit rund einem Viertel geöffneter Pistenfläche überzeugen die geöffneten Abfahrten in Cortina mit griffigen Schneeauflagen. Wichtige Höhenbereiche wie Ra Valles bleiben vor den Weihnachtsferien noch in Vorbereitung.",
+        "source_url": "https://www.alpinforum.com/threads/72952/",
+        "image_url": "https://www.alpinforum.com/attachments/img_8959-webp.342910/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           9.8888542,
           47.3461952
         ]
@@ -129,25 +166,6 @@
         "headline": "3 Zinnen Dolomiten: Vollbetrieb mit Holzriese und schwarzer Talabfahrt Vierschach",
         "summary": "Im Skigebiet 3 Zinnen Dolomiten herrschen hervorragende Pistenverhältnisse. Neben den Hauptverbindungen sind nun auch anspruchsvolle Pisten wie die beiden Holzriese-Hänge sowie die schwarze Abfahrt bis hinab nach Vierschach präpariert und geöffnet.",
         "source_url": "https://alpinfans.com/viewtopic.php?t=3935"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.4043996,
-          46.8223497
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "08.12.2026 02:03 Uhr",
-        "name": "Engelberg / Titlis–Brunni",
-        "headline": "Engelberg-Titlis: Jochpass-Pisten griffig, Rotegg erfordert noch Neuschnee",
-        "summary": "Am Titlis bieten Stand, Gletscher und der neu geöffnete Jochpass griffige und sportliche Pisten, die im Tagesverlauf härter werden. Die anspruchsvolle Rotegg-Abfahrt bleibt steinig, sodass dringend auf die angekündigten Schneefälle gewartet wird.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3951&start=25",
-        "image_url": "https://alpinfans.com/download/file.php?id=127582&mode=view"
       }
     },
     {
@@ -242,6 +260,25 @@
         "summary": "Am Flumserberg boten die präparierten Pisten am frühen Vormittag guten Halt, konzentrierten den Besucherstrom mangels offener Nebenabfahrten jedoch spürbar auf wenige Trassen. Am Leist und in unbeschneiten Lagen wird der angekündigte Neuschnee dringend gebraucht.",
         "source_url": "https://alpinfans.com/viewtopic.php?t=3961",
         "image_url": "https://media.alpinfans.com/live/288/20261208-095514-ff98390d_l.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.9143318,
+          46.69476
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "16.12.2026 02:03 Uhr",
+        "name": "Gerlitzen",
+        "headline": "Gerlitzen: Sonniges Kaiserwetter und griffiger Maschinenschnee",
+        "summary": "Auf der Gerlitzen bieten Kanzelbahn, Klösterle und Neugartenjet bei durchgehendem Sonnenschein und blauem Himmel griffige Abfahrten auf kompaktem Maschinenschneeteppich bis in den Nachmittag.",
+        "source_url": "https://www.alpinforum.com/threads/72949/",
+        "image_url": "https://www.alpinforum.com/attachments/image-webp.342824/"
       }
     },
     {
@@ -360,25 +397,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.958311,
-          46.7387791
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "08.12.2026 02:03 Uhr",
-        "name": "Kronplatz / Plan de Corones",
-        "headline": "Kronplatz: Fast kompletter Vollbetrieb und top Verhältnisse bis zum Liftschluss",
-        "summary": "Mit Ausnahme der Herrnegg- und Lorenzi-Pisten sind am Kronplatz bereits alle Abfahrten geöffnet. Trotz hoher Auslastung bleiben die Pisten bis in den Nachmittag sehr griffig und bieten beste Voraussetzungen für ausgiebige Höhenmeter-Runden.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3906",
-        "image_url": "https://alpinfans.com/download/file.php?id=127668&mode=view"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           7.7764321,
           46.4131389
         ]
@@ -402,7 +420,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "15.12.2026 02:04 Uhr",
         "name": "Madonna di Campiglio / Pinzolo / Folgàrida / Marilleva",
         "headline": "Madonna di Campiglio / Folgarida: Griffige Maschinenschneepisten und Traumkulisse",
@@ -435,18 +453,55 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          10.3119292,
+          47.3708539
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "16.12.2026 02:03 Uhr",
+        "name": "Oberstdorf / Kleinwalsertal",
+        "headline": "Fellhorn: Verbreiterte Pistenbänder trotzen milden Temperaturen",
+        "summary": "Am Fellhorn wurden die geöffneten Pistenachsen deutlich verbreitert. Trotz ausgesprochen milder Temperaturen präsentieren sich die maschinenunterstützten Trassen in kompaktem und gut fahrbarem Zustand.",
+        "source_url": "https://www.alpinforum.com/threads/72486/page-3",
+        "image_url": "https://www.alpinforum.com/attachments/img_5355-webp.342927/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.2881895,
           47.0097538
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "08.12.2026 02:03 Uhr",
+        "recency": "breaking",
+        "timestamp": "16.12.2026 02:03 Uhr",
         "name": "Paznauntal / Ischgl–Samnaun",
-        "headline": "Ischgl/Samnaun: Griffige Teppiche am Palinkopf und sonnige Pisten auf Schweizer Seite",
-        "summary": "In der Silvretta Arena herrschen sonnige Bedingungen und griffige Schneeverhältnisse in den Sektoren Höllspitze, Gampen und Viderjoch. Vorsicht ist an einzelnen schmalen Verbindungspisten wie der 40 geboten, auf denen vereinzelte Steine zutage treten.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=4363",
-        "image_url": "https://media.alpinfans.com/live/65/20261207-145925-d7994307_l.jpg"
+        "headline": "Kappl: Tief verschneite Nordhänge und einsetzende Harschbildung",
+        "summary": "Zum Saisonstart im Paznaun zeigt sich das Gelände in Kappl reichlich eingeschneit. Während schattige Hänge besten Pulverschnee bieten, führt die tageszeitliche Erwärmung an sonnigen Steilhängen zu ersten Lockerschneerutschen.",
+        "source_url": "https://www.alpinforum.com/threads/72711/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.6519221,
+          47.406831
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "16.12.2026 02:03 Uhr",
+        "name": "Saalbach Hinterglemm Leogang Fieberbrunn",
+        "headline": "Skicircus Saalbach: Griffige Nordlagen und kompakte Verhältnisse am Asitz",
+        "summary": "Frischer Neuschnee auf tragfähiger Präparierung sorgte an Schattberg, Westgipfel und Asitz für exzellente Verhältnisse. In den sonnenexponierten und tieferen Lagen bremste der Schnee nachmittags leicht auf.",
+        "source_url": "https://www.alpinforum.com/threads/72736/page-3",
+        "image_url": "https://www.alpinforum.com/attachments/20261215_121854-webp.342916/"
       }
     },
     {
@@ -478,7 +533,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "15.12.2026 02:04 Uhr",
         "name": "Serfaus-Fiss-Ladis",
         "headline": "Serfaus-Fiss-Ladis: Anhaltende Schneefälle bis ins Tal sorgen für Winterlandschaft",
@@ -529,18 +584,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.2490297,
-          47.4578352
+          13.308631984828244,
+          47.334001977900066
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "08.12.2026 02:03 Uhr",
-        "name": "SkiWelt Wilder Kaiser-Brixental",
-        "headline": "SkiWelt Wilder Kaiser-Brixental: Kaiserwetter, Carving-Hänge und sonnige Nachmittagsabfahrten",
-        "summary": "Rund um die Hohe Salve präsentieren sich geöffnete Sektoren wie Fleiding und Foisching in hervorragendem Zustand. Nachmittags gelten die Pisten an der Rigi und die Abfahrt 40 als Geheimtipps, während schattige Talabfahrten wie nach Itter recht hart und eisig sind.",
-        "source_url": "https://www.alpinforum.com/threads/72688/page-4",
-        "image_url": "https://www.alpinforum.com/attachments/live-1-webp.341798/"
+        "recency": "breaking",
+        "timestamp": "16.12.2026 02:03 Uhr",
+        "name": "Snow Space Salzburg – Flachau/Wagrain/St. Johann-Alpendorf",
+        "headline": "Snow Space Salzburg: Top-Verhältnisse an der Schwarzwand bei Talnebel",
+        "summary": "Zwischen Alpendorf, Wagrain und Zauchensee punktete vor allem die schattige Schwarzwand mit pulvrigen Pisten, während über der Tauernautobahn dichter Nebel lag und schwerer Schnee abseits der Pisten Konzentration forderte.",
+        "source_url": "https://alpinfans.com/viewtopic.php?t=4378",
+        "image_url": "https://media.alpinfans.com/live/184/20261215-130105-224c99d9_l.jpg"
       }
     },
     {
@@ -678,30 +733,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.689913,
-          44.5938264
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "08.12.2026 02:03 Uhr",
-        "name": "Vars / Risoul",
-        "headline": "Vars/Risoul: Große Kontraste bei der Präparierung zum Saisonstart",
-        "summary": "Während Vars mit gut präparierten Pisten und weitem Angebot überzeugen konnte, litt Risoul unter holpriger Schneequalität auf der Grande Bleue und wenigen geöffneten Pisten. Offpiste-Bereiche unterhalb von Peyrefolle boten jedoch überraschend gute Unterlagen.",
-        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=8745&st=11220"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           7.276507,
           46.1003545
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "15.12.2026 02:04 Uhr",
         "name": "4 Vallées / Verbier",
         "headline": "4 Vallées: Perfekter Pistenteppich am Plan du Fou und Verbindung nach La Tzoumaz offen",

@@ -35,17 +35,7 @@
         "name": "Alta Badia",
         "headline": "Alta Badia: Fundamentarbeiten für Neubau der Kabinenbahn Piz Sorega angelaufen",
         "summary": "In San Cassiano kündigen sich große Infrastruktur-Investitionen an: Vor der Bergstation wurden erste Betonarbeiten für die Tal- und Bergstationsbereiche ausgeführt und Infotafeln für den geplanten Neubau der Piz-Sorega-Umlaufbahn durch Leitner mit einer Förderkapazität von 4.330 Personen pro Stunde aufgestellt.",
-        "source_url": "https://www.funiforum.org/funiforum/node/215834/page8",
-        "older_news": [
-          {
-            "recency": "weekly",
-            "timestamp": "08.12.2026 02:03 Uhr",
-            "headline": "Alta Badia: Zusätzliche Pistenvariante am Arlara umgeht den oberen Steilhang",
-            "summary": "Wintersportler in Alta Badia berichten von einer reaktivierten Pistenvariante an der Sesselbahn Arlara. Die Umfahrung ermöglicht eine entspanntere Abfahrt am oberen Steilstück und entlastet das bisherige Nadelöhr.",
-            "source_url": "https://alpinfans.com/viewtopic.php?t=172&start=25",
-            "image_url": "https://alpinfans.com/download/file.php?id=127665&mode=view"
-          }
-        ]
+        "source_url": "https://www.funiforum.org/funiforum/node/215834/page8"
       }
     },
     {
@@ -107,6 +97,42 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.8171312,
+          46.805189
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "16.12.2026 02:03 Uhr",
+        "name": "Davos Klosters",
+        "headline": "Davos Klosters: 196 historische Schiferbahn-Gondeln stehen zum Verkauf",
+        "summary": "Vor dem anstehenden Bahnersatz veräußern die Bergbahnen Davos Klosters im Frühjahr 2027 sämtliche 196 Gondeln der traditionsreichen Schiferbahn. Wintersportfans können sich bereits jetzt ein historisches Parsenn-Original sichern.",
+        "source_url": "https://www.alpinforum.com/threads/686/page-130"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1237609,
+          45.0099949
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "16.12.2026 02:03 Uhr",
+        "name": "Les Deux Alpes",
+        "headline": "Les Deux Alpes: Fahrplan für neue Mont-de-Lans-Bahn und Bergrestaurant steht",
+        "summary": "In Les Deux Alpes ist der Neubau der Gondelbahn Mont de Lans für die Wintersaison 2028/29 terminiert. Bereits zur Saison 2027/28 soll zudem der moderne Nachfolger des bisherigen Höhenrestaurants Pano Bar eröffnet werden.",
+        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=19938&st=5540"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           12.356835,
           46.697662
         ]
@@ -118,16 +144,7 @@
         "headline": "3 Zinnen Dolomiten: Neuer Helmissimo-Sessellift und Piste 11c eingeweiht",
         "summary": "Im Skigebiet 3 Zinnen Dolomiten nimmt der neue Sessellift Helmissimo seinen Betrieb auf. Skifahrer profitieren zudem von der neu angelegten Piste 11c, die als rote Umfahrungsvariante den steilen Abschnitt der Trasse 11b direkt ab der Helmjet-Bergstation entschärft.",
         "source_url": "https://alpinfans.com/viewtopic.php?t=4351&start=50",
-        "image_url": "https://media.alpinfans.com/live/59/20261209-103627-06dbbfc6_l.jpg",
-        "older_news": [
-          {
-            "recency": "weekly",
-            "timestamp": "08.12.2026 02:03 Uhr",
-            "headline": "3 Zinnen Dolomiten: Neuer Stützpunkt der Pisten-Carabinieri am Haunold eröffnet",
-            "summary": "Direkt am Pistenrand im Skigebiet Haunold in Innichen wurde eine neue Dienststelle der Carabinieri eingeweiht. Das Holzgebäude im alpinen Stil soll die Pistenüberwachung optimieren und die Einsatzzeiten bei Rettungs- und Hilfeeinsätzen im Skigebiet verkürzen.",
-            "source_url": "https://www.alpinforum.com/threads/1756/page-43"
-          }
-        ]
+        "image_url": "https://media.alpinfans.com/live/59/20261209-103627-06dbbfc6_l.jpg"
       }
     },
     {
@@ -245,6 +262,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.4562373,
+          45.4781616
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "16.12.2026 02:03 Uhr",
+        "name": "Le Grand Domaine",
+        "headline": "Le Grand Domaine: Neue 10er-Gondelbahn Combelouvière mit gemeinsamer Talstation",
+        "summary": "In Doucy steht die neue 10er-Kabinenbahn Combelouvière vor der Fertigstellung. Die Station integriert sich mit neuen Bahnsteigen und einer gemeinsamen Zuwegung harmonisch mit der bestehenden Gondelbahn Celliers.",
+        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=42968&st=60"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           6.617932,
           45.8567089
         ]
@@ -264,30 +299,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.935193850154844,
-          45.8532827638812
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "08.12.2026 02:03 Uhr",
-        "name": "Alagna Valsesia/Gressoney-La-Trinité/Champoluc/Frachey (Monterosa Ski)",
-        "headline": "Monterosa Ski: Großauftrag für neue 10er-Gondelbahn Alpe Mandria an Leitner vergeben",
-        "summary": "Für die Modernisierung der meistfrequentierten Seilbahnanlage im Monterosa-Gebiet wurde der Bauauftrag über 34,3 Millionen Euro an Leitner vergeben. Die neue 10er-Gondelbahn ersetzt eine 4er-Sesselbahn in Ayas, die pro Wintersaison mehr als 730.000 Fahrten verzeichnet.",
-        "source_url": "https://www.funiforum.org/funiforum/node/336078/page3"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           6.7217996,
           44.9311709
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "15.12.2026 02:04 Uhr",
         "name": "Montgenèvre / Via Lattea",
         "headline": "Claviere: Vorbereitung für Lawinenauslösesystem an der Sesselbahn Colletto Verde",
@@ -320,16 +337,7 @@
         "name": "Oberengadin / St. Moritz",
         "headline": "Lagalb: Pendelbahn startet mit Dummy-Gegengewicht und 20-Minuten-Takt",
         "summary": "Nachdem eine der beiden Kabinen der Lagalbbahn beim sommerlichen Rücktransport beschädigt wurde, kommt diesen Winter eine unbemannte Dummy-Kabine als reines Ausgleichsgewicht zum Einsatz. Der Personenverkehr wird mit nur einer Gondel abgewickelt, wodurch sich der Fahrplantakt auf 20 Minuten verlängert.",
-        "source_url": "https://www.alpinforum.com/threads/2535/page-107",
-        "older_news": [
-          {
-            "recency": "weekly",
-            "timestamp": "08.12.2026 02:03 Uhr",
-            "headline": "Engadin St. Moritz: Neue Lagalb-Pendelbahnkabine im frischen Design vorgestellt",
-            "summary": "Die Lagalbbahn erhält eine optisch runderneuerte Kabine. Nachdem ein Transportschaden während des Abladens für Gesprächsstoff sorgte, wurden nun Fotos des neuen Designs und der Testkabine veröffentlicht.",
-            "source_url": "https://alpinfans.com/viewtopic.php?t=812&start=125"
-          }
-        ]
+        "source_url": "https://www.alpinforum.com/threads/2535/page-107"
       }
     },
     {
@@ -347,17 +355,7 @@
         "name": "Oberstdorf / Kleinwalsertal",
         "headline": "Fellhorn: Neuer Sessellift erstmals voll bestückt",
         "summary": "Am Fellhorn konnte die Montage der Sessel abgeschlossen werden. Sämtliche Fahrzeuge hängen am Förderseil, womit die finale Inbetriebnahme und die behördlichen Abnahmefahrten unmittelbar bevorstehen.",
-        "source_url": "https://www.alpinforum.com/threads/1062/page-189",
-        "older_news": [
-          {
-            "recency": "weekly",
-            "timestamp": "08.12.2026 02:03 Uhr",
-            "headline": "Fellhorn: Neue Pistenführung an der Schwandhütte entschärft Steilstufe",
-            "summary": "Im Skigebiet Fellhorn/Kanzelwand wurde der Pistenverlauf im Bereich der Schwandhütte modifiziert. Statt der früheren Linienführung leitet nun eine sanftere Trasse über zwei Geländewellen zur blauen Zufahrt, wodurch der steile Hang vor dem Seeeck umfahren wird.",
-            "source_url": "https://www.alpinforum.com/threads/72486/page-2",
-            "image_url": "https://www.alpinforum.com/attachments/img_5311-webp.341850/"
-          }
-        ]
+        "source_url": "https://www.alpinforum.com/threads/1062/page-189"
       }
     },
     {
@@ -370,7 +368,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "15.12.2026 02:04 Uhr",
         "name": "Paradiski / La Plagne",
         "headline": "La Plagne: Bau der neuen 10er-Kabinenbahn Télévillage schreitet voran",
@@ -388,7 +386,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "15.12.2026 02:04 Uhr",
         "name": "Paznauntal / Ischgl–Samnaun",
         "headline": "Ischgl: Schwingungsprobleme an neuer Höllkarbahn erfordern Sommerumbau",
@@ -434,12 +432,21 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "09.12.2026 02:03 Uhr",
+        "recency": "breaking",
+        "timestamp": "16.12.2026 02:03 Uhr",
         "name": "Pyrénées",
-        "headline": "Les Angles: 20-Millionen-Euro-Großprojekt zur Modernisierung der Skilifte",
-        "summary": "Im französischen Pyrenäengebiet Les Angles läuft das Vergabeverfahren für eine umfassende Modernisierung. Vorgesehen sind unter anderem der Ersatz alter Schlepplifte durch moderne Sesselbahnen in den Sektoren Balcère und Roc d'Aude sowie die Erweiterung der Schneeanlagen.",
-        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=3524&st=2400"
+        "headline": "Baqueira Beret: Neue 6er-Sesselbahn Mirador mit 90-Grad-Einstieg",
+        "summary": "Im spanischen Skigebiet Baqueira Beret wurde die kuppelbare 4er-Sesselbahn Mirador durch eine moderne 6er-Sesselbahn der D-Line-Generation ersetzt. Dabei wechselte die Garagierung die Seite und der Einstieg erfolgt nun im 90-Grad-Winkel.",
+        "source_url": "https://www.alpinforum.com/threads/8085/page-7",
+        "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "09.12.2026 02:03 Uhr",
+            "headline": "Les Angles: 20-Millionen-Euro-Großprojekt zur Modernisierung der Skilifte",
+            "summary": "Im französischen Pyrenäengebiet Les Angles läuft das Vergabeverfahren für eine umfassende Modernisierung. Vorgesehen sind unter anderem der Ersatz alter Schlepplifte durch moderne Sesselbahnen in den Sektoren Balcère und Roc d'Aude sowie die Erweiterung der Schneeanlagen.",
+            "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=3524&st=2400"
+          }
+        ]
       }
     },
     {
@@ -452,31 +459,12 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "15.12.2026 02:04 Uhr",
         "name": "Saalbach Hinterglemm Leogang Fieberbrunn",
         "headline": "Hinterglemm: Neue 10er-Gondelbahn Reiterkogel feierlich eröffnet",
         "summary": "Im Skicircus Saalbach Hinterglemm Leogang Fieberbrunn wurde die neue Reiterkogelbahn offiziell in Betrieb genommen und ersetzt die bisherige Zubringeranlage.",
         "source_url": "https://www.alpinforum.com/threads/792/page-320"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.491183,
-          46.8050368
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "08.12.2026 02:03 Uhr",
-        "name": "Schöneben–Haideralm / Reschenpass",
-        "headline": "Schöneben-Haideralm: Neue Umlaufbahn nimmt Betrieb mit modernisierten Stationen auf",
-        "summary": "Am Reschenpass dokumentieren aktuelle Bilder die fertiggestellte Trasse und Stationen der neuen Einseilumlaufbahn. Wintersportler berichten zudem über einen besonders zügigen und flüssigen Kabinenumlauf in den neuen Stationsgebäuden.",
-        "source_url": "https://www.alpinforum.com/threads/22055/page-30",
-        "image_url": "https://www.alpinforum.com/attachments/img_20261206_124035-webp.341894/"
       }
     },
     {
@@ -530,24 +518,6 @@
         "headline": "Partenen: Bürgerinitiative sichert Wiederinbetriebnahme des Lifinar-Lifts",
         "summary": "Nachdem der traditionsreiche Dorflift Lifinar in Partenen jahrelang wegen Schneemangels stillstand, sorgt ein neu formiertes Beschneiungsteam für die Reaktivierung des beliebten Übungshangs.",
         "source_url": "https://www.alpinforum.com/threads/72638/page-2"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          13.308631984828244,
-          47.334001977900066
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "08.12.2026 02:03 Uhr",
-        "name": "Snow Space Salzburg – Flachau/Wagrain/St. Johann-Alpendorf",
-        "headline": "Snow Space Salzburg: Vorarbeiten zum Achterjet-Neubau und Start der neuen Grafenbergbahn",
-        "summary": "Die neue Grafenbergbahn in Wagrain überzeugt im Praxisbetrieb mit hohem Tempo und einer spürbar entspannteren Anbindung an den G-Link. Zeitgleich zeichnen sich in Flachau an den Fundamenten bereits die leicht versetzten Stationen für den künftigen Achterjet ab.",
-        "source_url": "https://www.alpinforum.com/threads/2511/page-162"
       }
     },
     {
@@ -621,17 +591,44 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.689913,
+          44.5938264
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "16.12.2026 02:03 Uhr",
+        "name": "Vars / Risoul",
+        "headline": "Forêt Blanche: GPS- und Lidar-Flotte in Vars sowie neue Liftpläne in Risoul",
+        "summary": "Während Vars alle Pistenraupen mit GPS-Führung und Lidar-Schneehöhenmessung ausgerüstet hat, plant Risoul am Clos Chardon den Ersatz des Lifts Razis durch eine kuppelbare Sesselbahn sowie eine Neuanlage zum Col des Saluces.",
+        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=8745&st=11240"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.276507,
           46.1003545
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "12.12.2026 02:03 Uhr",
+        "recency": "breaking",
+        "timestamp": "16.12.2026 02:03 Uhr",
         "name": "4 Vallées / Verbier",
-        "headline": "4 Vallées: Neue Kombibahn nach Savoleyres verbindet Verbier und La Tzoumaz",
-        "summary": "Am 12. Dezember nimmt die neue Télémixte-Bahn Esserts–Planards–Savoleyres ihren Betrieb auf. Die 2,7 Kilometer lange Anlage mit 6er-Sesseln und 10er-Gondeln schließt die historische Lücke zwischen Verbier und La Tzoumaz direkt auf Skiern ohne Skibusse.",
-        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=41319&st=100"
+        "headline": "4 Vallées: Gründung der Seilbahngesellschaft TéléSion für Zubringer nach Mayens de l'Ours",
+        "summary": "Mit einem Startkapital von 6 Millionen Franken durch die Stadt Sion und die Bergbahnen NVRM wurde die Gesellschaft TéléSion gegründet, um das Seilbahnprojekt vom Talort Sion hinauf ins Skigebiet zu realisieren.",
+        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=1274&st=1480",
+        "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "12.12.2026 02:03 Uhr",
+            "headline": "4 Vallées: Neue Kombibahn nach Savoleyres verbindet Verbier und La Tzoumaz",
+            "summary": "Am 12. Dezember nimmt die neue Télémixte-Bahn Esserts–Planards–Savoleyres ihren Betrieb auf. Die 2,7 Kilometer lange Anlage mit 6er-Sesseln und 10er-Gondeln schließt die historische Lücke zwischen Verbier und La Tzoumaz direkt auf Skiern ohne Skibusse.",
+            "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=41319&st=100"
+          }
+        ]
       }
     },
     {
