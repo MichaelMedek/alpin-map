@@ -6,25 +6,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.2327923,
-          47.5609747
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "10.12.2026 02:03 Uhr",
-        "name": "Aflenz Bürgeralm",
-        "headline": "Aflenz Bürgeralm: Demontage der Sessel markiert weiteren Umbauschritt",
-        "summary": "Auf der Aflenz Bürgeralm schreiten die Maßnahmen an den Liftanlagen sichtbar voran. Vor Ort wurden die historischen Sessel bereits komplett vom Förderseil abgenommen und für den weiteren Abtransport bereitgestellt.",
-        "source_url": "https://www.alpinforum.com/threads/2347/page-8",
-        "image_url": "https://www.alpinforum.com/attachments/img_2764-webp.342186/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           11.9102193,
           46.5646703
         ]
@@ -48,7 +29,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "17.12.2026 02:03 Uhr",
         "name": "Andermatt–Sedrun–Disentis",
         "headline": "Disentis: Neue Sesselbahn Parlet feierlich eingeweiht",
@@ -138,13 +119,12 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "10.12.2026 02:03 Uhr",
+        "recency": "breaking",
+        "timestamp": "18.12.2026 02:03 Uhr",
         "name": "3 Zinnen Dolomiten – Helm/Stiergarten/Rotwand/Kreuzbergpass",
-        "headline": "3 Zinnen Dolomiten: Neuer Helmissimo-Sessellift und Piste 11c eingeweiht",
-        "summary": "Im Skigebiet 3 Zinnen Dolomiten nimmt der neue Sessellift Helmissimo seinen Betrieb auf. Skifahrer profitieren zudem von der neu angelegten Piste 11c, die als rote Umfahrungsvariante den steilen Abschnitt der Trasse 11b direkt ab der Helmjet-Bergstation entschärft.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=4351&start=50",
-        "image_url": "https://media.alpinfans.com/live/59/20261209-103627-06dbbfc6_l.jpg"
+        "headline": "3 Zinnen Dolomiten: Neue 10er-Gondelbahn Helmissimo in Vierschach vollendet",
+        "summary": "Am Helm in Vierschach zeigt sich die neue 10er-Gondelbahn Helmissimo von Leitner mitsamt der neu gestalteten Talstation betriebsbereit. Begleitend zum Neubau wurde auch die Skipiste verbreitert und trassentechnisch optimiert.",
+        "source_url": "https://www.funiforum.org/funiforum/node/276705/page8"
       }
     },
     {
@@ -163,6 +143,24 @@
         "headline": "Elm: Großprojekt für technische Beschneiung mit 120 Schneeerzeugern abgeschlossen",
         "summary": "Die Sportbahnen Elm haben ihr 25 Millionen Franken schweres Beschneiungsprojekt in Zusammenarbeit mit TechnoAlpin fertiggestellt. Mit 10 Kilometern neuen Leitungen, 196 Schächten und 120 Schneekanonen können künftig rund 80 Prozent der Pisten technisch beschneit werden.",
         "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=43656"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.9547281,
+          50.4291364
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "18.12.2026 02:03 Uhr",
+        "name": "Erzgebirge / Fichtelberg",
+        "headline": "Fichtelberg: 39-Millionen-Projekt für neue Sesselbahnen droht das Scheitern",
+        "summary": "In Oberwiesenthal spitzt sich der Konflikt um die geplante Lift-Trägergesellschaft zu. Investor Rainer Gläß warnt vor dem Aus des 39 Millionen Euro schweren Modernisierungsprojekts am Fichtelberg, da das Angebot an die Stadt in Kürze ohne Einigung ausläuft.",
+        "source_url": "https://www.alpinforum.com/threads/13862/page-120"
       }
     },
     {
@@ -207,53 +205,35 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.2171807,
-          46.849618
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "10.12.2026 02:03 Uhr",
-        "name": "Flims–Laax–Falera",
-        "headline": "Flims Laax Falera: Traditionsreiches Hotel Vorab schließt im Frühjahr 2027",
-        "summary": "Eine Ära im regionalen Beherbergungsgewerbe geht zu Ende: Das über Generationen familiengeführte Hotel Vorab stellt mangels Nachfolge zum 29. März 2027 seinen Hotelbetrieb ein. Die beliebte hauseigene Pizzeria Veneziana bleibt Gästen jedoch weiterhin erhalten.",
-        "source_url": "https://www.alpinforum.com/threads/1169/page-302"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          11.5283837,
-          47.2075977
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "10.12.2026 02:03 Uhr",
-        "name": "Glungezer",
-        "headline": "Glungezer: Schartenkogelbahn vor Fertigstellung und behördlicher Abnahme",
-        "summary": "Am Glungezer biegen die Arbeiten an der neuen Schartenkogelbahn auf die Zielgerade ein. Die behördliche Abnahme ist für den 15. Dezember terminiert, die Inbetriebnahme für den 18. oder 19. Dezember vorgesehen. Die Bergstation besticht durch eine markante Holzoptik im Stil einer traditionellen Alpenvereinshütte, ergänzt durch ein modernes Panoramarestaurant.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=1104&start=25"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           11.6483076,
           46.5760331
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "17.12.2026 02:03 Uhr",
         "name": "Gröden / Val Gardena and Seiser Alm / Alpe di Siusi",
         "headline": "Seiser Alm: Neue 8er-Sesselbahn Steger-Dellai unmittelbar vor Betriebsstart",
         "summary": "Auf der Seiser Alm sind die finalen Vorbereitungen und Videoabnahmen an der neuen kuppelbaren 8er-Sesselbahn Steger-Dellai von Doppelmayr abgeschlossen; die Anlage nimmt in Kürze den regulären Fahrgastbetrieb auf.",
         "source_url": "https://www.funiforum.org/funiforum/node/318985/page5"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.9982088,
+          47.8016337
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "18.12.2026 02:03 Uhr",
+        "name": "Kasberg / Grünau",
+        "headline": "Kasberg: Historischer Spitzplanecklift nach Jahren wieder reaktiviert",
+        "summary": "Am Kasberg in Grünau im Almtal wurde nach jahrelangem Stillstand der Spitzplanecklift wieder in Betrieb genommen. Obwohl der Schlepplift auf dem aktuellen Pistenplan noch fehlt, erweitert er das Angebot für Skifahrer vor Ort spürbar.",
+        "source_url": "https://www.alpinforum.com/threads/2937/page-14"
       }
     },
     {
@@ -291,6 +271,25 @@
         "headline": "Le Grand Domaine: Neue 10er-Gondelbahn Combelouvière mit gemeinsamer Talstation",
         "summary": "In Doucy steht die neue 10er-Kabinenbahn Combelouvière vor der Fertigstellung. Die Station integriert sich mit neuen Bahnsteigen und einer gemeinsamen Zuwegung harmonisch mit der bestehenden Gondelbahn Celliers.",
         "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=42968&st=60"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.8270157,
+          46.2269942
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "18.12.2026 02:03 Uhr",
+        "name": "Madonna di Campiglio / Pinzolo / Folgàrida / Marilleva",
+        "headline": "Madonna di Campiglio: Neuer Brenzi-Lift geht an den Start",
+        "summary": "Im Skigebiet Madonna di Campiglio wurden die Arbeiten am neuen Brenzi-Lift erfolgreich abgeschlossen. Die Anlage ergänzt das modernisierte Liftnetz und steht pünktlich zum Start der Hauptsaison zur Verfügung.",
+        "source_url": "https://www.alpinforum.com/threads/63815/page-6",
+        "image_url": "https://www.alpinforum.com/attachments/1000048420-webp.343397/"
       }
     },
     {
@@ -384,7 +383,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "17.12.2026 02:03 Uhr",
         "name": "Ponte di Legno/Tonale/Presena Gletscher/Temù (Pontedilegno-Tonale)",
         "headline": "Pontedilegno: Endspurt beim Neubau der 10er-Gondelbahn Corno d'Aola",
@@ -502,7 +501,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "17.12.2026 02:03 Uhr",
         "name": "SkiWelt Wilder Kaiser-Brixental",
         "headline": "SkiWelt: Ausgemusterte Gondeln der Brixenbahn werden ab April verkauft",
@@ -515,12 +514,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.907594,
+          45.4697293
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "18.12.2026 02:03 Uhr",
+        "name": "Tignes / Val d'Isère",
+        "headline": "Tignes: Großes Modernisierungspaket mit Ersatz von Tichot und Grand Huit geplant",
+        "summary": "Die Umweltbehörde MRAe hat die Begutachtung für weitreichende Erneuerungen in Tignes veröffentlicht. Geplant ist der Ersatz der Sesselbahn Tichot durch eine leistungsstarke Kombibahn (TSCD 8-10) mit 4000 p/h sowie die Versetzung des bisherigen 6er-Sessels auf die Trasse des Grand Huit, ergänzt durch Pistenkorrekturen und neue Anfängerareale.",
+        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=1753&st=700"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           6.5666055,
           45.399064
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "17.12.2026 02:03 Uhr",
         "name": "Les Trois Vallées",
         "headline": "Val Thorens: Neuer Aussichtstunnel an der Cime de Caron vollendet",
@@ -558,7 +575,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "17.12.2026 02:03 Uhr",
         "name": "Vallée de Chamonix",
         "headline": "Grands Montets: Bauarbeiten an neuer 3S-Bergstation schreiten voran",
@@ -604,7 +621,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "17.12.2026 02:03 Uhr",
         "name": "Venet",
         "headline": "Venet: Sanierte Pendelbahn abgenommen – Wiedereröffnung am 19. Dezember",
@@ -644,17 +661,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.7376171,
-          47.3293614
+          7.054939392135699,
+          46.30370202011029
         ]
       },
       "properties": {
         "recency": "breaking",
-        "timestamp": "17.12.2026 02:03 Uhr",
-        "name": "Zell am See / Schmittenhöhe",
-        "headline": "Schmittenhöhe: Kabinenschaden bei Sicherheitsüberprüfung der Sonnalmbahn",
-        "summary": "Bei einer behördlichen Überprüfung kam es an der Sonnalmbahn zu einer Kollision, bei der eine Kabine schwer beschädigt wurde. Ein regulärer Zweikabinen-Betrieb ist voraussichtlich erst nach der Wintersaison wieder möglich.",
-        "source_url": "https://www.alpinforum.com/threads/1404/page-69"
+        "timestamp": "18.12.2026 02:03 Uhr",
+        "name": "Villars/Gryon/Les Diablerets",
+        "headline": "Villars-Gryon-Diablerets: Einstellung der Skiverbindung zwischen Leysin und Les Mosses droht",
+        "summary": "In den Waadtländer Voralpen steht das Einstellen der traditionsreichen Skiverbindung zwischen Leysin und Les Mosses im Raum. Mit der möglichen Stilllegung von Sesselliften wie Solepraz drohen wichtige Pistenachsen und Entlastungsanlagen dauerhaft wegzufallen.",
+        "source_url": "https://www.alpinforum.com/threads/42264/page-6"
       }
     },
     {
@@ -662,18 +679,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.7163465,
-          45.9609858
+          12.7376171,
+          47.3293614
         ]
       },
       "properties": {
         "recency": "weekly",
-        "timestamp": "10.12.2026 02:03 Uhr",
-        "name": "Matterhorn: Zermatt / Breuil-Cervinia / Valtournenche",
-        "headline": "Zermatt: Neue 6er-Sesselbahn Patrullarve startet am 12. Dezember",
-        "summary": "Die Zermatt Bergbahnen nehmen am 12. Dezember die neue 6er-Sesselbahn Patrullarve feierlich in Betrieb. Zur Jungfernfahrt wartet auf Gäste eine süße Überraschung. Die mit Wetterschutzhauben ausgestattete Anlage sorgt künftig für deutlich mehr Fahrkomfort in den oft schattigen und kalten Hangabschnitten des Frühwinters.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3908&start=175",
-        "image_url": "https://alpinfans.com/download/file.php?id=127722&mode=view"
+        "timestamp": "17.12.2026 02:03 Uhr",
+        "name": "Zell am See / Schmittenhöhe",
+        "headline": "Schmittenhöhe: Kabinenschaden bei Sicherheitsüberprüfung der Sonnalmbahn",
+        "summary": "Bei einer behördlichen Überprüfung kam es an der Sonnalmbahn zu einer Kollision, bei der eine Kabine schwer beschädigt wurde. Ein regulärer Zweikabinen-Betrieb ist voraussichtlich erst nach der Wintersaison wieder möglich.",
+        "source_url": "https://www.alpinforum.com/threads/1404/page-69"
       }
     }
   ]
