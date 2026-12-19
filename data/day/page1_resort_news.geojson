@@ -119,7 +119,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "18.12.2026 02:03 Uhr",
         "name": "3 Zinnen Dolomiten – Helm/Stiergarten/Rotwand/Kreuzbergpass",
         "headline": "3 Zinnen Dolomiten: Neue 10er-Gondelbahn Helmissimo in Vierschach vollendet",
@@ -132,53 +132,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.1718971,
-          46.9188827
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "11.12.2026 02:03 Uhr",
-        "name": "Elm",
-        "headline": "Elm: Großprojekt für technische Beschneiung mit 120 Schneeerzeugern abgeschlossen",
-        "summary": "Die Sportbahnen Elm haben ihr 25 Millionen Franken schweres Beschneiungsprojekt in Zusammenarbeit mit TechnoAlpin fertiggestellt. Mit 10 Kilometern neuen Leitungen, 196 Schächten und 120 Schneekanonen können künftig rund 80 Prozent der Pisten technisch beschneit werden.",
-        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=43656"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           12.9547281,
           50.4291364
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "18.12.2026 02:03 Uhr",
         "name": "Erzgebirge / Fichtelberg",
         "headline": "Fichtelberg: 39-Millionen-Projekt für neue Sesselbahnen droht das Scheitern",
         "summary": "In Oberwiesenthal spitzt sich der Konflikt um die geplante Lift-Trägergesellschaft zu. Investor Rainer Gläß warnt vor dem Aus des 39 Millionen Euro schweren Modernisierungsprojekts am Fichtelberg, da das Angebot an die Stadt in Kürze ohne Einigung ausläuft.",
         "source_url": "https://www.alpinforum.com/threads/13862/page-120"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          7.4810866,
-          46.025975
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "11.12.2026 02:03 Uhr",
-        "name": "Espace Dent Blanche",
-        "headline": "Espace Dent Blanche: Blanchalpe stimmt engerer Kooperation mit Evolène und Arolla zu",
-        "summary": "Die Betreibergesellschaft Blanchalpe SA in La Forclaz hat einem engen operativen Schulterschluss mit Télé-Evolène und Arolla zugestimmt. Durch gemeinsame Materialbeschaffung und flexiblen Personalaustausch sollen die kleinen Stationen im Val d'Hérens wirtschaftlich stabilisiert werden.",
-        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=34620&st=180"
       }
     },
     {
@@ -198,6 +162,24 @@
         "summary": "Im Teilgebiet Buffaure hat die neue kuppelbare 10er-Kabinenbahn Col de Valvacin ihren regulären Betrieb aufgenommen. Die moderne Bahn ersetzt den bisherigen Sessellift und meisterte nach einer kurzen morgendlichen Startverzögerung den Skitag reibungslos.",
         "source_url": "https://alpinfans.com/viewtopic.php?t=4374",
         "image_url": "https://media.alpinfans.com/studio/68/20261212-173044-ecdf4996_l.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5283837,
+          47.2075977
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "19.12.2026 02:03 Uhr",
+        "name": "Glungezer",
+        "headline": "Glungezer: Inbetriebnahme des Schartenkogel-Express verzögert sich wegen Brandschutzmängeln",
+        "summary": "Die für das Wochenende geplante Jungfernfahrt des neuen Schartenkogel-Express am Glungezer musste kurzfristig verschoben werden. Bei der behördlichen Abnahme stellte die Tiroler Landesstelle für Brandverhütung bauliche Mängel fest, während die Seilbahnbehörde des Bundes bereits ihre Zustimmung signalisiert hatte. Die Verantwortlichen arbeiten an der Behebung, um die Bahn noch vor den Feiertagen in Betrieb zu nehmen.",
+        "source_url": "https://www.alpinforum.com/threads/3336/page-31"
       }
     },
     {
@@ -228,7 +210,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "18.12.2026 02:03 Uhr",
         "name": "Kasberg / Grünau",
         "headline": "Kasberg: Historischer Spitzplanecklift nach Jahren wieder reaktiviert",
@@ -283,7 +265,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "18.12.2026 02:03 Uhr",
         "name": "Madonna di Campiglio / Pinzolo / Folgàrida / Marilleva",
         "headline": "Madonna di Campiglio: Neuer Brenzi-Lift geht an den Start",
@@ -308,24 +290,6 @@
         "headline": "Claviere: Vorbereitung für Lawinenauslösesystem an der Sesselbahn Colletto Verde",
         "summary": "Im Skigebiet Claviere im Verbund der Via Lattea laufen Schneeräum- und Sicherungsarbeiten zur Fertigstellung der Gasex-Lawinenschutzanlage an der künftigen 4er-Sesselbahn Colletto Verde.",
         "source_url": "https://www.funiforum.org/funiforum/node/259940/page37"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          9.8392428,
-          46.4978958
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "11.12.2026 02:03 Uhr",
-        "name": "Oberengadin / St. Moritz",
-        "headline": "Lagalb: Pendelbahn startet mit Dummy-Gegengewicht und 20-Minuten-Takt",
-        "summary": "Nachdem eine der beiden Kabinen der Lagalbbahn beim sommerlichen Rücktransport beschädigt wurde, kommt diesen Winter eine unbemannte Dummy-Kabine als reines Ausgleichsgewicht zum Einsatz. Der Personenverkehr wird mit nur einer Gondel abgewickelt, wodurch sich der Fahrplantakt auf 20 Minuten verlängert.",
-        "source_url": "https://www.alpinforum.com/threads/2535/page-107"
       }
     },
     {
@@ -389,17 +353,7 @@
         "headline": "Pontedilegno: Endspurt beim Neubau der 10er-Gondelbahn Corno d'Aola",
         "summary": "An der neuen Kabinenbahn zum Corno d'Aola werden aktuell die Gondeln eingehängt. Ziel der Bergbahnen bleibt eine pünktliche Inbetriebnahme der markanten Holztalstation und der neuen Mittelstation vor den Weihnachtsfeiertagen.",
         "source_url": "https://www.alpinforum.com/threads/11916/page-10",
-        "image_url": "https://www.alpinforum.com/attachments/1000048347-webp.343193/",
-        "older_news": [
-          {
-            "recency": "weekly",
-            "timestamp": "11.12.2026 02:03 Uhr",
-            "headline": "Passo del Tonale: Neue 10er-Gondelbahn Malga Valbiolo vor Fertigstellung",
-            "summary": "Am Passo del Tonale biegt der Neubau der 10er-Gondelbahn Malga Valbiolo auf die Zielgerade ein. Die moderne Leitner-Umlaufbahn ersetzt die alte kuppelbare 4er-Sesselbahn und soll zur Wintersaison den Komfort für Anfänger und Skischulen maßgeblich verbessern.",
-            "source_url": "https://www.funiforum.org/funiforum/node/306463/page6",
-            "image_url": "https://www.funiforum.org/immagini_forum/26/20261210221600_4f8575cbad5044c5984b16eb8a8e9abe.jpeg"
-          }
-        ]
+        "image_url": "https://www.alpinforum.com/attachments/1000048347-webp.343193/"
       }
     },
     {
@@ -519,7 +473,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "18.12.2026 02:03 Uhr",
         "name": "Tignes / Val d'Isère",
         "headline": "Tignes: Großes Modernisierungspaket mit Ersatz von Tichot und Grand Huit geplant",
@@ -639,13 +593,20 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "16.12.2026 02:03 Uhr",
+        "recency": "breaking",
+        "timestamp": "19.12.2026 02:03 Uhr",
         "name": "4 Vallées / Verbier",
-        "headline": "4 Vallées: Gründung der Seilbahngesellschaft TéléSion für Zubringer nach Mayens de l'Ours",
-        "summary": "Mit einem Startkapital von 6 Millionen Franken durch die Stadt Sion und die Bergbahnen NVRM wurde die Gesellschaft TéléSion gegründet, um das Seilbahnprojekt vom Talort Sion hinauf ins Skigebiet zu realisieren.",
-        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=1274&st=1480",
+        "headline": "4 Vallées: Neue 6er-Sesselbahn Greppon Blanc in Nendaz nimmt regulären Betrieb auf",
+        "summary": "Im Sektor Nendaz der 4 Vallées konnte die neue kuppelbare 6er-Sesselbahn Greppon Blanc pünktlich ihren Betrieb aufnehmen. Die moderne Hochgeschwindigkeitsanlage ersetzt die bisherigen Schlepplifte und sorgt für eine deutliche Komfortsteigerung auf der wichtigen Verbindungsachse.",
+        "source_url": "https://alpinfans.com/viewtopic.php?t=458&start=125",
         "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "16.12.2026 02:03 Uhr",
+            "headline": "4 Vallées: Gründung der Seilbahngesellschaft TéléSion für Zubringer nach Mayens de l'Ours",
+            "summary": "Mit einem Startkapital von 6 Millionen Franken durch die Stadt Sion und die Bergbahnen NVRM wurde die Gesellschaft TéléSion gegründet, um das Seilbahnprojekt vom Talort Sion hinauf ins Skigebiet zu realisieren.",
+            "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=1274&st=1480"
+          },
           {
             "recency": "weekly",
             "timestamp": "12.12.2026 02:03 Uhr",
@@ -661,12 +622,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          5.559801,
+          45.044495
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "19.12.2026 02:03 Uhr",
+        "name": "Espace Villard Corrençon – Villard-de-Lans/Corrençon-en-Vercors",
+        "headline": "Villard-de-Lans: Umweltbehörde prüft Neubau der 10er-Gondelbahn Pré des Preys mit 3.500 P/h",
+        "summary": "In Villard-de-Lans soll die bestehende Kabinenbahn Pré des Preys durch eine moderne 10er-Gondelbahn ersetzt werden. Mit einer projektierten Förderleistung von 3.500 Personen pro Stunde würde die Neuanlage die Kapazität des Vorgängers fast verdreifachen. Das Vorhaben liegt der Umweltbehörde MRAe zur Prüfung vor, wirft jedoch angesichts gestrichener Bettenprojekte Fragen zur Auslastung auf.",
+        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=17967&st=140"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.054939392135699,
           46.30370202011029
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "18.12.2026 02:03 Uhr",
         "name": "Villars/Gryon/Les Diablerets",
         "headline": "Villars-Gryon-Diablerets: Einstellung der Skiverbindung zwischen Leysin und Les Mosses droht",
