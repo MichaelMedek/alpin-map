@@ -1,60 +1,65 @@
 {
-  "generated_at": "2026-12-19T01:03:00Z",
+  "generated_at": "2026-12-20T01:04:00Z",
   "reports": [
     {
-      "headline": "Sonniger Saisonauftakt auf der Fageralm: Einsames Naturschneeparadies über Forstau",
-      "summary": "Während in den großen Nachbargebieten der Föhnsturm tobt, feiert die beschauliche Fageralm oberhalb von Forstau einen Saisonstart wie aus dem Bilderbuch. Bei strahlend blauem Himmel und völlig leeren Pisten präsentiert sich das traditionsreiche Almgebiet als verträumter Gegenentwurf zur Hektik der Großraumskigebiete. Die sanft kupierten Almwiesen sind mit einer griffigen Naturschneedecke überzogen, die bis zur Mittelstation reicht und spielerisches Carven über natürliche Wellen erlaubt. Nostalgische Schlepplifte surren über die unberührten Hänge – ein entschleunigender Geheimtipp für Wintersportler, die echten Pistengenuss in purer Bergidylle suchen.",
-      "source_url": "https://www.alpinforum.com/threads/72977/",
+      "headline": "Krippenstein am Dachstein: Wildes Hochgebirgserlebnis über dem Hallstätter See",
+      "summary": "Weit abseits des massentouristischen Pistentrubels bot der Saisonstart auf dem Krippenstein ein seltenes, fast schon westalpines Skierlebnis. Trotz Föhnsturms und anfänglicher Organisationswirren an der Talstation lichtete sich der Wind rechtzeitig zur Öffnung der ersten beiden Sektionen und der Sesselbahn. Über fast 1.500 Höhenmeter zog sich die monumentale Talabfahrt talwärts, stets mit erhabenen Tiefblicken auf den spiegelnden Hallstätter See und das schroffe Dachsteinmassiv. Die harte Unterlage präsentierte sich bei geringem Publikumsandrang bestens fahrbar und belohnte all jene, die den Mut zu diesem rauen Naturjuwel im oberösterreichischen Salzkammergut hatten.",
+      "source_url": "https://www.alpinforum.com/threads/72982/",
       "image_urls": [
-        "https://www.alpinforum.com/attachments/20261218_111715-webp.343611/",
-        "https://www.alpinforum.com/attachments/20261218_112037-webp.343613/",
-        "https://www.alpinforum.com/attachments/20261218_113327-webp.343615/",
-        "https://www.alpinforum.com/attachments/20261218_131157-webp.343625/",
-        "https://www.alpinforum.com/attachments/20261218_121516-webp.343627/",
-        "https://www.alpinforum.com/attachments/20261218_111729-webp.343629/"
+        "https://www.alpinforum.com/attachments/113198-webp.343858/",
+        "https://www.alpinforum.com/attachments/113239-webp.343868/",
+        "https://www.alpinforum.com/attachments/113280-webp.343875/",
+        "https://www.alpinforum.com/attachments/113335-webp.343886/",
+        "https://www.alpinforum.com/attachments/113357-webp.343888/",
+        "https://www.alpinforum.com/attachments/113405-webp.343892/"
       ]
     }
   ],
   "tips": [
     {
-      "headline": "Montafon: Kristberg als entspannter Geheimtipp für Wiedereinsteiger",
-      "summary": "Wer nach einer längeren Pause entspannt in den Skitag starten möchte oder mit vorsichtigen Anfängern unterwegs ist, findet am Kristberg im Montafon ideale, flache Übungshänge ohne den Trubel der Großskigebiete. Lediglich der Schlepplift erfordert etwas Aufmerksamkeit.",
-      "source_url": "https://www.alpinforum.com/threads/72489/"
+      "headline": "Davos Klosters: Kostenloser Nahverkehr nun direkt im Skiticket integriert",
+      "summary": "Wintersportler mit gültigem Bergbahnticket der Davos Klosters Mountains (ab Halbtagskarten sowie Mehrtages- und Saisonpässe) nutzen Busse und Züge im Rahmen der Ausübung des Wintersports gratis.",
+      "source_url": "https://alpinfans.com/viewtopic.php?t=37&start=325"
     },
     {
-      "headline": "Skischaukel Radstadt-Altenmarkt: Frühstart auf der Radstädter Seite",
-      "summary": "Auf der Skischaukel Radstadt-Altenmarkt lohnt sich der Einstieg direkt um 8:30 Uhr: Die Pisten sind morgens makellos präpariert. Für zügige Wiederholungsfahrten empfiehlt sich die Radstädter Seite mit modernen, schnellen Bahnen, während die Lifte auf Altenmarkter Seite gemächlicher unterwegs sind.",
-      "source_url": "https://www.alpinforum.com/threads/72976/"
+      "headline": "Damüls-Mellau: Einstieg in Mellau spart morgens wertvolle Zeit",
+      "summary": "Wer über den Bregenzerwald anreist, sollte direkt die großzügigen Parkplätze an der Mellaubahn ansteuern: Die Bahn startet früher in den Betrieb, und man nutzt die leeren Pisten am Suttis, bevor der Publikumsstrom aus Damüls herüberwechselt.",
+      "source_url": "https://www.alpinforum.com/threads/72965/"
+    },
+    {
+      "headline": "Schwarzwald: Langlauf-Alternative im Rothausloipenzentrum Schönwald",
+      "summary": "Während milde Temperaturen und Regen vielen Loipen im Schwarzwald zusetzen, hält das Loipenzentrum in Schönwald eine gespurte Schnee-Runde für Nordisch-Sportler aufrecht.",
+      "source_url": "https://alpinfans.com/viewtopic.php?t=4098&start=25"
     }
   ],
   "controversial": [
     {
-      "headline": "Dimensionierung von Seilbahnen: 3.500 P/h Gondelbahn für Villard-de-Lans im Vercors",
+      "headline": "Ausrichtung und Preisniveau der Weissen Arena Laax: Lifestyle-Konzept versus Wintersportbasis",
       "pro": [
-        "Beseitigung von Engpässen und Wartezeiten an frequenzstarken Wochenenden",
-        "Zukunftssichere Investition mit modernem Komfort für die nächsten drei Jahrzehnte",
-        "Hohe Förderleistung entzerrt die Zubringer-Situation aus dem Tal spürbar"
+        "Wirtschaftlich erfolgreiche Kennzahlen und solide Dividenden für Anteilseigner",
+        "Hohe Attraktivität für internationale Gäste, Freestyle-Szene und urbanes Publikum",
+        "Moderne Großinvestitionen wie der FlemXpress stärken den Ganzjahrestourismus"
       ],
       "contra": [
-        "Mit 3.500 P/h überdimensioniert für ein Mittelgebirgsgebiet mit unsicherer Schneelage",
-        "Bedarf nach Streichung geplanter Bettenprojekte im Tal fraglich",
-        "Eine direkte Anbindung vom Dorfzentrum zur Schneefront wäre verkehrspolitisch dringender gewesen"
+        "Massive Tagespass-Preise von bis zu 120 CHF schrecken Familien und Stammgäste ab",
+        "Mangelhafter Ausbau der technischen Beschneiung führt zu späten Pistenöffnungen",
+        "Verlust der traditionellen Zielgruppen aus dem süddeutschen Raum und den Zentren"
       ],
-      "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=17967&st=140"
+      "source_url": "https://alpinfans.com/viewtopic.php?t=4355&start=100"
     },
     {
-      "headline": "Skihallen-Großprojekt in Österreich: Sinnvoller Ganzjahres-Stützpunkt oder Steuergeld-Verschwendung?",
+      "headline": "Neubau-Liaison Pra Loup – La Foux d'Allos: 45-Millionen-Projekt im Espace Lumière erhitzt die Gemüter",
       "pro": [
-        "Ganzjährige, witterungsunabhängige Trainingsbedingungen für den Nachwuchs- und Profisport direkt im Inland",
-        "Entlastung schmelzender Sommergletscher und Vermeidung weiter Trainingsreisen ins Ausland",
-        "Erfolgreiche Vorbilder wie die norwegische Skihalle SNØ kombinieren Breiten- und Spitzensport unter einem Dach"
+        "Sichert den langfristigen Fortbestand der Skigebietsverbindung zwischen beiden Talschaften",
+        "Nutzt eine befristete Finanzierungsförderung von rund 45 Millionen Euro durch das Département",
+        "Ermöglicht eine schneesichere und moderne Rückkehr ohne veraltete Schlepplifte"
       ],
       "contra": [
-        "Hohe Baukosten und drohende Belastung der Steuerzahler durch staatliche Subventionen",
-        "Fragwürdiger ökologischer Fußabdruck und hoher Energieaufwand im traditionellen Bergland Österreich",
-        "Konkurrenz um öffentliche Fördermittel zu anderen sportlichen Großbauprojekten"
+        "Mangelnde Bürgerbeteiligung und Intransparenz gegenüber Naturschutzverbänden",
+        "Eingriffe in das weitgehend unberührte Vallon de Serrenier und Verlust von Freeride-Arealen",
+        "Öffentliche Auflage und Baubeschluss sollen ohne Prüfung alternativer Trassen durchgesetzt werden"
       ],
-      "source_url": "https://www.alpinforum.com/threads/72385/"
+      "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=40305&st=20"
     }
   ]
 }
