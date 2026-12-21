@@ -1,1017 +1,673 @@
 {
-  "generated_at": "2026-12-20T01:04:00Z",
+  "generated_at": "2026-12-21T01:04:00Z",
   "report": {
-    "post_id": 5518129,
-    "title": "Spannender Saisonstart am Dachstein mit phänomenalen Ausblicken",
-    "author": "Snowworld-Warth",
+    "post_id": 5518158,
+    "title": "Fanningberg: Ueberraschender Sonnenschein im sympathischen Familienskigebiet",
+    "author": "Jay",
     "forum": "alpinforum",
-    "source_url": "https://www.alpinforum.com/posts/5518129/",
-    "date": "2026-12-19",
-    "post_date": "2026-12-19",
-    "text": "Eigentlich wollte ich heute nur ins Skigebiet Loser. Doch gestern fiel mir auf der Karte diese Seilbahnkette mit zugehöriger Piste auf, die mich schon lange reizte und wo ich nie genau wusste, was einen dort erwartet. Bisher bin ich nur im Sommer hier vorbeigekommen und die wilde Gebirgslandschaft weckte großes Interesse. Also gestern nachgeschaut und siehe da: Heute Saisonstart mit geöffneten Pisten! Also den Tag zweigeteilt und pünktlich um 08:30 an der Talstation gewesen. Ich hatte an einem Samstag mit großem Andrang gerechnet und hatte schon Bedenken wegen der Kapazität der Pendelbahn. Aber es war dann doch den ganzen Vormittag nur sehr wenig los. Tatsächlich gab es morgens erstmal Chaos mit sehr unterschiedlichen Informationen von den verschiedenen Mitarbeitern. Zum einen ist ihnen wohl erst heute Morgen aufgefallen, dass die Schneelage im unteren Drittel doch nur so mittel ist und sie wollten es erstmal noch überprüfen. Angeblich ganz viel Eis und viele Steine. Das hätte ihnen genauso gut auch schon gestern auffallen können... Also ein etwas unorganisierter Saisonstart. Dann gab's zwischenzeitlich noch eine Unterbrechung wegen dem Föhnsturm, aber schließlich lief der Betrieb dann doch geregelt und sogar die Sesselbahn machte noch auf. Nur die dritte Pendelbahnsektion blieb wegen des Windes zu. Der Wind ließ allerdings zunehmend nach und auch die Talabfahrt war übrigens nur normal hart gefroren und es waren eher mal Blätter und Dreck als wirkliche Steine (die musste man wirklich suchen). Im Vergleich zu anderen Skigebieten in schneearmen Dezembern oder Restschneefahren im Frühjahr also alles harmlos und die Abfahrt wirklich gut zu fahren (fast 1.500 HM). Wenn es allerdings warm bleibt könnte es bald hingegen schon wieder eng werden mit manchen Stellen... Das Skigebiet und die Aussichten sind tatsächlich phänomenal und wahrscheinlich eines der spannendsten Gebiete im Osten Österreichs. Dachstein, Hallstätter See, alles immer im Blick. Wirklich ein besonderer Skivormittag mit tollen Eindrücken, die man sonst eher aus den Westalpen kennt. Und fünf Runden gingen sich schließlich aus bevor es dann wie geplant zum Loser ging."
+    "source_url": "https://www.alpinforum.com/posts/5518158/",
+    "date": "2026-12-18",
+    "post_date": "2026-12-20",
+    "text": "Anfahrt: Ca. 30 Minuten von Obertauern. Wetter: Überwiegend bewölkt und im oberen Bereich recht stürmisch. Entgegen der eher schlechten Wettervorhersage kam zwischendurch sogar die Sonne raus. Schneelage: Insgesamt gute Schneelage. Geöffnete Anlagen: 6-KSB Samsonbahn 6-KSB Zirbenjet Einer der Doppel SL an der Talstation Der Moserkopflift ganz links im Skigebiet war leider noch geschlossen. Auch die schwarze Abfahrt am Zirbenjet hatte im oberen Bereich noch nicht genügend Schnee. Pistenplan: https://www.bergfex.at/fanningberg/panorama/ Bericht: Nachdem ich noch einmal zwei Stunden morgens Skifahren wollte, ging es diesmal zum Fanningberg. Habe mich sehr darauf gefreut, wieder einmal ein neues Skigebiet kennenzulernen, und bin entsprechend früh losgefahren. Besonders erfreulich war, dass die Lifte bereits um 8:30 Uhr statt wie angekündigt um 9:00 Uhr liefen. Das überschaubare Skigebiet bietet einen schönen Mix aus blauen Pisten und einigen durchaus sportlichen, steileren Hängen. Schade, dass der Moserkopflift noch nicht in Betrieb war. Auch hier wieder einige sehr nette Skihütten und insgesamt ein wirklich schönes, sympathisches Familienskigebiet. Hat viel Spaß gemacht und es hat sich auf jeden Fall gelohnt, auch dieses Gebiet im Lungau kennenzulernen. Ich merke für mich, wie ich kleinere Skigebiete mittlerweile mehr schätze als die überlaufenen Großgebiete. Einziger Negativpunkt war die doch recht langsame Fahrtgeschwindigkeit der KSBs. Mag an wenigen Besuchern und/oder Sturm gelegen haben."
   },
   "center": [
-    47.52446565000001,
-    13.691385124999996
+    47.17016081871344,
+    13.674478216374268
   ],
-  "placed_count": 40,
+  "placed_count": 19,
   "photos": [
     {
-      "url": "https://www.alpinforum.com/attachments/113198-webp.343858/",
-      "description": "bevor es dann wie geplant zum Loser ging.",
+      "url": "https://www.alpinforum.com/attachments/img_8229-webp.343971/",
+      "description": "Einziger Negativpunkt war die doch recht langsame Fahrtgeschwindigkeit der KSBs. Mag an wenigen Besuchern und/oder Sturm gelegen haben.",
       "geo": {
-        "latitude": 47.522836,
-        "longitude": 13.693167,
-        "elevation_m": 2065.4,
-        "captured_at": "2026-12-19T08:47:26"
+        "latitude": 47.16958611111111,
+        "longitude": 13.693252777777777,
+        "elevation_m": 1495.5114678899083,
+        "captured_at": "2026-12-18T08:35:24"
       },
       "placed": true,
       "lift": {
-        "id": 25732352,
-        "name": "Krippensteinbahn 3",
-        "cat": "PB",
-        "dist": 33
+        "id": 33197854,
+        "name": "Samson-Sesselbahn",
+        "cat": "SB",
+        "dist": 32
       },
       "piste": {
         "name": "",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 7
+        "diff": "novice",
+        "ptype": "connection",
+        "dist": 0
       },
       "n": 0
     },
     {
-      "url": "https://www.alpinforum.com/attachments/113201-webp.343859/",
+      "url": "https://www.alpinforum.com/attachments/img_8230-webp.343972/",
       "description": null,
       "geo": {
-        "latitude": 47.522,
-        "longitude": 13.693023,
-        "elevation_m": 2056.5,
-        "captured_at": "2026-12-19T08:48:38"
+        "latitude": 47.16918888888889,
+        "longitude": 13.692502777777777,
+        "elevation_m": 1507.3311793214862,
+        "captured_at": "2026-12-18T08:36:42"
       },
       "placed": true,
       "lift": {
-        "id": 85485481,
-        "name": "Sessellift Krippenstein",
+        "id": 33197854,
+        "name": "Samson-Sesselbahn",
         "cat": "SB",
-        "dist": 52
+        "dist": 5
       },
       "piste": {
-        "name": "Abfahrt Sessellift",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 4
+        "name": "",
+        "diff": "intermediate",
+        "ptype": "connection",
+        "dist": 28
       },
       "n": 1
     },
     {
-      "url": "https://www.alpinforum.com/attachments/113205-webp.343860/",
+      "url": "https://www.alpinforum.com/attachments/img_8231-webp.343973/",
       "description": null,
       "geo": {
-        "latitude": 47.521608,
-        "longitude": 13.69316,
-        "elevation_m": 2046.1,
-        "captured_at": "2026-12-19T08:49:18"
+        "latitude": 47.168819444444445,
+        "longitude": 13.688225000000001,
+        "elevation_m": 1569.9085020242915,
+        "captured_at": "2026-12-18T08:38:07"
       },
       "placed": true,
       "lift": {
-        "id": 85485481,
-        "name": "Sessellift Krippenstein",
+        "id": 33197854,
+        "name": "Samson-Sesselbahn",
         "cat": "SB",
-        "dist": 82
+        "dist": 2
       },
       "piste": {
-        "name": "Abfahrt Sessellift",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 4
+        "name": "",
+        "diff": "intermediate",
+        "ptype": "snow_park",
+        "dist": 21
       },
       "n": 2
     },
     {
-      "url": "https://www.alpinforum.com/attachments/113208-webp.343861/",
+      "url": "https://www.alpinforum.com/attachments/img_8232-webp.343974/",
       "description": null,
       "geo": {
-        "latitude": 47.521568,
-        "longitude": 13.693147,
-        "elevation_m": 2044.9,
-        "captured_at": "2026-12-19T08:49:26"
+        "latitude": 47.168591666666664,
+        "longitude": 13.685625,
+        "elevation_m": 1623.9856093979442,
+        "captured_at": "2026-12-18T08:38:58"
       },
       "placed": true,
       "lift": {
-        "id": 85485481,
-        "name": "Sessellift Krippenstein",
+        "id": 33197854,
+        "name": "Samson-Sesselbahn",
         "cat": "SB",
-        "dist": 86
+        "dist": 1
       },
       "piste": {
-        "name": "Abfahrt Sessellift",
-        "diff": "easy",
+        "name": "",
+        "diff": "freeride",
         "ptype": "downhill",
-        "dist": 4
+        "dist": 8
       },
       "n": 3
     },
     {
-      "url": "https://www.alpinforum.com/attachments/113211-webp.343862/",
+      "url": "https://www.alpinforum.com/attachments/img_8234-webp.343975/",
       "description": null,
       "geo": {
-        "latitude": 47.520811,
-        "longitude": 13.692358,
-        "elevation_m": 2021.6,
-        "captured_at": "2026-12-19T08:51:01"
+        "latitude": 47.16744722222222,
+        "longitude": 13.673174999999999,
+        "elevation_m": 1919.8994932432433,
+        "captured_at": "2026-12-18T08:43:07"
       },
       "placed": true,
-      "lift": null,
+      "lift": {
+        "id": 1595960217,
+        "name": "Samson-Sesselbahn",
+        "cat": "SB",
+        "dist": 3
+      },
       "piste": {
-        "name": "Skiabfahrt Krippenstein - Gjaidalm",
-        "diff": "easy",
+        "name": "",
+        "diff": "freeride",
         "ptype": "downhill",
-        "dist": 4
+        "dist": 2
       },
       "n": 4
     },
     {
-      "url": "https://www.alpinforum.com/attachments/113214-webp.343863/",
+      "url": "https://www.alpinforum.com/attachments/img_8235-webp.343976/",
       "description": null,
       "geo": {
-        "latitude": 47.520809,
-        "longitude": 13.692312,
-        "elevation_m": 2021.2,
-        "captured_at": "2026-12-19T08:51:28"
+        "latitude": 47.167163888888886,
+        "longitude": 13.670024999999999,
+        "elevation_m": 1974.9802867383512,
+        "captured_at": "2026-12-18T08:44:09"
       },
       "placed": true,
-      "lift": null,
+      "lift": {
+        "id": 1595960217,
+        "name": "Samson-Sesselbahn",
+        "cat": "SB",
+        "dist": 2
+      },
       "piste": {
-        "name": "Skiabfahrt Krippenstein - Gjaidalm",
+        "name": "Familienabfahrt",
         "diff": "easy",
         "ptype": "downhill",
-        "dist": 2
+        "dist": 42
       },
       "n": 5
     },
     {
-      "url": "https://www.alpinforum.com/attachments/113216-webp.343864/",
+      "url": "https://www.alpinforum.com/attachments/img_8236-webp.343977/",
       "description": null,
       "geo": {
-        "latitude": 47.520809,
-        "longitude": 13.6923,
-        "elevation_m": 2021.2,
-        "captured_at": "2026-12-19T08:51:34"
+        "latitude": 47.167141666666666,
+        "longitude": 13.669869444444444,
+        "elevation_m": 1975.5979865771812,
+        "captured_at": "2026-12-18T08:44:12"
       },
       "placed": true,
-      "lift": null,
+      "lift": {
+        "id": 1595960217,
+        "name": "Samson-Sesselbahn",
+        "cat": "SB",
+        "dist": 3
+      },
       "piste": {
-        "name": "Skiabfahrt Krippenstein - Gjaidalm",
+        "name": "Familienabfahrt",
         "diff": "easy",
         "ptype": "downhill",
-        "dist": 2
+        "dist": 44
       },
       "n": 6
     },
     {
-      "url": "https://www.alpinforum.com/attachments/113220-webp.343865/",
+      "url": "https://www.alpinforum.com/attachments/img_8237-webp.343978/",
       "description": null,
       "geo": {
-        "latitude": 47.520571,
-        "longitude": 13.691483,
-        "elevation_m": 2005.2,
-        "captured_at": "2026-12-19T08:53:37"
+        "latitude": 47.16658888888889,
+        "longitude": 13.6671,
+        "elevation_m": 2012.5969084423305,
+        "captured_at": "2026-12-18T08:45:38"
       },
       "placed": true,
-      "lift": null,
+      "lift": {
+        "id": 1595960217,
+        "name": "Samson-Sesselbahn",
+        "cat": "SB",
+        "dist": 36
+      },
       "piste": {
-        "name": "Skiabfahrt Krippenstein - Gjaidalm",
-        "diff": "easy",
+        "name": "Schmiedabfahrt",
+        "diff": "intermediate",
         "ptype": "downhill",
         "dist": 2
       },
       "n": 7
     },
     {
-      "url": "https://www.alpinforum.com/attachments/113224-webp.343866/",
+      "url": "https://www.alpinforum.com/attachments/img_8238-webp.343979/",
       "description": null,
       "geo": {
-        "latitude": 47.520562,
-        "longitude": 13.691468,
-        "elevation_m": 2004.4,
-        "captured_at": "2026-12-19T08:53:46"
+        "latitude": 47.16625555555555,
+        "longitude": 13.680094444444444,
+        "elevation_m": 1789.3936591809775,
+        "captured_at": "2026-12-18T08:47:28"
       },
       "placed": true,
       "lift": null,
       "piste": {
-        "name": "Skiabfahrt Krippenstein - Gjaidalm",
-        "diff": "easy",
+        "name": "Schmiedabfahrt",
+        "diff": "intermediate",
         "ptype": "downhill",
-        "dist": 2
+        "dist": 1
       },
       "n": 8
     },
     {
-      "url": "https://www.alpinforum.com/attachments/113229-webp.343867/",
+      "url": "https://www.alpinforum.com/attachments/img_8239-webp.343980/",
       "description": null,
       "geo": {
-        "latitude": 47.520966,
-        "longitude": 13.689331000000001,
-        "elevation_m": 1979.6,
-        "captured_at": "2026-12-19T08:54:32"
+        "latitude": 47.16885277777777,
+        "longitude": 13.671427777777778,
+        "elevation_m": 1933.4247967479675,
+        "captured_at": "2026-12-18T09:00:12"
       },
       "placed": true,
-      "lift": {
-        "id": 25732352,
-        "name": "Krippensteinbahn 3",
-        "cat": "PB",
-        "dist": 59
-      },
+      "lift": null,
       "piste": {
-        "name": "Skiabfahrt Krippenstein - Gjaidalm",
+        "name": "Zirmabfahrt",
         "diff": "easy",
         "ptype": "downhill",
-        "dist": 1
+        "dist": 7
       },
       "n": 9
     },
     {
-      "url": "https://www.alpinforum.com/attachments/113239-webp.343868/",
+      "url": "https://www.alpinforum.com/attachments/img_8242-webp.343981/",
       "description": null,
       "geo": {
-        "latitude": 47.520592,
-        "longitude": 13.685522,
-        "elevation_m": 1918.6,
-        "captured_at": "2026-12-19T08:55:42"
+        "latitude": 47.17553611111111,
+        "longitude": 13.670644444444443,
+        "elevation_m": 1808.9179206566348,
+        "captured_at": "2026-12-18T09:03:35"
       },
       "placed": true,
       "lift": {
-        "id": 25732352,
-        "name": "Krippensteinbahn 3",
-        "cat": "PB",
-        "dist": 57
+        "id": 33174066,
+        "name": "Zirbenjet",
+        "cat": "SB",
+        "dist": 5
       },
       "piste": {
-        "name": "Skiabfahrt Krippenstein - Gjaidalm",
+        "name": "Weißpriacher Steilhang",
         "diff": "easy",
         "ptype": "downhill",
-        "dist": 3
+        "dist": 21
       },
       "n": 10
     },
     {
-      "url": "https://www.alpinforum.com/attachments/113242-webp.343869/",
+      "url": "https://www.alpinforum.com/attachments/img_8243-webp.343982/",
       "description": null,
       "geo": {
-        "latitude": 47.519465,
-        "longitude": 13.684209000000001,
-        "elevation_m": 1898.8,
-        "captured_at": "2026-12-19T08:57:40"
+        "latitude": 47.17498333333333,
+        "longitude": 13.665927777777778,
+        "elevation_m": 1908.7233273056058,
+        "captured_at": "2026-12-18T09:05:22"
       },
       "placed": true,
       "lift": {
-        "id": 25732352,
-        "name": "Krippensteinbahn 3",
-        "cat": "PB",
-        "dist": 2
+        "id": 33174066,
+        "name": "Zirbenjet",
+        "cat": "SB",
+        "dist": 4
       },
       "piste": {
-        "name": "Skiabfahrt Krippenstein - Gjaidalm",
-        "diff": "easy",
+        "name": "Weißpriacher Steilhang",
+        "diff": "advanced",
         "ptype": "downhill",
-        "dist": 4
+        "dist": 40
       },
       "n": 11
     },
     {
-      "url": "https://www.alpinforum.com/attachments/113247-webp.343870/",
+      "url": "https://www.alpinforum.com/attachments/img_8244-webp.343983/",
       "description": null,
       "geo": {
-        "latitude": 47.515895,
-        "longitude": 13.679203999999999,
-        "elevation_m": 1818.1,
-        "captured_at": "2026-12-19T09:00:16"
+        "latitude": 47.17460277777778,
+        "longitude": 13.662591666666668,
+        "elevation_m": 2019.9950738916257,
+        "captured_at": "2026-12-18T09:06:42"
       },
       "placed": true,
       "lift": {
-        "id": 25732352,
-        "name": "Krippensteinbahn 3",
-        "cat": "PB",
-        "dist": 138
+        "id": 33174066,
+        "name": "Zirbenjet",
+        "cat": "SB",
+        "dist": 6
       },
       "piste": {
-        "name": "Skiabfahrt Krippenstein - Gjaidalm",
-        "diff": "easy",
+        "name": "Weißpriacher Steilhang",
+        "diff": "advanced",
         "ptype": "downhill",
-        "dist": 6
+        "dist": 96
       },
       "n": 12
     },
     {
-      "url": "https://www.alpinforum.com/attachments/113250-webp.343871/",
+      "url": "https://www.alpinforum.com/attachments/img_8245-webp.343984/",
       "description": null,
       "geo": {
-        "latitude": 47.51583,
-        "longitude": 13.679103999999999,
-        "elevation_m": 1816.3,
-        "captured_at": "2026-12-19T09:00:27"
+        "latitude": 47.17456388888888,
+        "longitude": 13.662275000000001,
+        "elevation_m": 2033.2433862433863,
+        "captured_at": "2026-12-18T09:06:50"
       },
       "placed": true,
       "lift": {
-        "id": 25732352,
-        "name": "Krippensteinbahn 3",
-        "cat": "PB",
-        "dist": 140
+        "id": 33174066,
+        "name": "Zirbenjet",
+        "cat": "SB",
+        "dist": 6
       },
       "piste": {
-        "name": "Skiabfahrt Krippenstein - Gjaidalm",
+        "name": "Liebestal",
         "diff": "easy",
         "ptype": "downhill",
-        "dist": 4
+        "dist": 93
       },
       "n": 13
     },
     {
-      "url": "https://www.alpinforum.com/attachments/113259-webp.343872/",
+      "url": "https://www.alpinforum.com/attachments/img_8246-webp.343985/",
       "description": null,
       "geo": {
-        "latitude": 47.515659,
-        "longitude": 13.678517999999999,
-        "elevation_m": 1814.2,
-        "captured_at": "2026-12-19T09:01:23"
+        "latitude": 47.17381388888889,
+        "longitude": 13.660627777777778,
+        "elevation_m": 2085.883913764511,
+        "captured_at": "2026-12-18T09:16:37"
       },
       "placed": true,
       "lift": {
-        "id": 25732352,
-        "name": "Krippensteinbahn 3",
-        "cat": "PB",
-        "dist": 133
+        "id": 33174066,
+        "name": "Zirbenjet",
+        "cat": "SB",
+        "dist": 56
       },
       "piste": {
-        "name": "Skiabfahrt Krippenstein - Gjaidalm",
+        "name": "Höhenskiweg",
         "diff": "easy",
-        "ptype": "downhill",
+        "ptype": "connection",
         "dist": 3
       },
       "n": 14
     },
     {
-      "url": "https://www.alpinforum.com/attachments/113269-webp.343873/",
+      "url": "https://www.alpinforum.com/attachments/img_8247-webp.343986/",
       "description": null,
       "geo": {
-        "latitude": 47.530561,
-        "longitude": 13.68437,
-        "elevation_m": 1556.7,
-        "captured_at": "2026-12-19T09:06:34"
+        "latitude": 47.17375277777778,
+        "longitude": 13.660786111111111,
+        "elevation_m": 2084.218908272369,
+        "captured_at": "2026-12-18T09:16:40"
       },
       "placed": true,
-      "lift": null,
+      "lift": {
+        "id": 33174066,
+        "name": "Zirbenjet",
+        "cat": "SB",
+        "dist": 65
+      },
       "piste": {
-        "name": "Skiabfahrt Gjaidalm - Krippenbrunn",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 3
+        "name": "Höhenskiweg",
+        "diff": "easy",
+        "ptype": "connection",
+        "dist": 2
       },
       "n": 15
     },
     {
-      "url": "https://www.alpinforum.com/attachments/113280-webp.343875/",
+      "url": "https://www.alpinforum.com/attachments/img_8250-webp.343987/",
       "description": null,
       "geo": {
-        "latitude": 47.533952,
-        "longitude": 13.687453,
-        "elevation_m": 1444.6,
-        "captured_at": "2026-12-19T09:10:26"
+        "latitude": 47.17231388888889,
+        "longitude": 13.68081111111111,
+        "elevation_m": 1681.4378306878307,
+        "captured_at": "2026-12-18T09:20:02"
       },
       "placed": true,
       "lift": null,
       "piste": {
-        "name": "Skiabfahrt Krippenbrunn - Talstation",
-        "diff": "intermediate",
+        "name": "Familienabfahrt",
+        "diff": "easy",
         "ptype": "downhill",
-        "dist": 19
+        "dist": 1
       },
       "n": 16
     },
     {
-      "url": "https://www.alpinforum.com/attachments/113281-webp.343874/",
+      "url": "https://www.alpinforum.com/attachments/img_8252-webp.343988/",
       "description": null,
       "geo": {
-        "latitude": 47.533954,
-        "longitude": 13.687445,
-        "elevation_m": 1444.4,
-        "captured_at": "2026-12-19T09:10:30"
+        "latitude": 47.1659,
+        "longitude": 13.667683333333333,
+        "elevation_m": 2003.4017595307919,
+        "captured_at": "2026-12-18T09:45:18"
       },
       "placed": true,
-      "lift": null,
+      "lift": {
+        "id": 1595960217,
+        "name": "Samson-Sesselbahn",
+        "cat": "SB",
+        "dist": 118
+      },
       "piste": {
-        "name": "Skiabfahrt Krippenbrunn - Talstation",
-        "diff": "intermediate",
+        "name": "Moserkopfabfahrt",
+        "diff": "easy",
         "ptype": "downhill",
-        "dist": 18
+        "dist": 4
       },
       "n": 17
     },
     {
-      "url": "https://www.alpinforum.com/attachments/113287-webp.343876/",
+      "url": "https://www.alpinforum.com/attachments/img_8253-webp.343989/",
       "description": null,
       "geo": {
-        "latitude": 47.539533,
-        "longitude": 13.69129,
-        "elevation_m": 1127.4,
-        "captured_at": "2026-12-19T09:16:02"
+        "latitude": 47.16795277777778,
+        "longitude": 13.692441666666667,
+        "elevation_m": 1517.7162790697676,
+        "captured_at": "2026-12-18T09:50:44"
       },
       "placed": true,
-      "lift": null,
+      "lift": {
+        "id": 33197855,
+        "name": "Lift I",
+        "cat": "SL",
+        "dist": 2
+      },
       "piste": {
-        "name": "Skiabfahrt Krippenbrunn - Talstation",
-        "diff": "intermediate",
+        "name": "Übungspiste V",
+        "diff": "novice",
         "ptype": "downhill",
-        "dist": 11
+        "dist": 9
       },
       "n": 18
-    },
-    {
-      "url": "https://www.alpinforum.com/attachments/113292-webp.343877/",
-      "description": null,
-      "geo": {
-        "latitude": 47.545697,
-        "longitude": 13.697238,
-        "elevation_m": 735.3,
-        "captured_at": "2026-12-19T09:19:16"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "Skiabfahrt Krippenbrunn - Talstation",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 7
-      },
-      "n": 19
-    },
-    {
-      "url": "https://www.alpinforum.com/attachments/113302-webp.343878/",
-      "description": null,
-      "geo": {
-        "latitude": 47.535733,
-        "longitude": 13.715358,
-        "elevation_m": 1334.0,
-        "captured_at": "2026-12-19T09:50:09"
-      },
-      "placed": true,
-      "lift": {
-        "id": 3996208,
-        "name": "Krippensteinbahn 1",
-        "cat": "PB",
-        "dist": 0
-      },
-      "piste": {
-        "name": "",
-        "diff": "",
-        "ptype": "connection",
-        "dist": 3
-      },
-      "n": 20
-    },
-    {
-      "url": "https://www.alpinforum.com/attachments/113311-webp.343879/",
-      "description": null,
-      "geo": {
-        "latitude": 47.529669,
-        "longitude": 13.704891,
-        "elevation_m": 1693.9,
-        "captured_at": "2026-12-19T09:54:30"
-      },
-      "placed": true,
-      "lift": {
-        "id": 25732351,
-        "name": "Krippensteinbahn 2",
-        "cat": "PB",
-        "dist": 4
-      },
-      "piste": null,
-      "n": 21
-    },
-    {
-      "url": "https://www.alpinforum.com/attachments/113312-webp.343881/",
-      "description": null,
-      "geo": {
-        "latitude": 47.529457,
-        "longitude": 13.704516,
-        "elevation_m": 1702.4,
-        "captured_at": "2026-12-19T09:54:34"
-      },
-      "placed": true,
-      "lift": {
-        "id": 25732351,
-        "name": "Krippensteinbahn 2",
-        "cat": "PB",
-        "dist": 4
-      },
-      "piste": null,
-      "n": 22
-    },
-    {
-      "url": "https://www.alpinforum.com/attachments/113313-webp.343882/",
-      "description": null,
-      "geo": {
-        "latitude": 47.529088,
-        "longitude": 13.703859999999999,
-        "elevation_m": 1714.9,
-        "captured_at": "2026-12-19T09:54:42"
-      },
-      "placed": true,
-      "lift": {
-        "id": 25732351,
-        "name": "Krippensteinbahn 2",
-        "cat": "PB",
-        "dist": 4
-      },
-      "piste": null,
-      "n": 23
-    },
-    {
-      "url": "https://www.alpinforum.com/attachments/113322-webp.343880/",
-      "description": null,
-      "geo": {
-        "latitude": 47.526438999999996,
-        "longitude": 13.699198,
-        "elevation_m": 1839.4,
-        "captured_at": "2026-12-19T09:55:41"
-      },
-      "placed": true,
-      "lift": {
-        "id": 25732351,
-        "name": "Krippensteinbahn 2",
-        "cat": "PB",
-        "dist": 4
-      },
-      "piste": null,
-      "n": 24
-    },
-    {
-      "url": "https://www.alpinforum.com/attachments/113330-webp.343883/",
-      "description": null,
-      "geo": {
-        "latitude": 47.522762,
-        "longitude": 13.69311,
-        "elevation_m": 2066.4,
-        "captured_at": "2026-12-19T10:00:41"
-      },
-      "placed": true,
-      "lift": {
-        "id": 85485481,
-        "name": "Sessellift Krippenstein",
-        "cat": "SB",
-        "dist": 26
-      },
-      "piste": {
-        "name": "",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 2
-      },
-      "n": 25
-    },
-    {
-      "url": "https://www.alpinforum.com/attachments/113335-webp.343886/",
-      "description": null,
-      "geo": {
-        "latitude": 47.521412,
-        "longitude": 13.693196,
-        "elevation_m": 2037.7,
-        "captured_at": "2026-12-19T10:01:31"
-      },
-      "placed": true,
-      "lift": {
-        "id": 85485481,
-        "name": "Sessellift Krippenstein",
-        "cat": "SB",
-        "dist": 98
-      },
-      "piste": {
-        "name": "Abfahrt Sessellift",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 4
-      },
-      "n": 26
-    },
-    {
-      "url": "https://www.alpinforum.com/attachments/113339-webp.343885/",
-      "description": null,
-      "geo": {
-        "latitude": 47.52087,
-        "longitude": 13.685909,
-        "elevation_m": 1923.2,
-        "captured_at": "2026-12-19T10:03:45"
-      },
-      "placed": true,
-      "lift": {
-        "id": 25732352,
-        "name": "Krippensteinbahn 3",
-        "cat": "PB",
-        "dist": 68
-      },
-      "piste": {
-        "name": "Skiabfahrt Krippenstein - Gjaidalm",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 0
-      },
-      "n": 27
-    },
-    {
-      "url": "https://www.alpinforum.com/attachments/113340-webp.343884/",
-      "description": null,
-      "geo": {
-        "latitude": 47.520868,
-        "longitude": 13.685902,
-        "elevation_m": 1923.1,
-        "captured_at": "2026-12-19T10:03:50"
-      },
-      "placed": true,
-      "lift": {
-        "id": 25732352,
-        "name": "Krippensteinbahn 3",
-        "cat": "PB",
-        "dist": 68
-      },
-      "piste": {
-        "name": "Skiabfahrt Krippenstein - Gjaidalm",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 0
-      },
-      "n": 28
-    },
-    {
-      "url": "https://www.alpinforum.com/attachments/113346-webp.343887/",
-      "description": null,
-      "geo": {
-        "latitude": 47.515945,
-        "longitude": 13.6794,
-        "elevation_m": 1819.9,
-        "captured_at": "2026-12-19T10:06:02"
-      },
-      "placed": true,
-      "lift": {
-        "id": 25732352,
-        "name": "Krippensteinbahn 3",
-        "cat": "PB",
-        "dist": 141
-      },
-      "piste": {
-        "name": "Skiabfahrt Krippenstein - Gjaidalm",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 3
-      },
-      "n": 29
-    },
-    {
-      "url": "https://www.alpinforum.com/attachments/113357-webp.343888/",
-      "description": null,
-      "geo": {
-        "latitude": 47.527699,
-        "longitude": 13.682433999999999,
-        "elevation_m": 1609.4,
-        "captured_at": "2026-12-19T10:09:41"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "Skiabfahrt Gjaidalm - Krippenbrunn",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 0
-      },
-      "n": 30
-    },
-    {
-      "url": "https://www.alpinforum.com/attachments/113360-webp.343889/",
-      "description": null,
-      "geo": {
-        "latitude": 47.531768,
-        "longitude": 13.685543000000001,
-        "elevation_m": 1551.0,
-        "captured_at": "2026-12-19T10:10:54"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "Skiabfahrt Krippenbrunn - Talstation",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 2
-      },
-      "n": 31
-    },
-    {
-      "url": "https://www.alpinforum.com/attachments/113363-webp.343890/",
-      "description": null,
-      "geo": {
-        "latitude": 47.534133999999995,
-        "longitude": 13.687195000000001,
-        "elevation_m": 1439.3,
-        "captured_at": "2026-12-19T10:12:16"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "Skiabfahrt Krippenbrunn - Talstation",
-        "diff": "intermediate",
-        "ptype": "downhill",
-        "dist": 4
-      },
-      "n": 32
-    },
-    {
-      "url": "https://www.alpinforum.com/attachments/113400-webp.343891/",
-      "description": null,
-      "geo": {
-        "latitude": 47.523241,
-        "longitude": 13.693642,
-        "elevation_m": 2066.6,
-        "captured_at": "2026-12-19T11:28:39"
-      },
-      "placed": true,
-      "lift": {
-        "id": 25732351,
-        "name": "Krippensteinbahn 2",
-        "cat": "PB",
-        "dist": 1
-      },
-      "piste": {
-        "name": "",
-        "diff": "",
-        "ptype": "connection",
-        "dist": 14
-      },
-      "n": 33
-    },
-    {
-      "url": "https://www.alpinforum.com/attachments/113405-webp.343892/",
-      "description": null,
-      "geo": {
-        "latitude": 47.521546,
-        "longitude": 13.693341,
-        "elevation_m": 2042.1,
-        "captured_at": "2026-12-19T12:01:36"
-      },
-      "placed": true,
-      "lift": {
-        "id": 85485481,
-        "name": "Sessellift Krippenstein",
-        "cat": "SB",
-        "dist": 79
-      },
-      "piste": {
-        "name": "Abfahrt Sessellift",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 11
-      },
-      "n": 34
-    },
-    {
-      "url": "https://www.alpinforum.com/attachments/113407-webp.343893/",
-      "description": null,
-      "geo": {
-        "latitude": 47.521537,
-        "longitude": 13.693341,
-        "elevation_m": 2042.0,
-        "captured_at": "2026-12-19T12:01:43"
-      },
-      "placed": true,
-      "lift": {
-        "id": 85485481,
-        "name": "Sessellift Krippenstein",
-        "cat": "SB",
-        "dist": 80
-      },
-      "piste": {
-        "name": "Abfahrt Sessellift",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 11
-      },
-      "n": 35
-    },
-    {
-      "url": "https://www.alpinforum.com/attachments/113415-webp.343894/",
-      "description": null,
-      "geo": {
-        "latitude": 47.519067,
-        "longitude": 13.695322,
-        "elevation_m": 1979.4,
-        "captured_at": "2026-12-19T12:03:19"
-      },
-      "placed": true,
-      "lift": {
-        "id": 840618660,
-        "name": "",
-        "cat": "SL",
-        "dist": 27
-      },
-      "piste": {
-        "name": "",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 23
-      },
-      "n": 36
-    },
-    {
-      "url": "https://www.alpinforum.com/attachments/113420-webp.343895/",
-      "description": null,
-      "geo": {
-        "latitude": 47.520941,
-        "longitude": 13.696369,
-        "elevation_m": 1963.7,
-        "captured_at": "2026-12-19T12:04:55"
-      },
-      "placed": true,
-      "lift": {
-        "id": 85485481,
-        "name": "Sessellift Krippenstein",
-        "cat": "SB",
-        "dist": 1
-      },
-      "piste": {
-        "name": "Abfahrt Sessellift",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 60
-      },
-      "n": 37
-    },
-    {
-      "url": "https://www.alpinforum.com/attachments/113430-webp.343896/",
-      "description": null,
-      "geo": {
-        "latitude": 47.521924,
-        "longitude": 13.694353,
-        "elevation_m": 2025.2,
-        "captured_at": "2026-12-19T12:06:46"
-      },
-      "placed": true,
-      "lift": {
-        "id": 85485481,
-        "name": "Sessellift Krippenstein",
-        "cat": "SB",
-        "dist": 1
-      },
-      "piste": {
-        "name": "Abfahrt Sessellift",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 86
-      },
-      "n": 38
-    },
-    {
-      "url": "https://www.alpinforum.com/attachments/113432-webp.343897/",
-      "description": "19.12.2026_08_29_40.gpx",
-      "geo": {
-        "latitude": 47.520848,
-        "longitude": 13.692423,
-        "elevation_m": 2019.9,
-        "captured_at": "2026-12-19T12:08:58"
-      },
-      "placed": true,
-      "lift": null,
-      "piste": {
-        "name": "Skiabfahrt Krippenstein - Gjaidalm",
-        "diff": "easy",
-        "ptype": "downhill",
-        "dist": 3
-      },
-      "n": 39
     }
   ],
   "lifts": [
     {
-      "id": 3996208,
-      "name": "Krippensteinbahn 1",
-      "cat": "PB",
-      "coords": [
-        [
-          47.5479862,
-          13.7053617
-        ],
-        [
-          47.5367597,
-          13.7145196
-        ],
-        [
-          47.5357119,
-          13.7153743
-        ]
-      ]
-    },
-    {
-      "id": 25732351,
-      "name": "Krippensteinbahn 2",
-      "cat": "PB",
-      "coords": [
-        [
-          47.5355444,
-          13.715351
-        ],
-        [
-          47.5308119,
-          13.7069967
-        ],
-        [
-          47.5231645,
-          13.6934899
-        ]
-      ]
-    },
-    {
-      "id": 25732352,
-      "name": "Krippensteinbahn 3",
-      "cat": "PB",
-      "coords": [
-        [
-          47.5153699,
-          13.6744634
-        ],
-        [
-          47.5163491,
-          13.6768052
-        ],
-        [
-          47.5175312,
-          13.6796326
-        ],
-        [
-          47.5196632,
-          13.6847321
-        ],
-        [
-          47.5222119,
-          13.6908283
-        ],
-        [
-          47.5225651,
-          13.6916733
-        ],
-        [
-          47.5231644,
-          13.6931067
-        ]
-      ]
-    },
-    {
-      "id": 85485481,
-      "name": "Sessellift Krippenstein",
+      "id": 33174066,
+      "name": "Zirbenjet",
       "cat": "SB",
       "coords": [
         [
-          47.5206359,
-          13.6970277
+          47.175813,
+          13.673472
         ],
         [
-          47.520917,
-          13.6964483
+          47.1757798,
+          13.673131
         ],
         [
-          47.5212744,
-          13.6957119
+          47.1757706,
+          13.6730554
         ],
         [
-          47.5216335,
-          13.6949717
+          47.1756965,
+          13.6724468
         ],
         [
-          47.5223248,
-          13.693547
+          47.1756357,
+          13.6719316
         ],
         [
-          47.5224258,
-          13.6933389
+          47.1754943,
+          13.6706897
         ],
         [
-          47.5225268,
-          13.6931307
+          47.1753417,
+          13.6693624
+        ],
+        [
+          47.1750899,
+          13.6672515
+        ],
+        [
+          47.1749871,
+          13.666303
+        ],
+        [
+          47.1747546,
+          13.6643429
+        ],
+        [
+          47.1747038,
+          13.6638665
+        ],
+        [
+          47.1745624,
+          13.662724
+        ],
+        [
+          47.1744693,
+          13.6619295
+        ],
+        [
+          47.1743182,
+          13.6605724
+        ],
+        [
+          47.1743118,
+          13.660492
+        ],
+        [
+          47.1742768,
+          13.6601071
         ]
       ]
     },
     {
-      "id": 840618660,
-      "name": "",
+      "id": 33197854,
+      "name": "Samson-Sesselbahn",
+      "cat": "SB",
+      "coords": [
+        [
+          47.1693086,
+          13.6934316
+        ],
+        [
+          47.1692848,
+          13.6930945
+        ],
+        [
+          47.1692784,
+          13.69303
+        ],
+        [
+          47.1692719,
+          13.692958
+        ],
+        [
+          47.1692382,
+          13.6925555
+        ],
+        [
+          47.1692013,
+          13.6921314
+        ],
+        [
+          47.1690377,
+          13.6904435
+        ],
+        [
+          47.1688405,
+          13.6882263
+        ],
+        [
+          47.1686427,
+          13.686036
+        ],
+        [
+          47.1684416,
+          13.6838315
+        ],
+        [
+          47.1682106,
+          13.6812615
+        ],
+        [
+          47.1681032,
+          13.6800945
+        ],
+        [
+          47.167874,
+          13.6775799
+        ],
+        [
+          47.1677213,
+          13.675935
+        ],
+        [
+          47.1677175,
+          13.6758783
+        ],
+        [
+          47.167533,
+          13.6738163
+        ]
+      ]
+    },
+    {
+      "id": 33197855,
+      "name": "Lift I",
       "cat": "SL",
       "coords": [
         [
-          47.5201067,
-          13.6967909
+          47.1680877,
+          13.693181
         ],
         [
-          47.5189536,
-          13.6956445
+          47.1679386,
+          13.6924552
         ],
         [
-          47.51874,
-          13.6954322
+          47.1676889,
+          13.6912395
+        ],
+        [
+          47.1673834,
+          13.689752
+        ],
+        [
+          47.1671855,
+          13.6887885
+        ],
+        [
+          47.1668854,
+          13.6873277
+        ],
+        [
+          47.1668658,
+          13.6872321
+        ],
+        [
+          47.1666903,
+          13.6863715
+        ]
+      ]
+    },
+    {
+      "id": 1595960217,
+      "name": "Samson-Sesselbahn",
+      "cat": "SB",
+      "coords": [
+        [
+          47.167533,
+          13.6738163
+        ],
+        [
+          47.1672983,
+          13.6712686
+        ],
+        [
+          47.1671935,
+          13.6701315
+        ],
+        [
+          47.1669347,
+          13.6673099
+        ],
+        [
+          47.1669282,
+          13.667237
+        ],
+        [
+          47.1668785,
+          13.666664
         ]
       ]
     }

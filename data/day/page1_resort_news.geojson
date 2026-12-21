@@ -150,18 +150,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.6987026,
-          46.4489728
+          7.4810866,
+          46.025975
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "13.12.2026 02:03 Uhr",
-        "name": "Val di Fassa / Karerpass",
-        "headline": "Val di Fassa: Neue 10er-Gondelbahn Col de Valvacin am Buffaure eröffnet",
-        "summary": "Im Teilgebiet Buffaure hat die neue kuppelbare 10er-Kabinenbahn Col de Valvacin ihren regulären Betrieb aufgenommen. Die moderne Bahn ersetzt den bisherigen Sessellift und meisterte nach einer kurzen morgendlichen Startverzögerung den Skitag reibungslos.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=4374",
-        "image_url": "https://media.alpinfans.com/studio/68/20261212-173044-ecdf4996_l.jpg"
+        "recency": "breaking",
+        "timestamp": "21.12.2026 02:04 Uhr",
+        "name": "Espace Dent Blanche",
+        "headline": "Espace Dent Blanche: Skilift Arpilles in Evolène bleibt diesen Winter geschlossen",
+        "summary": "Aufgrund der aktuellen wirtschaftlichen und organisatorischen Situation von Télé-Evolène wird der Téléski des Arpilles im Winter 2026/27 nicht betrieben. Der restliche Skibetrieb im Gebiet konnte jedoch regulär starten.",
+        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=34620&st=180"
       }
     },
     {
@@ -228,7 +227,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "20.12.2026 02:04 Uhr",
         "name": "Kitzbühel / Kirchberg",
         "headline": "Kitzbühel: Neues Parkhaus an der Fleckalmbahn mit Kennzeichenerkennung in Betrieb",
@@ -246,7 +245,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "20.12.2026 02:04 Uhr",
         "name": "Kreischberg",
         "headline": "Kreischberg: Neue 8er-Sesselbahn Rosenkranz meistert ersten Härtetest bei starkem Wind",
@@ -284,7 +283,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "20.12.2026 02:04 Uhr",
         "name": "Le Grand Domaine",
         "headline": "Le Grand Domaine: Neue 10er-Gondelbahn Combelouvière pünktlich zum Saisonstart eröffnet",
@@ -348,12 +347,21 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "15.12.2026 02:04 Uhr",
+        "recency": "breaking",
+        "timestamp": "21.12.2026 02:04 Uhr",
         "name": "Paradiski / La Plagne",
-        "headline": "La Plagne: Bau der neuen 10er-Kabinenbahn Télévillage schreitet voran",
-        "summary": "In Paradiski entsteht mit der 10er-Gondelbahn Télévillage ein moderner Zubringer mit weißen Multix-Stationen, der eine in die Jahre gekommene Anlage ablöst.",
-        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=43049&st=20"
+        "headline": "La Plagne: Diskussion über Kapazitäten bei möglichem Rückbau des Sessellifts Plan Bois",
+        "summary": "Seilbahnbeobachter diskutieren mögliche Engpässe bei der Beförderung im Sektor Les Coches. Es bestehen Bedenken, ob die kurze Gruppenumlaufbahn Télébuffette ohne den kuppelbaren Sessellift Plan Bois den Gästestrom zum Plateau bewältigen kann.",
+        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=2982&st=520",
+        "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "15.12.2026 02:04 Uhr",
+            "headline": "La Plagne: Bau der neuen 10er-Kabinenbahn Télévillage schreitet voran",
+            "summary": "In Paradiski entsteht mit der 10er-Gondelbahn Télévillage ein moderner Zubringer mit weißen Multix-Stationen, der eine in die Jahre gekommene Anlage ablöst.",
+            "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=43049&st=20"
+          }
+        ]
       }
     },
     {
@@ -384,13 +392,22 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "17.12.2026 02:03 Uhr",
+        "recency": "breaking",
+        "timestamp": "21.12.2026 02:04 Uhr",
         "name": "Ponte di Legno/Tonale/Presena Gletscher/Temù (Pontedilegno-Tonale)",
-        "headline": "Pontedilegno: Endspurt beim Neubau der 10er-Gondelbahn Corno d'Aola",
-        "summary": "An der neuen Kabinenbahn zum Corno d'Aola werden aktuell die Gondeln eingehängt. Ziel der Bergbahnen bleibt eine pünktliche Inbetriebnahme der markanten Holztalstation und der neuen Mittelstation vor den Weihnachtsfeiertagen.",
-        "source_url": "https://www.alpinforum.com/threads/11916/page-10",
-        "image_url": "https://www.alpinforum.com/attachments/1000048347-webp.343193/"
+        "headline": "Pontedilegno-Tonale: Abgebaute Sesselbahn Malga Valbiolo im Libanon weitergenutzt",
+        "summary": "Nach der Demontage der kuppelbaren 4er-Sesselbahn Malga Valbiolo am Passo del Tonale zur Vorbereitung der neuen 10er-Gondelbahn steht der Verbleib der Altanlage fest: Die Leitner-Bahn wurde verkauft und wird künftig im Libanon wieder aufgebaut.",
+        "source_url": "https://www.funiforum.org/funiforum/node/306463/page6",
+        "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "17.12.2026 02:03 Uhr",
+            "headline": "Pontedilegno: Endspurt beim Neubau der 10er-Gondelbahn Corno d'Aola",
+            "summary": "An der neuen Kabinenbahn zum Corno d'Aola werden aktuell die Gondeln eingehängt. Ziel der Bergbahnen bleibt eine pünktliche Inbetriebnahme der markanten Holztalstation und der neuen Mittelstation vor den Weihnachtsfeiertagen.",
+            "source_url": "https://www.alpinforum.com/threads/11916/page-10",
+            "image_url": "https://www.alpinforum.com/attachments/1000048347-webp.343193/"
+          }
+        ]
       }
     },
     {
@@ -444,17 +461,26 @@
         "name": "Schwarzwald / Feldberg",
         "headline": "Südschwarzwald: Gemeinde Wieden übernimmt zwei Skilifte am Wiedener Eck",
         "summary": "Die Gemeinde Wieden rettet wichtige Teile des Verbundskigebiets Münstertal-Wieden und hat den Wiedener Eck-Lift sowie den Rollspitzlift erworben, um sie künftig in Eigenregie mit dem bisherigen Liftpersonal weiterzubetreiben, während das Restgebiet als Skilift Münstertal-Heidstein firmiert.",
-        "source_url": "https://www.alpinforum.com/threads/72935/",
-        "older_news": [
-          {
-            "recency": "weekly",
-            "timestamp": "13.12.2026 02:03 Uhr",
-            "headline": "Nordschwarzwald: Innenausbau der neuen Gastronomie am Seibelseckle verzögert sich",
-            "summary": "Das neu errichtete Gastronomiegebäude am Skilift Seibelseckle befindet sich weiterhin im fortgeschrittenen Innenausbau. Beobachter vor Ort bezweifeln, dass die Eröffnung wie ursprünglich erhofft noch vor dem Weihnachtswochenende erfolgen kann.",
-            "source_url": "https://www.alpinforum.com/threads/72735/page-4",
-            "image_url": "https://www.alpinforum.com/proxy.php?image=http%3A%2F%2Fwww.harzwinter.de%2Falpinforum%2Fseibelseckle%2F26_12_12_seibelseckle_01.jpg&hash=bbba9065e7a76ba501eadd1c33049060"
-          }
+        "source_url": "https://www.alpinforum.com/threads/72935/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.5729763,
+          47.0495139
         ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "21.12.2026 02:04 Uhr",
+        "name": "Serfaus-Fiss-Ladis",
+        "headline": "Serfaus-Fiss-Ladis: Neue Kabine der künftigen Möseralmbahn in Fiss ausgestellt",
+        "summary": "Im Vorfeld der geplanten Modernisierung der Möseralmbahn können Gäste im Dorfzentrum von Fiss eine Musterkabine der neuen Gondelgeneration bereits aus nächster Nähe begutachten.",
+        "source_url": "https://alpinfans.com/viewtopic.php?t=4358",
+        "image_url": "https://media.alpinfans.com/studio/87/20261220-160352-9efd0708_l.jpg"
       }
     },
     {
@@ -467,7 +493,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "20.12.2026 02:04 Uhr",
         "name": "Silvretta Montafon",
         "headline": "Silvretta Montafon: Neue Kapellbahn feiert ihren offiziellen Betriebsstart",
@@ -504,7 +530,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "20.12.2026 02:04 Uhr",
         "name": "Snow Space Salzburg – Flachau/Wagrain/St. Johann-Alpendorf",
         "headline": "Snow Space Salzburg: Fundamentarbeiten für neuen 8er-Jet in Flachau zur Hälfte abgeschlossen",
@@ -559,23 +585,13 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "20.12.2026 02:04 Uhr",
         "name": "Val Cenis",
         "headline": "Val Cenis: Neue 6er-Sesselbahn Grand Coin im Sektor Termignon erfolgreich in Betrieb genommen",
         "summary": "Die kuppelbare 6er-Sesselbahn Grand Coin hat ihren Betrieb aufgenommen. Die Anlage strukturiert den Bereich am Replat des Canons samt Pistenführung grundlegend um; an der Ramasse-Bergstation steht zudem eine neue Aussichtspromenade bereit.",
         "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=43073&st=120",
-        "image_url": "https://www.remontees-mecaniques.net/galerie/pictures/1f1f4f4f-1e85-4392-9644-408c60f35f39/1_1200.jpg",
-        "older_news": [
-          {
-            "recency": "weekly",
-            "timestamp": "13.12.2026 02:03 Uhr",
-            "headline": "Val Cenis: Umbau der Kombibahn Ramasse im finalen Testbetrieb",
-            "summary": "An der teils umgebauten Kombibahn Ramasse laufen die abschließenden Probefahrten vor der anvisierten Freigabe. Die Anlage kombiniert nun jeweils fünf Sessel mit einer Kabine im Umlauf, zudem wurden die Klemmen der Fahrzeuge überarbeitet.",
-            "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=43073&st=120",
-            "image_url": "https://www.remontees-mecaniques.net/galerie/pictures/27a10af3-d08c-409c-9203-9d69eb719cf7/2_1200.jpg"
-          }
-        ]
+        "image_url": "https://www.remontees-mecaniques.net/galerie/pictures/1f1f4f4f-1e85-4392-9644-408c60f35f39/1_1200.jpg"
       }
     },
     {
@@ -625,7 +641,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "20.12.2026 02:04 Uhr",
         "name": "Venet",
         "headline": "Venet: Ausfall der Rifenalbahn trübt den Saisonauftakt am Krahberg",
@@ -652,7 +668,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "20.12.2026 02:04 Uhr",
         "name": "4 Vallées / Verbier",
         "headline": "4 Vallées: Kombibahn Savoleyres setzt auf gebäudeintegrierte Photovoltaik",
