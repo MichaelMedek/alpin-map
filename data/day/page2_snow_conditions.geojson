@@ -90,6 +90,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          13.7983599,
+          46.8144214
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "22.12.2026 02:03 Uhr",
+        "name": "Bad Kleinkirchheim",
+        "headline": "Bad Kleinkirchheim: Beste Verhältnisse am Maibrunn bei harten Pisten an der Kaiserburg",
+        "summary": "Im Kärntner Skigebiet herrschen wechselhafte Verhältnisse: Strohsack und Kaiserburg präsentieren sich sehr hart bis eisig, während Maibrunn und Wiesernock gute Schwünge erlauben. Für die Talabfahrt der Weltcupstrecke fehlt unten noch eine ausreichende Schneeauflage.",
+        "source_url": "https://www.alpinforum.com/threads/72822/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.1042528,
           47.4657467
         ]
@@ -190,7 +208,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "21.12.2026 02:04 Uhr",
         "name": "3 Zinnen Dolomiten – Helm/Stiergarten/Rotwand/Kreuzbergpass",
         "headline": "3 Zinnen Dolomiten: Nasser Neuschnee auf den Gipfeln und Regen im Tal fordern Kondition",
@@ -264,7 +282,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "21.12.2026 02:04 Uhr",
         "name": "Val di Fassa / Karerpass",
         "headline": "Val di Fassa: Klebriger Bremsschnee und Schneeregen am Col dei Rossi",
@@ -357,7 +375,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "21.12.2026 02:04 Uhr",
         "name": "Gstaad-Saanenland",
         "headline": "Gstaad: Schmale Talstreifen, aber pulvrige Verhältnisse an Hornberg und Saanersloch",
@@ -409,31 +427,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.9613132,
-          46.5852463
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "14.12.2026 02:03 Uhr",
-        "name": "Jungfrau Region",
-        "headline": "Jungfrau Region: Gelungener Auftakt am Männlichen bei kompakten Pisten",
-        "summary": "Zur Saisoneröffnung am Männlichen und auf der Kleinen Scheidegg herrschen griffige, hervorragend präparierte Schneeauflagen. Die Verbindung über die Gummi-Sesselbahn ist offen, während die Talabfahrten nach Grindelwald intensiv grundbeschneit werden.",
-        "source_url": "https://www.alpinforum.com/threads/72758/",
-        "image_url": "https://www.alpinforum.com/attachments/grafik-webp.342657/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           12.3972359,
           47.3664103
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "21.12.2026 02:04 Uhr",
         "name": "Kitzbühel / Kirchberg",
         "headline": "Kitzbühel: Gedämpfter Tourenstart Richtung Pass Thurn bei anhaltendem Dauerregen",
@@ -490,13 +489,23 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "17.12.2026 02:03 Uhr",
+        "recency": "breaking",
+        "timestamp": "22.12.2026 02:03 Uhr",
         "name": "Kronplatz / Plan de Corones",
-        "headline": "Kronplatz: Ausgezeichnete Griffigkeit an Sylvester und Hernegg",
-        "summary": "Bis auf wenige Hänge herrscht am Kronplatz Vollbetrieb. Die langen schwarzen Talabfahrten Hernegg und Sylvester überzeugen durch hervorragende Griffigkeit und wenig Betrieb, während tiefere Südhänge nachmittags sulzig werden.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3906",
-        "image_url": "https://media.alpinfans.com/live/220/20261216-112851-dd4fc8d7_l.jpg"
+        "headline": "Kronplatz: Tiefwinterliche Impressionen am Gipfel und scharfe Kanten an der Piculin",
+        "summary": "Auf dem Plateau des Kronplatzes herrscht zum Saisonauftakt ein tief verschneites Winterkleid. Während die Panoramapisten griffig sind, verlangt die steile Piculin-Piste aufgrund harter und abgerutschter Stellen präzisen Kantengriff.",
+        "source_url": "https://www.alpinforum.com/threads/72992/",
+        "image_url": "https://www.alpinforum.com/attachments/live-1-webp.344194/",
+        "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "17.12.2026 02:03 Uhr",
+            "headline": "Kronplatz: Ausgezeichnete Griffigkeit an Sylvester und Hernegg",
+            "summary": "Bis auf wenige Hänge herrscht am Kronplatz Vollbetrieb. Die langen schwarzen Talabfahrten Hernegg und Sylvester überzeugen durch hervorragende Griffigkeit und wenig Betrieb, während tiefere Südhänge nachmittags sulzig werden.",
+            "source_url": "https://alpinfans.com/viewtopic.php?t=3906",
+            "image_url": "https://media.alpinfans.com/live/220/20261216-112851-dd4fc8d7_l.jpg"
+          }
+        ]
       }
     },
     {
@@ -527,7 +536,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "21.12.2026 02:04 Uhr",
         "name": "Madonna di Campiglio / Pinzolo / Folgàrida / Marilleva",
         "headline": "Madonna di Campiglio: Bis zu 70 Zentimeter schwerer Neuschnee bringen Winterfeeling",
@@ -582,6 +591,25 @@
         "summary": "Am Fellhorn wurden die geöffneten Pistenachsen deutlich verbreitert. Trotz ausgesprochen milder Temperaturen präsentieren sich die maschinenunterstützten Trassen in kompaktem und gut fahrbarem Zustand.",
         "source_url": "https://www.alpinforum.com/threads/72486/page-3",
         "image_url": "https://www.alpinforum.com/attachments/img_5355-webp.342927/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.5569603,
+          47.2494362
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "22.12.2026 02:03 Uhr",
+        "name": "Obertauern",
+        "headline": "Obertauern: Sonnige Pisten am Seekar vor aufziehender Neuschneefront",
+        "summary": "Nach stürmischem Regenwetter bot der Vormittag strahlenden Sonnenschein und griffige Hänge am Seekar. Während der Grünewaldkopf noch knollig war und an der Schönalmbahn glatte Abschnitte dominierten, setzte am Nachmittag bei starkem Andrang Schneefall ein.",
+        "source_url": "https://www.alpinforum.com/threads/72992/",
+        "image_url": "https://www.alpinforum.com/attachments/78235-webp.344249/"
       }
     },
     {
@@ -706,13 +734,22 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "15.12.2026 02:04 Uhr",
+        "recency": "breaking",
+        "timestamp": "22.12.2026 02:03 Uhr",
         "name": "Serfaus-Fiss-Ladis",
-        "headline": "Serfaus-Fiss-Ladis: Anhaltende Schneefälle bis ins Tal sorgen für Winterlandschaft",
-        "summary": "Frische Schneefälle bis in die Talorte bringen beste Bedingungen auf den Höhenpisten, während an einzelnen Talabfahrten wie in Fiss noch an der finalen Präparation gearbeitet wird.",
-        "source_url": "https://www.alpinforum.com/threads/72761/page-3",
-        "image_url": "https://www.alpinforum.com/attachments/1000057714-webp.342753/"
+        "headline": "Serfaus-Fiss-Ladis: Obere Scheidbahn und Piste 116 für den Betrieb freigegeben",
+        "summary": "Am Masner-Übergang wächst das Pistennetz in den Höhenlagen weiter: Die Obere Scheidbahn sowie die sportliche Abfahrt 116 wurden offiziell eröffnet und bieten bei winterlichen Temperaturen beste Unterlagen für hochalpine Skitage.",
+        "source_url": "https://www.alpinforum.com/threads/72761/page-4",
+        "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "15.12.2026 02:04 Uhr",
+            "headline": "Serfaus-Fiss-Ladis: Anhaltende Schneefälle bis ins Tal sorgen für Winterlandschaft",
+            "summary": "Frische Schneefälle bis in die Talorte bringen beste Bedingungen auf den Höhenpisten, während an einzelnen Talabfahrten wie in Fiss noch an der finalen Präparation gearbeitet wird.",
+            "source_url": "https://www.alpinforum.com/threads/72761/page-3",
+            "image_url": "https://www.alpinforum.com/attachments/1000057714-webp.342753/"
+          }
+        ]
       }
     },
     {
@@ -748,37 +785,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.957011,
-          47.378266
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "14.12.2026 02:03 Uhr",
-        "name": "Ski Juwel Alpbachtal Wildschönau",
-        "headline": "Ski Juwel Alpbachtal Wildschönau: Frischer Neuschnee und grundpräparierte Varianten am Schatzberg",
-        "summary": "Im Ski Juwel sorgen die jüngsten Schneefälle für weiche, bestens fahrbare Pisten an der Wiedersbergerhornbahn und Gipfelbahn; am Schatzberg sind zudem bereits mehrere unbeschneite Variantenabfahrten für den Saisonstart grundpräpariert worden.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3992",
-        "image_url": "https://alpinfans.com/download/file.php?id=128111&mode=view"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           12.2490297,
           47.4578352
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "18.12.2026 02:03 Uhr",
+        "recency": "breaking",
+        "timestamp": "22.12.2026 02:03 Uhr",
         "name": "SkiWelt Wilder Kaiser-Brixental",
-        "headline": "SkiWelt Wilder Kaiser-Brixental: Wechselhafte Pisten zwischen Fleiding und Jochbahn",
-        "summary": "Milde Temperaturen und Regen haben den Hängen zugesetzt: Während Nordlagen wie am Fleiding kompakt, hart und griffig bleiben, zeigen sich Südhänge morgens unruhig und nachmittags weich; die Talabfahrt nach Brixen bleibt vorerst zu.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3944&start=25",
-        "image_url": "https://alpinfans.com/download/file.php?id=128492&mode=view"
+        "headline": "SkiWelt: Schneebänder trotzen milden Temperaturen an den Südhängen",
+        "summary": "Dank gezielter Maschinenschnee-Präparation bleiben die langen Talabfahrten nach Brixen im Thale und Hopfgarten geöffnet. Als weiße Bänder durchziehen sie die grünen Wiesen und bieten trotz milder Witterung zuverlässige Talverbindungen.",
+        "source_url": "https://www.alpinforum.com/threads/72688/page-6",
+        "image_url": "https://www.alpinforum.com/attachments/live-1-webp.343775/",
+        "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "18.12.2026 02:03 Uhr",
+            "headline": "SkiWelt Wilder Kaiser-Brixental: Wechselhafte Pisten zwischen Fleiding und Jochbahn",
+            "summary": "Milde Temperaturen und Regen haben den Hängen zugesetzt: Während Nordlagen wie am Fleiding kompakt, hart und griffig bleiben, zeigen sich Südhänge morgens unruhig und nachmittags weich; die Talabfahrt nach Brixen bleibt vorerst zu.",
+            "source_url": "https://alpinfans.com/viewtopic.php?t=3944&start=25",
+            "image_url": "https://alpinfans.com/download/file.php?id=128492&mode=view"
+          }
+        ]
       }
     },
     {
@@ -810,7 +838,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "21.12.2026 02:04 Uhr",
         "name": "Sölden",
         "headline": "Sölden: Pulverschnee am Gletscher bei Regen und Flecken auf der Giggijoch-Talabfahrt",
@@ -853,16 +881,7 @@
         "headline": "Stubaier Gletscher: Föhnsturm erzwingt vollständige Betriebspause",
         "summary": "Starke Sturmböen am Alpenhauptkamm machten den Seilbahnbetrieb am Stubaier Gletscher unmöglich, sodass die Anlagen den ganzen Tag über ruhen mussten.",
         "source_url": "https://alpinfans.com/viewtopic.php?t=3949&start=150",
-        "image_url": "https://alpinfans.com/download/file.php?id=128600&mode=view",
-        "older_news": [
-          {
-            "recency": "weekly",
-            "timestamp": "14.12.2026 02:03 Uhr",
-            "headline": "Stubaier Gletscher: Frühe Vollöffnung am Gaiskarferner und Pfaffengrat",
-            "summary": "Der Stubaier Gletscher baut sein Höhenangebot kräftig aus: Erstmals seit mehreren Jahren konnten die Piste 5 am Gaiskarferner in voller Länge sowie die Doppelsesselbahn Pfaffengrat bereits Mitte Dezember für den Skibetrieb freigegeben werden.",
-            "source_url": "https://alpinfans.com/viewtopic.php?t=3949&start=150"
-          }
-        ]
+        "image_url": "https://alpinfans.com/download/file.php?id=128600&mode=view"
       }
     },
     {
@@ -946,31 +965,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.7376171,
-          47.3293614
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "14.12.2026 02:03 Uhr",
-        "name": "Zell am See / Schmittenhöhe",
-        "headline": "Schmittenhöhe: Traumhafter Pulverschnee und griffige Trass-Abfahrt in voller Breite",
-        "summary": "Die Schmittenhöhe präsentiert sich als wahre Schneeschüssel mit exzellenten Naturschneebedingungen. Die legendäre schwarze Trass-Abfahrt ist griffig und ohne Steinkontakt durchgehend fahrbar, auch die Talabfahrt Richtung Saalbach über den Zell am See Xpress überzeugt auf ganzer Linie.",
-        "source_url": "https://www.alpinforum.com/threads/72870/",
-        "image_url": "https://www.alpinforum.com/attachments/95738-webp.342622/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           7.7163465,
           45.9609858
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "21.12.2026 02:04 Uhr",
         "name": "Matterhorn: Zermatt / Breuil-Cervinia / Valtournenche",
         "headline": "Matterhorn Zermatt: Riffelberg-Furi Talabfahrt und Staffelalp-Variante geöffnet",
@@ -988,41 +988,12 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "21.12.2026 02:04 Uhr",
         "name": "Zillertal 3000",
         "headline": "Zillertal 3000: Wetterkapriolen am Ahorn mit Schneetreiben oben und Regen im Tal",
         "summary": "Trotz starker Niederschläge und widrigen Wetters hielten die Pisten am Ahorn erstaunlich gut stand. Sowohl die Höhenhänge als auch die Talabfahrt nach Mayrhofen ließen sich kompakt und ohne größere Schäden befahren.",
-        "source_url": "https://www.alpinforum.com/threads/72826/",
-        "older_news": [
-          {
-            "recency": "weekly",
-            "timestamp": "14.12.2026 02:03 Uhr",
-            "headline": "Zillertal 3000: Top-Bedingungen am Penken und frischer Maschinenschnee am Devils Run",
-            "summary": "Im Großraum Mayrhofen herrschen sportlich perfekte Verhältnisse: Vor allem an der Möslbahn und auf der schwarzen Abfahrt lassen sich weite Carving-Schwünge ziehen, während der Devils Run dank Neuschneeauflage in hervorragendem Zustand ist.",
-            "source_url": "https://alpinfans.com/viewtopic.php?t=3991",
-            "image_url": "https://media.alpinfans.com/live/1458/20261213-145255-b8a4109b_l.jpg"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          11.8993003,
-          47.2372082
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "14.12.2026 02:03 Uhr",
-        "name": "Zillertal Arena – Zell am Ziller/Gerlos/Königsleiten/Hochkrimml",
-        "headline": "Zillertal Arena: Tiefwinterliche Verhältnisse und Pulverschnee am Kapauns",
-        "summary": "In Zell am Ziller herrscht reichlich Neuschnee mit Winterwonderland-Atmosphäre. Auf den Hängen rund um den Kapauns-Sessellift finden Wintersportler fluffigen Powder vor, abseits der markierten Bahnen ist jedoch noch Vorsicht vor verdeckten Steinen geboten.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3990",
-        "image_url": "https://alpinfans.com/download/file.php?id=128063&mode=view"
+        "source_url": "https://www.alpinforum.com/threads/72826/"
       }
     }
   ]

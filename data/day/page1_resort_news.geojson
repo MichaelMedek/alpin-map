@@ -6,24 +6,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.9102193,
-          46.5646703
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "14.12.2026 02:03 Uhr",
-        "name": "Alta Badia",
-        "headline": "Alta Badia: Fundamentarbeiten für Neubau der Kabinenbahn Piz Sorega angelaufen",
-        "summary": "In San Cassiano kündigen sich große Infrastruktur-Investitionen an: Vor der Bergstation wurden erste Betonarbeiten für die Tal- und Bergstationsbereiche ausgeführt und Infotafeln für den geplanten Neubau der Piz-Sorega-Umlaufbahn durch Leitner mit einer Förderkapazität von 4.330 Personen pro Stunde aufgestellt.",
-        "source_url": "https://www.funiforum.org/funiforum/node/215834/page8"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           8.5948148,
           46.6340499
         ]
@@ -35,42 +17,6 @@
         "headline": "Disentis: Neue Sesselbahn Parlet feierlich eingeweiht",
         "summary": "Im Skigebietsteil Disentis wurde die neue Sesselbahn Parlet offiziell eingeweiht und stärkt damit das Pistenangebot und die Verbindungsachsen im Gotthard-Oberland.",
         "source_url": "https://alpinfans.com/viewtopic.php?t=4385"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.4239011,
-          45.9043659
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "14.12.2026 02:03 Uhr",
-        "name": "Aravis",
-        "headline": "Aravis: Öffentliche Auflage für Ersatz der Sesselbahn Terre Rouge in Le Grand-Bornand",
-        "summary": "Die Bergbahnen von Le Grand-Bornand treiben die Modernisierung voran: Vom 11. Januar bis 12. Februar findet die öffentliche Untersuchung für den Ersatz des Sessellifts Terre Rouge sowie die umfassende Neuprofilierung und Anpassung der Piste du Lac statt.",
-        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=5553&st=3880"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          13.7983599,
-          46.8144214
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "14.12.2026 02:03 Uhr",
-        "name": "Bad Kleinkirchheim",
-        "headline": "Bad Kleinkirchheim: Zukunftspläne für Priedröf-Kombibahn und Hotelprojekt",
-        "summary": "In Bad Kleinkirchheim zeichnen sich konkrete Weichenstellungen ab: Lokale Planungen sehen für 2027 den Bau einer modernen Kombibahn anstelle des Priedröflifts mit Sesseln und Gondeln sowie eines neuen Speicherteichs vor, während die Nockalmbahn durch ein Hotel- und Chalet-Projekt langfristig gesichert werden soll.",
-        "source_url": "https://www.alpinforum.com/threads/748/page-55"
       }
     },
     {
@@ -155,7 +101,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "21.12.2026 02:04 Uhr",
         "name": "Espace Dent Blanche",
         "headline": "Espace Dent Blanche: Skilift Arpilles in Evolène bleibt diesen Winter geschlossen",
@@ -259,25 +205,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.958311,
-          46.7387791
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "14.12.2026 02:03 Uhr",
-        "name": "Kronplatz / Plan de Corones",
-        "headline": "Kronplatz: Neue Sesselbahn Dolomiti schließt und verriegelt Wetterschutzhauben automatisch",
-        "summary": "Am Kronplatz sorgt die neue Sesselbahn Dolomiti für technische Diskussionen: Die Sessel verfügen über automatische Schließbügel und zwangsverriegelnde Hauben, die während der Fahrt geschlossen bleiben und Wind sowie Kälte zuverlässig abhalten.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=816&start=25",
-        "image_url": "https://alpinfans.com/download/file.php?id=128017&mode=view"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           6.4562373,
           45.4781616
         ]
@@ -329,12 +256,40 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "15.12.2026 02:04 Uhr",
+        "recency": "breaking",
+        "timestamp": "22.12.2026 02:03 Uhr",
         "name": "Montgenèvre / Via Lattea",
-        "headline": "Claviere: Vorbereitung für Lawinenauslösesystem an der Sesselbahn Colletto Verde",
-        "summary": "Im Skigebiet Claviere im Verbund der Via Lattea laufen Schneeräum- und Sicherungsarbeiten zur Fertigstellung der Gasex-Lawinenschutzanlage an der künftigen 4er-Sesselbahn Colletto Verde.",
-        "source_url": "https://www.funiforum.org/funiforum/node/259940/page37"
+        "headline": "Montgenèvre: Neue 10er-Gondelbahn Fourneous feiert offiziellen Betriebsstart",
+        "summary": "In Montgenèvre im französisch-italienischen Skigebiet Via Lattea wurde die neue 10er-Kabinenbahn Fourneous pünktlich zum Neuschneefall eröffnet. Die moderne Umlaufbahn befördert Skifahrer schnell und wettergeschützt in den Einstiegsbereich.",
+        "source_url": "https://www.alpinforum.com/threads/5492/page-10",
+        "image_url": "https://www.alpinforum.com/attachments/image-webp.344228/",
+        "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "15.12.2026 02:04 Uhr",
+            "headline": "Claviere: Vorbereitung für Lawinenauslösesystem an der Sesselbahn Colletto Verde",
+            "summary": "Im Skigebiet Claviere im Verbund der Via Lattea laufen Schneeräum- und Sicherungsarbeiten zur Fertigstellung der Gasex-Lawinenschutzanlage an der künftigen 4er-Sesselbahn Colletto Verde.",
+            "source_url": "https://www.funiforum.org/funiforum/node/259940/page37"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.3119292,
+          47.3708539
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "22.12.2026 02:03 Uhr",
+        "name": "Oberstdorf / Kleinwalsertal",
+        "headline": "Oberstdorf-Kleinwalsertal: Scheidtobelbahn absolviert Abnahme und steht vor Freigabe",
+        "summary": "Die neue kuppelbare Scheidtobelbahn am Fellhorn hat die Bremsproben unter Last und die behördliche Überprüfung durch Sachverständige von Rotec erfolgreich bestanden. Die Unterlagen für die Betriebserlaubnis sind eingereicht, sodass die Betreiber mit einer Freigabe noch vor Weihnachten rechnen.",
+        "source_url": "https://www.alpinforum.com/threads/1062/page-189"
       }
     },
     {
@@ -347,7 +302,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "21.12.2026 02:04 Uhr",
         "name": "Paradiski / La Plagne",
         "headline": "La Plagne: Diskussion über Kapazitäten bei möglichem Rückbau des Sessellifts Plan Bois",
@@ -392,7 +347,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "21.12.2026 02:04 Uhr",
         "name": "Ponte di Legno/Tonale/Presena Gletscher/Temù (Pontedilegno-Tonale)",
         "headline": "Pontedilegno-Tonale: Abgebaute Sesselbahn Malga Valbiolo im Libanon weitergenutzt",
@@ -451,30 +406,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.0189339,
-          47.8563733
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "14.12.2026 02:03 Uhr",
-        "name": "Schwarzwald / Feldberg",
-        "headline": "Südschwarzwald: Gemeinde Wieden übernimmt zwei Skilifte am Wiedener Eck",
-        "summary": "Die Gemeinde Wieden rettet wichtige Teile des Verbundskigebiets Münstertal-Wieden und hat den Wiedener Eck-Lift sowie den Rollspitzlift erworben, um sie künftig in Eigenregie mit dem bisherigen Liftpersonal weiterzubetreiben, während das Restgebiet als Skilift Münstertal-Heidstein firmiert.",
-        "source_url": "https://www.alpinforum.com/threads/72935/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           10.5729763,
           47.0495139
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "21.12.2026 02:04 Uhr",
         "name": "Serfaus-Fiss-Ladis",
         "headline": "Serfaus-Fiss-Ladis: Neue Kabine der künftigen Möseralmbahn in Fiss ausgestellt",
@@ -493,13 +430,22 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "20.12.2026 02:04 Uhr",
+        "recency": "breaking",
+        "timestamp": "22.12.2026 02:03 Uhr",
         "name": "Silvretta Montafon",
-        "headline": "Silvretta Montafon: Neue Kapellbahn feiert ihren offiziellen Betriebsstart",
-        "summary": "Am Hochjoch ging die neu errichtete Kapellbahn pünktlich an den Start und sorgte bereits am Morgen für großes Interesse bei den Wintersportlern.",
-        "source_url": "https://www.alpinforum.com/threads/72638/page-3",
-        "image_url": "https://www.alpinforum.com/attachments/live-1-webp.343676/"
+        "headline": "Silvretta Montafon: Ausgemusterte Freda-Bahn erhält zweite Chance",
+        "summary": "Die nach dem Neubau stillgelegte Sesselbahn Freda wird nicht verschrottet: Für die bewährte Seilbahnanlage wurde eine Weiternutzung gefunden, wodurch ihre Komponenten an einem neuen Standort nachhaltig weiterbetrieben werden können.",
+        "source_url": "https://www.alpinforum.com/threads/28787/page-58",
+        "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "20.12.2026 02:04 Uhr",
+            "headline": "Silvretta Montafon: Neue Kapellbahn feiert ihren offiziellen Betriebsstart",
+            "summary": "Am Hochjoch ging die neu errichtete Kapellbahn pünktlich an den Start und sorgte bereits am Morgen für großes Interesse bei den Wintersportlern.",
+            "source_url": "https://www.alpinforum.com/threads/72638/page-3",
+            "image_url": "https://www.alpinforum.com/attachments/live-1-webp.343676/"
+          }
+        ]
       }
     },
     {
