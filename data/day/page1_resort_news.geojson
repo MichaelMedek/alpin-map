@@ -256,22 +256,13 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "22.12.2026 02:03 Uhr",
         "name": "Montgenèvre / Via Lattea",
         "headline": "Montgenèvre: Neue 10er-Gondelbahn Fourneous feiert offiziellen Betriebsstart",
         "summary": "In Montgenèvre im französisch-italienischen Skigebiet Via Lattea wurde die neue 10er-Kabinenbahn Fourneous pünktlich zum Neuschneefall eröffnet. Die moderne Umlaufbahn befördert Skifahrer schnell und wettergeschützt in den Einstiegsbereich.",
         "source_url": "https://www.alpinforum.com/threads/5492/page-10",
-        "image_url": "https://www.alpinforum.com/attachments/image-webp.344228/",
-        "older_news": [
-          {
-            "recency": "weekly",
-            "timestamp": "15.12.2026 02:04 Uhr",
-            "headline": "Claviere: Vorbereitung für Lawinenauslösesystem an der Sesselbahn Colletto Verde",
-            "summary": "Im Skigebiet Claviere im Verbund der Via Lattea laufen Schneeräum- und Sicherungsarbeiten zur Fertigstellung der Gasex-Lawinenschutzanlage an der künftigen 4er-Sesselbahn Colletto Verde.",
-            "source_url": "https://www.funiforum.org/funiforum/node/259940/page37"
-          }
-        ]
+        "image_url": "https://www.alpinforum.com/attachments/image-webp.344228/"
       }
     },
     {
@@ -284,7 +275,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "22.12.2026 02:03 Uhr",
         "name": "Oberstdorf / Kleinwalsertal",
         "headline": "Oberstdorf-Kleinwalsertal: Scheidtobelbahn absolviert Abnahme und steht vor Freigabe",
@@ -307,34 +298,7 @@
         "name": "Paradiski / La Plagne",
         "headline": "La Plagne: Diskussion über Kapazitäten bei möglichem Rückbau des Sessellifts Plan Bois",
         "summary": "Seilbahnbeobachter diskutieren mögliche Engpässe bei der Beförderung im Sektor Les Coches. Es bestehen Bedenken, ob die kurze Gruppenumlaufbahn Télébuffette ohne den kuppelbaren Sessellift Plan Bois den Gästestrom zum Plateau bewältigen kann.",
-        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=2982&st=520",
-        "older_news": [
-          {
-            "recency": "weekly",
-            "timestamp": "15.12.2026 02:04 Uhr",
-            "headline": "La Plagne: Bau der neuen 10er-Kabinenbahn Télévillage schreitet voran",
-            "summary": "In Paradiski entsteht mit der 10er-Gondelbahn Télévillage ein moderner Zubringer mit weißen Multix-Stationen, der eine in die Jahre gekommene Anlage ablöst.",
-            "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=43049&st=20"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.2881895,
-          47.0097538
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "15.12.2026 02:04 Uhr",
-        "name": "Paznauntal / Ischgl–Samnaun",
-        "headline": "Ischgl: Schwingungsprobleme an neuer Höllkarbahn erfordern Sommerumbau",
-        "summary": "Aufgrund von Berechnungsfehlern bei der Windlast der Sessel mit Wetterschutzhauben kommt es an der neuen Höllkarbahn zu Schwingungen, weshalb im kommenden Sommer zusätzliche Stützen nachgerüstet werden müssen.",
-        "source_url": "https://www.alpinforum.com/threads/285/page-338"
+        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=2982&st=520"
       }
     },
     {
@@ -388,24 +352,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.6519221,
-          47.406831
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "15.12.2026 02:04 Uhr",
-        "name": "Saalbach Hinterglemm Leogang Fieberbrunn",
-        "headline": "Hinterglemm: Neue 10er-Gondelbahn Reiterkogel feierlich eröffnet",
-        "summary": "Im Skicircus Saalbach Hinterglemm Leogang Fieberbrunn wurde die neue Reiterkogelbahn offiziell in Betrieb genommen und ersetzt die bisherige Zubringeranlage.",
-        "source_url": "https://www.alpinforum.com/threads/792/page-320"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           10.5729763,
           47.0495139
         ]
@@ -430,7 +376,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "22.12.2026 02:03 Uhr",
         "name": "Silvretta Montafon",
         "headline": "Silvretta Montafon: Ausgemusterte Freda-Bahn erhält zweite Chance",
@@ -482,6 +428,24 @@
         "headline": "Snow Space Salzburg: Fundamentarbeiten für neuen 8er-Jet in Flachau zur Hälfte abgeschlossen",
         "summary": "Der Neubau der 10er-Gondelbahn Achterjet schreitet voran. Die zweite Sektion erschließt künftig gezielt flachere Hänge und soll bis zu 3.800 P/h befördern, während die alte Anlage durch Doppelmayr weiterverwertet wird.",
         "source_url": "https://www.alpinforum.com/threads/2511/page-163"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.559721,
+          47.4939211
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "23.12.2026 02:04 Uhr",
+        "name": "Tannheimer Tal / Hahnenkamm Reutte",
+        "headline": "Breitenwang: Gemeinderat beschließt das endgültige Aus für den Sintenbichllift",
+        "summary": "Der traditionsreiche Sintenbichllift in Breitenwang, ein 50 Höhenmeter überwindender Seillift für Generationen von Einheimischen, wird 2027 endgültig abgebaut. Klimawandel, mangelnde Schneesicherheit im Tal und überalterte Technik besiegeln das Aus. Zur Nachwuchsförderung unterstützt die Gemeinde künftig den benachbarten Waldrastlift.",
+        "source_url": "https://www.alpinforum.com/threads/31526/page-3"
       }
     },
     {
@@ -550,13 +514,22 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "17.12.2026 02:03 Uhr",
+        "recency": "breaking",
+        "timestamp": "23.12.2026 02:04 Uhr",
         "name": "Vallée de Chamonix",
-        "headline": "Grands Montets: Bauarbeiten an neuer 3S-Bergstation schreiten voran",
-        "summary": "Am Wiederaufbau der Seilbahnverbindung auf die Grands Montets in Chamonix gehen die Hochbauarbeiten an der künftigen Bergstation der 3S-Umlaufbahn planmäßig weiter.",
-        "source_url": "https://www.funiforum.org/funiforum/node/269951/page2",
-        "image_url": "https://img.youtube.com/vi/h0iyw0kw7bE/maxresdefault.jpg"
+        "headline": "Les Houches: Gondelbahn Prarion erhält neue Kabinenflotte",
+        "summary": "Im Chamonix-Tal wurden bei der 8er-Gondelbahn Prarion in Les Houches die bisherigen Kabinen modernisiert. Die alten Sigma Diamond 8 Kabinen wurden durch fabrikneue Modelle derselben Baureihe ersetzt, um den Gästen mehr Komfort beim Einstieg ins Skigebiet zu bieten.",
+        "source_url": "https://www.alpinforum.com/threads/8619/page-7",
+        "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "17.12.2026 02:03 Uhr",
+            "headline": "Grands Montets: Bauarbeiten an neuer 3S-Bergstation schreiten voran",
+            "summary": "Am Wiederaufbau der Seilbahnverbindung auf die Grands Montets in Chamonix gehen die Hochbauarbeiten an der künftigen Bergstation der 3S-Umlaufbahn planmäßig weiter.",
+            "source_url": "https://www.funiforum.org/funiforum/node/269951/page2",
+            "image_url": "https://img.youtube.com/vi/h0iyw0kw7bE/maxresdefault.jpg"
+          }
+        ]
       }
     },
     {
@@ -690,6 +663,24 @@
         "headline": "Schmittenhöhe: Kabinenschaden bei Sicherheitsüberprüfung der Sonnalmbahn",
         "summary": "Bei einer behördlichen Überprüfung kam es an der Sonnalmbahn zu einer Kollision, bei der eine Kabine schwer beschädigt wurde. Ein regulärer Zweikabinen-Betrieb ist voraussichtlich erst nach der Wintersaison wieder möglich.",
         "source_url": "https://www.alpinforum.com/threads/1404/page-69"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.8993003,
+          47.2372082
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "23.12.2026 02:04 Uhr",
+        "name": "Zillertal Arena – Zell am Ziller/Gerlos/Königsleiten/Hochkrimml",
+        "headline": "Zillertal Arena: Wiederholte Betriebsausfälle an der Karspitzbahn",
+        "summary": "An der Karspitzbahn in Zell am Ziller häufen sich technische Probleme: Die wichtige Verbindungsanlage stand in den vergangenen Tagen wiederholt still und wurde vormittags als 'in Vorbereitung' gemeldet, was zu Wartezeiten für Wintersportler führte.",
+        "source_url": "https://www.alpinforum.com/threads/72819/page-2"
       }
     }
   ]

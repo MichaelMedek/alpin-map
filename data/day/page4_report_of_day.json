@@ -1,3 +1,956 @@
 {
-  "generated_at": "2026-12-22T01:03:00Z"
+  "generated_at": "2026-12-23T01:04:00Z",
+  "report": {
+    "post_id": 5518462,
+    "title": "Ifen und Kleinwalsertal Zwei starke Stunden Pulverschnee",
+    "author": "Gleitweggleiter",
+    "forum": "alpinforum",
+    "source_url": "https://www.alpinforum.com/posts/5518462/",
+    "date": "2026-12-22",
+    "post_date": "2026-12-22",
+    "text": "…und auch ein bisschen Oberstdorf, aber mehrheitlich sicherlich wieder auf Vorarlberger Seite Nur der Vollständigkeit halber: So. 20.12.2026 Ein Tag zum Vergessen. SFG um 1200m, bald Sicht auch im Talbereich ungewöhnlich schlecht Di. 22.12.1026 Ifen liefert Heute zwei richtig gute Stunden am Ifen, bevor der Niederländerslalom einsetzt. Pisten angenehm pulvrig-kompakt, solange noch nicht abgefahren. Schön vor allem die Schäfalp mit 100% Naturschnee (1) Hahnenköpfle (3) Küren (4) Gottesacker wird schon geschoben. An der Ifenmulde wurde auch gearbeitet (5) Schäfalp, sehr lässig (6) Rote Schäfalp Variante, nur angewalzt (7) Schäfalp unten ( Es füllt sich (9) Niederländer-Tragödienhang. Es reicht (10) Parsenn geht noch relativ gut und deutlich leerer (11) Skiweg nach Mittelberg nicht geöffnet aber recht gut befahrbar und teilweise gewalzt (12) Vorher noch erste vorsichtige Powderschwünge an der Speichersee-Variante (13) Der See ist noch/wieder gut gefüllt (14) Pulverfahrt am Schlössle; Harschdeckel durch Rodler-Trittspuren leicht unruhig (15) Schneemannparade (16) Nun aber in Mittelberg (17) Man kommt unten sogar gut direkt zum Zaferna runter dank des gutmütigen Grasbodens (1 Letzte Sonnenstrahlen an der Sonnaalp (19) Eisfrei wäre ja gar nicht so schlimm (20) Massentauglich ist es eben noch nicht (21) Nochmal ein Sprung ins Wildental, Pisten wie immer 1A wenn auch teils mit dünner Auflage sodass man nicht wie sonst 100% perfekt walzen konnte (aber 95%). Nur die Waldpiste heute gesperrt. (22) Auch hier ein paar Pulverschwünge (genau genommen eher eine Art repulverisierter Nasschnee auf tragendem Harschdeckel, aber dennoch recht nett) (23) Wieder zurück nach Hirschegg (24) Der Skitag endet am Schlössle"
+  },
+  "center": [
+    47.34148854166667,
+    10.147471643518516
+  ],
+  "placed_count": 24,
+  "photos": [
+    {
+      "url": "https://www.alpinforum.com/attachments/img_0043-webp.344438/",
+      "description": "So. 20.12.2026",
+      "geo": {
+        "latitude": 47.34390555555556,
+        "longitude": 10.156602777777778,
+        "elevation_m": null,
+        "captured_at": "2026-12-20T11:24:18"
+      },
+      "placed": true,
+      "lift": {
+        "id": 33072259,
+        "name": "Schöntallift",
+        "cat": "SL",
+        "dist": 62
+      },
+      "piste": {
+        "name": "",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 20
+      },
+      "n": 0
+    },
+    {
+      "url": "https://www.alpinforum.com/attachments/img_0072-webp.344439/",
+      "description": "Pisten angenehm pulvrig-kompakt, solange noch nicht abgefahren. Schön vor allem die Schäfalp mit 100% Naturschnee",
+      "geo": {
+        "latitude": 47.351647222222226,
+        "longitude": 10.116925,
+        "elevation_m": 1855.187256176853,
+        "captured_at": "2026-12-22T08:41:57"
+      },
+      "placed": true,
+      "lift": {
+        "id": 391109043,
+        "name": "Olympiabahn",
+        "cat": "SB",
+        "dist": 36
+      },
+      "piste": {
+        "name": "Olympia-Abfahrt",
+        "diff": "advanced",
+        "ptype": "downhill",
+        "dist": 15
+      },
+      "n": 1
+    },
+    {
+      "url": "https://www.alpinforum.com/attachments/img_0075-webp.344440/",
+      "description": "(1) Hahnenköpfle",
+      "geo": {
+        "latitude": 47.35166944444445,
+        "longitude": 10.130416666666667,
+        "elevation_m": 1556.9123539232053,
+        "captured_at": "2026-12-22T08:46:32"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "Skitour Hahenköpfle und Hoher Ifen",
+        "diff": "advanced",
+        "ptype": "skitour",
+        "dist": 1
+      },
+      "n": 2
+    },
+    {
+      "url": "https://www.alpinforum.com/attachments/img_0077-webp.344441/",
+      "description": "(3) Küren",
+      "geo": {
+        "latitude": 47.356475,
+        "longitude": 10.104905555555556,
+        "elevation_m": 2015.7041015625,
+        "captured_at": "2026-12-22T09:37:01"
+      },
+      "placed": true,
+      "lift": {
+        "id": 536664323,
+        "name": "Ifen II",
+        "cat": "EUB",
+        "dist": 64
+      },
+      "piste": {
+        "name": "Schäfalp-Abfahrt (oben)",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 18
+      },
+      "n": 3
+    },
+    {
+      "url": "https://www.alpinforum.com/attachments/img_0079-webp.344442/",
+      "description": "(4) Gottesacker wird schon geschoben. An der Ifenmulde wurde auch gearbeitet",
+      "geo": {
+        "latitude": 47.35756666666667,
+        "longitude": 10.118152777777778,
+        "elevation_m": 1880.2276119402984,
+        "captured_at": "2026-12-22T09:39:57"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "Schäfalp-Abfahrt",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 10
+      },
+      "n": 4
+    },
+    {
+      "url": "https://www.alpinforum.com/attachments/img_0080-webp.344443/",
+      "description": "(5) Schäfalp, sehr lässig",
+      "geo": {
+        "latitude": 47.355725,
+        "longitude": 10.124122222222223,
+        "elevation_m": 1782.903076923077,
+        "captured_at": "2026-12-22T09:41:08"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 0
+      },
+      "n": 5
+    },
+    {
+      "url": "https://www.alpinforum.com/attachments/img_0081-webp.344444/",
+      "description": "(6) Rote Schäfalp Variante, nur angewalzt",
+      "geo": {
+        "latitude": 47.35525555555556,
+        "longitude": 10.128394444444444,
+        "elevation_m": 1709.666748046875,
+        "captured_at": "2026-12-22T09:42:03"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 14
+      },
+      "n": 6
+    },
+    {
+      "url": "https://www.alpinforum.com/attachments/img_0083-webp.344445/",
+      "description": "(7) Schäfalp unten",
+      "geo": {
+        "latitude": 47.356994444444446,
+        "longitude": 10.120363888888889,
+        "elevation_m": 1841.9978021978022,
+        "captured_at": "2026-12-22T11:25:30"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "Schäfalp-Abfahrt",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 9
+      },
+      "n": 7
+    },
+    {
+      "url": "https://www.alpinforum.com/attachments/img_0085-webp.344446/",
+      "description": "Es füllt sich",
+      "geo": {
+        "latitude": 47.346175,
+        "longitude": 10.13566111111111,
+        "elevation_m": 1351.005005005005,
+        "captured_at": "2026-12-22T11:38:31"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "Ski-Gleitweg Küren",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 2
+      },
+      "n": 8
+    },
+    {
+      "url": "https://www.alpinforum.com/attachments/img_0086-webp.344447/",
+      "description": "(9) Niederländer-Tragödienhang. Es reicht",
+      "geo": {
+        "latitude": 47.34908611111111,
+        "longitude": 10.162566666666667,
+        "elevation_m": 1249.380981595092,
+        "captured_at": "2026-12-22T12:08:47"
+      },
+      "placed": true,
+      "lift": {
+        "id": 33236838,
+        "name": "Parsennbahn",
+        "cat": "EUB",
+        "dist": 32
+      },
+      "piste": {
+        "name": "Parsenn-Abfahrt",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 17
+      },
+      "n": 9
+    },
+    {
+      "url": "https://www.alpinforum.com/attachments/img_0088-webp.344448/",
+      "description": "(10) Parsenn geht noch relativ gut und deutlich leerer",
+      "geo": {
+        "latitude": 47.33860833333333,
+        "longitude": 10.155411111111112,
+        "elevation_m": 1417.898560209424,
+        "captured_at": "2026-12-22T13:54:36"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "Höhenweg",
+        "diff": "",
+        "ptype": "hike",
+        "dist": 7
+      },
+      "n": 10
+    },
+    {
+      "url": "https://www.alpinforum.com/attachments/img_0090-webp.344449/",
+      "description": "(11) Skiweg nach Mittelberg nicht geöffnet aber recht gut befahrbar und teilweise gewalzt",
+      "geo": {
+        "latitude": 47.338433333333334,
+        "longitude": 10.160475,
+        "elevation_m": 1236.9305413687437,
+        "captured_at": "2026-12-22T13:58:49"
+      },
+      "placed": true,
+      "lift": {
+        "id": 173577649,
+        "name": "Schlösslelift",
+        "cat": "SL",
+        "dist": 135
+      },
+      "piste": {
+        "name": "Rohrweg",
+        "diff": "",
+        "ptype": "hike",
+        "dist": 29
+      },
+      "n": 11
+    },
+    {
+      "url": "https://www.alpinforum.com/attachments/img_0091-webp.344450/",
+      "description": "(12) Vorher noch erste vorsichtige Powderschwünge an der Speichersee-Variante",
+      "geo": {
+        "latitude": 47.33852777777778,
+        "longitude": 10.160411111111111,
+        "elevation_m": 1236.078125,
+        "captured_at": "2026-12-22T13:58:59"
+      },
+      "placed": true,
+      "lift": {
+        "id": 173577649,
+        "name": "Schlösslelift",
+        "cat": "SL",
+        "dist": 139
+      },
+      "piste": {
+        "name": "Rohrweg",
+        "diff": "",
+        "ptype": "hike",
+        "dist": 29
+      },
+      "n": 12
+    },
+    {
+      "url": "https://www.alpinforum.com/attachments/img_0093-webp.344451/",
+      "description": "(13) Der See ist noch/wieder gut gefüllt",
+      "geo": {
+        "latitude": 47.33920555555556,
+        "longitude": 10.16355,
+        "elevation_m": 1204.076726342711,
+        "captured_at": "2026-12-22T14:01:44"
+      },
+      "placed": true,
+      "lift": {
+        "id": 173577649,
+        "name": "Schlösslelift",
+        "cat": "SL",
+        "dist": 35
+      },
+      "piste": {
+        "name": "",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 2
+      },
+      "n": 13
+    },
+    {
+      "url": "https://www.alpinforum.com/attachments/img_0095-webp.344452/",
+      "description": "(14) Pulverfahrt am Schlössle; Harschdeckel durch Rodler-Trittspuren leicht unruhig",
+      "geo": {
+        "latitude": 47.34039444444445,
+        "longitude": 10.165122222222223,
+        "elevation_m": 1171.7208252740168,
+        "captured_at": "2026-12-22T14:03:26"
+      },
+      "placed": true,
+      "lift": {
+        "id": 173577649,
+        "name": "Schlösslelift",
+        "cat": "SL",
+        "dist": 44
+      },
+      "piste": {
+        "name": "",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 11
+      },
+      "n": 14
+    },
+    {
+      "url": "https://www.alpinforum.com/attachments/img_0097-webp.344453/",
+      "description": "(15) Schneemannparade",
+      "geo": {
+        "latitude": 47.32680833333334,
+        "longitude": 10.154280555555555,
+        "elevation_m": 1264.734251968504,
+        "captured_at": "2026-12-22T14:22:57"
+      },
+      "placed": true,
+      "lift": {
+        "id": 8051134,
+        "name": "Zafernabahn",
+        "cat": "SB",
+        "dist": 22
+      },
+      "piste": {
+        "name": "Skiweg Heuberg Zaferna",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 5
+      },
+      "n": 15
+    },
+    {
+      "url": "https://www.alpinforum.com/attachments/img_0098-webp.344454/",
+      "description": "(16) Nun aber in Mittelberg",
+      "geo": {
+        "latitude": 47.32625277777778,
+        "longitude": 10.154505555555556,
+        "elevation_m": 1235.5439453125,
+        "captured_at": "2026-12-22T14:23:51"
+      },
+      "placed": true,
+      "lift": {
+        "id": 8051134,
+        "name": "Zafernabahn",
+        "cat": "SB",
+        "dist": 57
+      },
+      "piste": {
+        "name": "Luggi-Leitner-Piste",
+        "diff": "advanced",
+        "ptype": "downhill",
+        "dist": 30
+      },
+      "n": 16
+    },
+    {
+      "url": "https://www.alpinforum.com/attachments/img_0100-webp.344455/",
+      "description": "(17) Man kommt unten sogar gut direkt zum Zaferna runter dank des gutmütigen Grasbodens",
+      "geo": {
+        "latitude": 47.329225,
+        "longitude": 10.151197222222223,
+        "elevation_m": 1417.057857142857,
+        "captured_at": "2026-12-22T14:30:26"
+      },
+      "placed": true,
+      "lift": {
+        "id": 8051134,
+        "name": "Zafernabahn",
+        "cat": "SB",
+        "dist": 23
+      },
+      "piste": {
+        "name": "Skiweg Zaferna Heuberg",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 10
+      },
+      "n": 17
+    },
+    {
+      "url": "https://www.alpinforum.com/attachments/img_0102-webp.344456/",
+      "description": "Letzte Sonnenstrahlen an der Sonnaalp",
+      "geo": {
+        "latitude": 47.32916666666667,
+        "longitude": 10.151094444444444,
+        "elevation_m": 1415.041382081157,
+        "captured_at": "2026-12-22T14:39:28"
+      },
+      "placed": true,
+      "lift": {
+        "id": 8051134,
+        "name": "Zafernabahn",
+        "cat": "SB",
+        "dist": 13
+      },
+      "piste": {
+        "name": "Skiweg Zaferna Heuberg",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 0
+      },
+      "n": 18
+    },
+    {
+      "url": "https://www.alpinforum.com/attachments/img_0104-webp.344457/",
+      "description": "(19) Eisfrei wäre ja gar nicht so schlimm",
+      "geo": {
+        "latitude": 47.32550833333334,
+        "longitude": 10.153113888888889,
+        "elevation_m": 1246.0316159250585,
+        "captured_at": "2026-12-22T14:43:06"
+      },
+      "placed": true,
+      "lift": {
+        "id": 151883489,
+        "name": "Förderband Schützabühl",
+        "cat": "SL",
+        "dist": 66
+      },
+      "piste": {
+        "name": "Skiweg Heuberg Zaferna",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 5
+      },
+      "n": 19
+    },
+    {
+      "url": "https://www.alpinforum.com/attachments/img_0107-webp.344458/",
+      "description": "(20) Massentauglich ist es eben noch nicht",
+      "geo": {
+        "latitude": 47.33036666666667,
+        "longitude": 10.174672222222222,
+        "elevation_m": 1238.1390374331552,
+        "captured_at": "2026-12-22T15:13:36"
+      },
+      "placed": true,
+      "lift": {
+        "id": 149901335,
+        "name": "Wildentallift",
+        "cat": "SL",
+        "dist": 126
+      },
+      "piste": {
+        "name": "Panoramapiste",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 52
+      },
+      "n": 20
+    },
+    {
+      "url": "https://www.alpinforum.com/attachments/img_0109-webp.344459/",
+      "description": "(21) Nochmal ein Sprung ins Wildental, Pisten wie immer 1A wenn auch teils mit dünner Auflage sodass man nicht wie sonst 100% perfekt walzen konnte (aber 95%). Nur die Waldpiste heute gesperrt.",
+      "geo": {
+        "latitude": 47.329616666666666,
+        "longitude": 10.172825,
+        "elevation_m": 1207.6616216216216,
+        "captured_at": "2026-12-22T15:26:27"
+      },
+      "placed": true,
+      "lift": {
+        "id": 149901335,
+        "name": "Wildentallift",
+        "cat": "SL",
+        "dist": 66
+      },
+      "piste": {
+        "name": "Waldpiste",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 42
+      },
+      "n": 21
+    },
+    {
+      "url": "https://www.alpinforum.com/attachments/img_0113-webp.344460/",
+      "description": "(22) Auch hier ein paar Pulverschwünge (genau genommen eher eine Art repulverisierter Nasschnee auf tragendem Harschdeckel, aber dennoch recht nett)",
+      "geo": {
+        "latitude": 47.33746388888889,
+        "longitude": 10.158527777777778,
+        "elevation_m": 1278.71325648415,
+        "captured_at": "2026-12-22T16:27:44"
+      },
+      "placed": true,
+      "lift": null,
+      "piste": {
+        "name": "Skiweg Zaferna Heuberg",
+        "diff": "easy",
+        "ptype": "downhill",
+        "dist": 5
+      },
+      "n": 22
+    },
+    {
+      "url": "https://www.alpinforum.com/attachments/img_0115-webp.344461/",
+      "description": "(23) Wieder zurück nach Hirschegg",
+      "geo": {
+        "latitude": 47.34164722222222,
+        "longitude": 10.166022222222223,
+        "elevation_m": 1139.1555183946489,
+        "captured_at": "2026-12-22T16:32:34"
+      },
+      "placed": true,
+      "lift": {
+        "id": 173577649,
+        "name": "Schlösslelift",
+        "cat": "SL",
+        "dist": 9
+      },
+      "piste": {
+        "name": "",
+        "diff": "intermediate",
+        "ptype": "downhill",
+        "dist": 5
+      },
+      "n": 23
+    }
+  ],
+  "lifts": [
+    {
+      "id": 8051134,
+      "name": "Zafernabahn",
+      "cat": "SB",
+      "coords": [
+        [
+          47.3261089,
+          10.1558717
+        ],
+        [
+          47.3261776,
+          10.155768
+        ],
+        [
+          47.3266804,
+          10.154929
+        ],
+        [
+          47.3274693,
+          10.1536277
+        ],
+        [
+          47.328254,
+          10.1523316
+        ],
+        [
+          47.3288458,
+          10.1513555
+        ],
+        [
+          47.3290101,
+          10.1510861
+        ],
+        [
+          47.3291076,
+          10.1509252
+        ]
+      ]
+    },
+    {
+      "id": 33072259,
+      "name": "Schöntallift",
+      "cat": "SL",
+      "coords": [
+        [
+          47.34473,
+          10.156935
+        ],
+        [
+          47.3446703,
+          10.1568057
+        ],
+        [
+          47.3444517,
+          10.1563328
+        ],
+        [
+          47.3438893,
+          10.155116
+        ],
+        [
+          47.3431652,
+          10.1535493
+        ],
+        [
+          47.3431129,
+          10.1534363
+        ],
+        [
+          47.3428867,
+          10.1529468
+        ]
+      ]
+    },
+    {
+      "id": 33236838,
+      "name": "Parsennbahn",
+      "cat": "EUB",
+      "coords": [
+        [
+          47.355019,
+          10.1774468
+        ],
+        [
+          47.3548886,
+          10.1771371
+        ],
+        [
+          47.3546488,
+          10.1765678
+        ],
+        [
+          47.3544178,
+          10.1760195
+        ],
+        [
+          47.3538786,
+          10.1747393
+        ],
+        [
+          47.3531841,
+          10.1730907
+        ],
+        [
+          47.3527168,
+          10.1719812
+        ],
+        [
+          47.3521194,
+          10.1705629
+        ],
+        [
+          47.3511721,
+          10.1683141
+        ],
+        [
+          47.3505843,
+          10.1669188
+        ],
+        [
+          47.349609,
+          10.1646034
+        ],
+        [
+          47.3491628,
+          10.1635443
+        ],
+        [
+          47.3487306,
+          10.1625279
+        ],
+        [
+          47.3485474,
+          10.1620834
+        ]
+      ]
+    },
+    {
+      "id": 149901335,
+      "name": "Wildentallift",
+      "cat": "SL",
+      "coords": [
+        [
+          47.328468,
+          10.1678092
+        ],
+        [
+          47.3285342,
+          10.1684095
+        ],
+        [
+          47.3286425,
+          10.1694436
+        ],
+        [
+          47.3288315,
+          10.1711769
+        ],
+        [
+          47.3290225,
+          10.1729192
+        ],
+        [
+          47.3291569,
+          10.1741071
+        ],
+        [
+          47.3292157,
+          10.1746569
+        ],
+        [
+          47.3292547,
+          10.1749809
+        ],
+        [
+          47.329299,
+          10.1753843
+        ]
+      ]
+    },
+    {
+      "id": 151883489,
+      "name": "Förderband Schützabühl",
+      "cat": "SL",
+      "coords": [
+        [
+          47.324058,
+          10.1532757
+        ],
+        [
+          47.3249912,
+          10.1526901
+        ]
+      ]
+    },
+    {
+      "id": 173577649,
+      "name": "Schlösslelift",
+      "cat": "SL",
+      "coords": [
+        [
+          47.3420649,
+          10.1663699
+        ],
+        [
+          47.3417869,
+          10.1660381
+        ],
+        [
+          47.3413673,
+          10.1655372
+        ],
+        [
+          47.3405684,
+          10.1645836
+        ],
+        [
+          47.3401442,
+          10.1640773
+        ],
+        [
+          47.3397009,
+          10.1635482
+        ],
+        [
+          47.3392706,
+          10.1630346
+        ],
+        [
+          47.3390209,
+          10.1627365
+        ],
+        [
+          47.3389224,
+          10.1626189
+        ],
+        [
+          47.3386075,
+          10.1622431
+        ]
+      ]
+    },
+    {
+      "id": 391109043,
+      "name": "Olympiabahn",
+      "cat": "SB",
+      "coords": [
+        [
+          47.3427585,
+          10.1367093
+        ],
+        [
+          47.3428444,
+          10.1365281
+        ],
+        [
+          47.343261,
+          10.1356491
+        ],
+        [
+          47.3439824,
+          10.1340983
+        ],
+        [
+          47.344567,
+          10.132859
+        ],
+        [
+          47.3452768,
+          10.1313493
+        ],
+        [
+          47.3462278,
+          10.1293295
+        ],
+        [
+          47.3470089,
+          10.1276845
+        ],
+        [
+          47.3476938,
+          10.1262621
+        ],
+        [
+          47.3484012,
+          10.1247661
+        ],
+        [
+          47.3492171,
+          10.1230227
+        ],
+        [
+          47.3496653,
+          10.1219418
+        ],
+        [
+          47.3503078,
+          10.1206306
+        ],
+        [
+          47.350999,
+          10.1191278
+        ],
+        [
+          47.3518905,
+          10.1172502
+        ],
+        [
+          47.3519981,
+          10.1170235
+        ]
+      ]
+    },
+    {
+      "id": 536664323,
+      "name": "Ifen II",
+      "cat": "EUB",
+      "coords": [
+        [
+          47.3488421,
+          10.1278189
+        ],
+        [
+          47.3490219,
+          10.1273229
+        ],
+        [
+          47.3490581,
+          10.127223
+        ],
+        [
+          47.3494461,
+          10.1261526
+        ],
+        [
+          47.3499245,
+          10.1247438
+        ],
+        [
+          47.3505606,
+          10.1226402
+        ],
+        [
+          47.3513538,
+          10.1204252
+        ],
+        [
+          47.3514767,
+          10.1200435
+        ],
+        [
+          47.3523303,
+          10.1176043
+        ],
+        [
+          47.3530817,
+          10.1154545
+        ],
+        [
+          47.3541323,
+          10.1124444
+        ],
+        [
+          47.3550948,
+          10.1096912
+        ],
+        [
+          47.3560335,
+          10.1070081
+        ],
+        [
+          47.3562283,
+          10.106421
+        ],
+        [
+          47.356449,
+          10.1057567
+        ]
+      ]
+    }
+  ],
+  "lift_cats": {
+    "PB": {
+      "label": "Großkabinenbahn",
+      "color": "#3d0a66"
+    },
+    "EUB": {
+      "label": "Kabinenbahn",
+      "color": "#6a1b9a"
+    },
+    "SB": {
+      "label": "Sesselbahn",
+      "color": "#9c27b0"
+    },
+    "SL": {
+      "label": "Schlepplift",
+      "color": "#e0a8ef"
+    }
+  }
 }

@@ -96,11 +96,21 @@
       },
       "properties": {
         "recency": "breaking",
-        "timestamp": "22.12.2026 02:03 Uhr",
+        "timestamp": "23.12.2026 02:04 Uhr",
         "name": "Bad Kleinkirchheim",
-        "headline": "Bad Kleinkirchheim: Beste Verhältnisse am Maibrunn bei harten Pisten an der Kaiserburg",
-        "summary": "Im Kärntner Skigebiet herrschen wechselhafte Verhältnisse: Strohsack und Kaiserburg präsentieren sich sehr hart bis eisig, während Maibrunn und Wiesernock gute Schwünge erlauben. Für die Talabfahrt der Weltcupstrecke fehlt unten noch eine ausreichende Schneeauflage.",
-        "source_url": "https://www.alpinforum.com/threads/72822/"
+        "headline": "Bad Kleinkirchheim: Kaiserburg-Piste profitiert von Neuschneeauflage",
+        "summary": "Über der dichten Talnebelsuppe bietet Bad Kleinkirchheim oberhalb von 1.400 Metern gute Wintersportbedingungen. Frischer Neuschnee hat die Pisten im Bereich der Kaiserburgbahn spürbar verbessert und für griffige Abfahrten bei trockenem Wetter gesorgt.",
+        "source_url": "https://www.alpinforum.com/threads/72998/",
+        "image_url": "https://www.alpinforum.com/attachments/image-webp.344305/",
+        "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "22.12.2026 02:03 Uhr",
+            "headline": "Bad Kleinkirchheim: Beste Verhältnisse am Maibrunn bei harten Pisten an der Kaiserburg",
+            "summary": "Im Kärntner Skigebiet herrschen wechselhafte Verhältnisse: Strohsack und Kaiserburg präsentieren sich sehr hart bis eisig, während Maibrunn und Wiesernock gute Schwünge erlauben. Für die Talabfahrt der Weltcupstrecke fehlt unten noch eine ausreichende Schneeauflage.",
+            "source_url": "https://www.alpinforum.com/threads/72822/"
+          }
+        ]
       }
     },
     {
@@ -189,13 +199,23 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "18.12.2026 02:03 Uhr",
+        "recency": "breaking",
+        "timestamp": "23.12.2026 02:04 Uhr",
         "name": "Davos Klosters",
-        "headline": "Davos Klosters: Schiferbahn in voller Länge geöffnet – traumhafte Carvinghänge",
-        "summary": "Auf Parsenn ist die Schiferbahn über beide Sektionen komplett am Netz, ebenso die Schwarzseealp. Abseits vereinzelter Bruchharschzonen im freien Gelände bieten die Pisten an den Sesselbahnen und nach Klosters butterweiche, extrem griffige Bedingungen.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3881&start=75",
-        "image_url": "https://alpinfans.com/download/file.php?id=128499&mode=view"
+        "headline": "Davos Klosters: Frischer Neuschnee bringt Winterstimmung auf Parsenn",
+        "summary": "Sieben bis zehn Zentimeter Neuschnee und Kettenpflicht auf den Passstraßen sorgen rund um Davos für tiefwinterliche Kulisse. Oberhalb von 2.000 Metern präsentieren sich die Pisten auf Parsenn trotz wechselhafter Bodensicht in sehr gutem Zustand; fast alle Hauptabfahrten sind geöffnet.",
+        "source_url": "https://www.alpinforum.com/threads/72642/",
+        "image_url": "https://www.alpinforum.com/attachments/img_1547-webp.344286/",
+        "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "18.12.2026 02:03 Uhr",
+            "headline": "Davos Klosters: Schiferbahn in voller Länge geöffnet – traumhafte Carvinghänge",
+            "summary": "Auf Parsenn ist die Schiferbahn über beide Sektionen komplett am Netz, ebenso die Schwarzseealp. Abseits vereinzelter Bruchharschzonen im freien Gelände bieten die Pisten an den Sesselbahnen und nach Klosters butterweiche, extrem griffige Bedingungen.",
+            "source_url": "https://alpinfans.com/viewtopic.php?t=3881&start=75",
+            "image_url": "https://alpinfans.com/download/file.php?id=128499&mode=view"
+          }
+        ]
       }
     },
     {
@@ -413,13 +433,22 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "19.12.2026 02:03 Uhr",
+        "recency": "breaking",
+        "timestamp": "23.12.2026 02:04 Uhr",
         "name": "Hochzillertal / Hochfügen",
-        "headline": "Hochzillertal-Hochfügen: Föhnsturm erzwingt vorzeitige Liftschließungen am Nachmittag",
-        "summary": "Heftige Föhnböen haben den Skibetrieb im Hochzillertal beeinträchtigt. Während der Vormittag in Hochfügen bei sonnigen Abschnitten gute Pistenverhältnisse bot, mussten Schneeexpress und Kristallexpress wegen des auffrischenden Sturms am Nachmittag vorzeitig den Betrieb einstellen.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3989",
-        "image_url": "https://media.alpinfans.com/live/221/20261218-124910-221e9d27_l.jpg"
+        "headline": "Hochzillertal-Hochfügen: Beste Pisten oberhalb von 1.600 Metern – Harte Talabfahrten",
+        "summary": "In Hochzillertal und Hochfügen herrschen in den oberen Höhenlagen hervorragende Pistenbedingungen, wobei der Sonnenjet früh morgens in bestem Licht liegt. Unterhalb von 1.600 Metern und auf der Talabfahrt nach Kaltenbach ist die Piste hingegen hart und vereist.",
+        "source_url": "https://www.alpinforum.com/threads/72767/",
+        "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "19.12.2026 02:03 Uhr",
+            "headline": "Hochzillertal-Hochfügen: Föhnsturm erzwingt vorzeitige Liftschließungen am Nachmittag",
+            "summary": "Heftige Föhnböen haben den Skibetrieb im Hochzillertal beeinträchtigt. Während der Vormittag in Hochfügen bei sonnigen Abschnitten gute Pistenverhältnisse bot, mussten Schneeexpress und Kristallexpress wegen des auffrischenden Sturms am Nachmittag vorzeitig den Betrieb einstellen.",
+            "source_url": "https://alpinfans.com/viewtopic.php?t=3989",
+            "image_url": "https://media.alpinfans.com/live/221/20261218-124910-221e9d27_l.jpg"
+          }
+        ]
       }
     },
     {
@@ -432,13 +461,23 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "21.12.2026 02:04 Uhr",
+        "recency": "breaking",
+        "timestamp": "23.12.2026 02:04 Uhr",
         "name": "Kitzbühel / Kirchberg",
-        "headline": "Kitzbühel: Gedämpfter Tourenstart Richtung Pass Thurn bei anhaltendem Dauerregen",
-        "summary": "Widrige Witterungsbedingungen prägten die KitzSkiWelt-Tour zwischen Brixen und Pass Thurn. Die Pisten wurden durch Regen und milde Temperaturen rasch weich, blieben auf den Hauptstrecken aber durchgehend befahrbar.",
-        "source_url": "https://www.alpinforum.com/threads/72986/",
-        "image_url": "https://www.alpinforum.com/attachments/img_3360-webp.344051/"
+        "headline": "KitzSki: Milde Witterung fordert Pisten heraus – Maierlbahn als Dreh- und Angelpunkt",
+        "summary": "Das milde Wetter setzt den Pisten im Kitzbüheler Skigebiet spürbar zu. Während die Fleckalm-Talabfahrt geschlossen bleibt und Bereiche wie am Kasereck deutliche Abnutzungen zeigen, lässt sich an den höher gelegenen Nordhängen ab der Maierlbahn noch gut carven.",
+        "source_url": "https://www.alpinforum.com/threads/72632/page-3",
+        "image_url": "https://www.alpinforum.com/attachments/live-1-webp.344341/",
+        "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "21.12.2026 02:04 Uhr",
+            "headline": "Kitzbühel: Gedämpfter Tourenstart Richtung Pass Thurn bei anhaltendem Dauerregen",
+            "summary": "Widrige Witterungsbedingungen prägten die KitzSkiWelt-Tour zwischen Brixen und Pass Thurn. Die Pisten wurden durch Regen und milde Temperaturen rasch weich, blieben auf den Hauptstrecken aber durchgehend befahrbar.",
+            "source_url": "https://www.alpinforum.com/threads/72986/",
+            "image_url": "https://www.alpinforum.com/attachments/img_3360-webp.344051/"
+          }
+        ]
       }
     },
     {
@@ -489,7 +528,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "22.12.2026 02:03 Uhr",
         "name": "Kronplatz / Plan de Corones",
         "headline": "Kronplatz: Tiefwinterliche Impressionen am Gipfel und scharfe Kanten an der Piculin",
@@ -506,6 +545,25 @@
             "image_url": "https://media.alpinfans.com/live/220/20261216-112851-dd4fc8d7_l.jpg"
           }
         ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.0234047,
+          47.2136222
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "23.12.2026 02:04 Uhr",
+        "name": "Kühtai",
+        "headline": "Kühtai: Knackig kalter Pulverschnee auf über 2.000 Metern Seehöhe",
+        "summary": "Dank der Höhenlage präsentiert sich das Kühtai bei minus acht Grad im Hochwintermodus. Die Pisten an Hochalter, Hohe Mut, Drei Seen und Gaiskogel sind griffig und frei von eisigen Stellen, während zusätzliche Schneekanonen das Fundament für die anstehenden Feiertage stärken.",
+        "source_url": "https://www.alpinforum.com/threads/72874/",
+        "image_url": "https://www.alpinforum.com/proxy.php?image=http%3A%2F%2Fwww.kaldini.de%2Fkuehtai%2Fkuehtai_221226-1.jpg&hash=7c00389ae70c6ad5c7703e7cb50d8fd9"
       }
     },
     {
@@ -542,17 +600,7 @@
         "headline": "Madonna di Campiglio: Bis zu 70 Zentimeter schwerer Neuschnee bringen Winterfeeling",
         "summary": "Kräftige Niederschläge bis ins Val di Sole sorgten für tiefwinterliche Pistenverhältnisse. Der Neuschnee präsentierte sich allerdings sehr feucht und pappig, was das Fahren abseits der frisch gewalzten Trassen sehr kräfteraubend machte.",
         "source_url": "https://alpinfans.com/viewtopic.php?t=4397",
-        "image_url": "https://alpinfans.com/download/file.php?id=128677&mode=view",
-        "older_news": [
-          {
-            "recency": "weekly",
-            "timestamp": "15.12.2026 02:04 Uhr",
-            "headline": "Madonna di Campiglio / Folgarida: Griffige Maschinenschneepisten und Traumkulisse",
-            "summary": "Trotz geringerer Naturschneemengen als im Norden sorgen die Bergbahnen für gut fahrbare Pisten mit geringem Andrang und freiem Blick auf die Brenta-Dolomiten.",
-            "source_url": "https://www.alpinforum.com/threads/72775/",
-            "image_url": "https://www.alpinforum.com/attachments/live-1-webp.342713/"
-          }
-        ]
+        "image_url": "https://alpinfans.com/download/file.php?id=128677&mode=view"
       }
     },
     {
@@ -603,7 +651,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "22.12.2026 02:03 Uhr",
         "name": "Obertauern",
         "headline": "Obertauern: Sonnige Pisten am Seekar vor aufziehender Neuschneefront",
@@ -734,22 +782,12 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "22.12.2026 02:03 Uhr",
         "name": "Serfaus-Fiss-Ladis",
         "headline": "Serfaus-Fiss-Ladis: Obere Scheidbahn und Piste 116 für den Betrieb freigegeben",
         "summary": "Am Masner-Übergang wächst das Pistennetz in den Höhenlagen weiter: Die Obere Scheidbahn sowie die sportliche Abfahrt 116 wurden offiziell eröffnet und bieten bei winterlichen Temperaturen beste Unterlagen für hochalpine Skitage.",
-        "source_url": "https://www.alpinforum.com/threads/72761/page-4",
-        "older_news": [
-          {
-            "recency": "weekly",
-            "timestamp": "15.12.2026 02:04 Uhr",
-            "headline": "Serfaus-Fiss-Ladis: Anhaltende Schneefälle bis ins Tal sorgen für Winterlandschaft",
-            "summary": "Frische Schneefälle bis in die Talorte bringen beste Bedingungen auf den Höhenpisten, während an einzelnen Talabfahrten wie in Fiss noch an der finalen Präparation gearbeitet wird.",
-            "source_url": "https://www.alpinforum.com/threads/72761/page-3",
-            "image_url": "https://www.alpinforum.com/attachments/1000057714-webp.342753/"
-          }
-        ]
+        "source_url": "https://www.alpinforum.com/threads/72761/page-4"
       }
     },
     {
@@ -791,13 +829,21 @@
       },
       "properties": {
         "recency": "breaking",
-        "timestamp": "22.12.2026 02:03 Uhr",
+        "timestamp": "23.12.2026 02:04 Uhr",
         "name": "SkiWelt Wilder Kaiser-Brixental",
-        "headline": "SkiWelt: Schneebänder trotzen milden Temperaturen an den Südhängen",
-        "summary": "Dank gezielter Maschinenschnee-Präparation bleiben die langen Talabfahrten nach Brixen im Thale und Hopfgarten geöffnet. Als weiße Bänder durchziehen sie die grünen Wiesen und bieten trotz milder Witterung zuverlässige Talverbindungen.",
-        "source_url": "https://www.alpinforum.com/threads/72688/page-6",
-        "image_url": "https://www.alpinforum.com/attachments/live-1-webp.343775/",
+        "headline": "SkiWelt Wilder Kaiser-Brixental: 74-Kilometer-Skirunde über Kitzbühel geglückt",
+        "summary": "Die anspruchsvolle KitzSkiWelt Tour konnte bei strahlendem Sonnenschein von Kirchberg über Brixen im Thale und Söll bis zum Resterkogel über 74 Pistenkilometer gemeistert werden. Die Skibusverbindung KI West verkehrt im Fünf-Minuten-Takt reibungslos zwischen den Skigebieten.",
+        "source_url": "https://www.alpinforum.com/threads/73002/",
+        "image_url": "https://www.alpinforum.com/attachments/img_4069-webp.344417/",
         "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "22.12.2026 02:03 Uhr",
+            "headline": "SkiWelt: Schneebänder trotzen milden Temperaturen an den Südhängen",
+            "summary": "Dank gezielter Maschinenschnee-Präparation bleiben die langen Talabfahrten nach Brixen im Thale und Hopfgarten geöffnet. Als weiße Bänder durchziehen sie die grünen Wiesen und bieten trotz milder Witterung zuverlässige Talverbindungen.",
+            "source_url": "https://www.alpinforum.com/threads/72688/page-6",
+            "image_url": "https://www.alpinforum.com/attachments/live-1-webp.343775/"
+          },
           {
             "recency": "weekly",
             "timestamp": "18.12.2026 02:03 Uhr",
@@ -939,25 +985,6 @@
         "summary": "In den Hochlagen der Trois Vallées wie an der Pointe de la Masse läuft der Betrieb flüssig und schnell. Auf tieferen oder unbeschneiten Verbindungspisten in Courchevel und am Mont Vallon treten jedoch stellenweise kleine Steine hervor.",
         "source_url": "https://alpinfans.com/viewtopic.php?t=3972",
         "image_url": "https://media.alpinfans.com/live/968/20261217-121446-1fa93dee_l.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          7.276507,
-          46.1003545
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "15.12.2026 02:04 Uhr",
-        "name": "4 Vallées / Verbier",
-        "headline": "4 Vallées: Perfekter Pistenteppich am Plan du Fou und Verbindung nach La Tzoumaz offen",
-        "summary": "Bei sonnigen Abschnitten präsentieren sich die Pisten am Plan du Fou und Lac de Vaux in hervorragendem, griffigem Zustand; die neue Verbindung nach La Tzoumaz ist geöffnet, während Nendaz und Thyon unter der Woche noch ruhen.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3918",
-        "image_url": "https://media.alpinfans.com/live/76/20261214-114447-a6583e3e_l.jpg"
       }
     },
     {
