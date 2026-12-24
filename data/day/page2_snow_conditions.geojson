@@ -6,43 +6,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.0727454,
-          46.4021759
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "16.12.2026 02:03 Uhr",
-        "name": "Aletsch Arena / Bellwald",
-        "headline": "Aletsch Arena: Traumhafte Carving-Teppiche am Flesch vor sonnigem Aufweichen",
-        "summary": "Am Vormittag boten Flesch und Bettmeralp perfekte Rillen auf breiten Carvingpisten. In den südexponierten Tallagen sorgten die milden Tagestemperaturen ab Mittag für typische Frühlingsskiverhältnisse.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3909",
-        "image_url": "https://media.alpinfans.com/live/58/20261215-094423-7f2ee865_l.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          5.8581671,
-          45.0268538
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "16.12.2026 02:03 Uhr",
-        "name": "Alpe du Grand Serre",
-        "headline": "Alpe du Grand Serre: Saisonstart witterungsbedingt verschoben",
-        "summary": "Aufgrund der milden Witterung und unzureichender Schneereserven in den unteren Hanglagen musste der für das Wochenende geplante Saisonauftakt in Alpe du Grand Serre vorerst abgesagt werden.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=4245"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           8.5948148,
           46.6340499
         ]
@@ -76,13 +39,22 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "17.12.2026 02:03 Uhr",
+        "recency": "breaking",
+        "timestamp": "24.12.2026 02:03 Uhr",
         "name": "Arosa Lenzerheide",
-        "headline": "Arosa Lenzerheide: Winterkleid und Grundpräparation am Weisshorn",
-        "summary": "Arosa zeigt sich tief winterlich verschneit. Während die steilen Abfahrten am Weisshorngipfel noch geschlossen bleiben, ist die Trasse vom Weisshorn Speed Richtung Motta bereits eingewalzt.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3902&start=25",
-        "image_url": "https://alpinfans.com/download/file.php?id=128382&mode=view"
+        "headline": "Arosa Lenzerheide: Spürbare Zurückhaltung beim Pistenangebot der Vorsaison",
+        "summary": "Obwohl die Schneelage in den Hochlagen von Arosa Lenzerheide für Ende Dezember sehr gut ausfällt, bleibt das Pistenangebot im Vorweihnachtsbetrieb spürbar ausgedünnt. Die Betreiber setzen auf striktes Kostenmanagement vor den Feiertagen, kündigen mit dem Hauptferienstart jedoch umfassende Erweiterungen des Betriebs an.",
+        "source_url": "https://www.alpinforum.com/threads/72474/",
+        "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "17.12.2026 02:03 Uhr",
+            "headline": "Arosa Lenzerheide: Winterkleid und Grundpräparation am Weisshorn",
+            "summary": "Arosa zeigt sich tief winterlich verschneit. Während die steilen Abfahrten am Weisshorngipfel noch geschlossen bleiben, ist die Trasse vom Weisshorn Speed Richtung Motta bereits eingewalzt.",
+            "source_url": "https://alpinfans.com/viewtopic.php?t=3902&start=25",
+            "image_url": "https://alpinfans.com/download/file.php?id=128382&mode=view"
+          }
+        ]
       }
     },
     {
@@ -95,7 +67,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "23.12.2026 02:04 Uhr",
         "name": "Bad Kleinkirchheim",
         "headline": "Bad Kleinkirchheim: Kaiserburg-Piste profitiert von Neuschneeauflage",
@@ -142,13 +114,12 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "16.12.2026 02:03 Uhr",
+        "recency": "breaking",
+        "timestamp": "24.12.2026 02:03 Uhr",
         "name": "Cortina d'Ampezzo",
-        "headline": "Cortina d'Ampezzo: Hervorragend präparierte Hauptachsen bei Teilöffnung",
-        "summary": "Mit rund einem Viertel geöffneter Pistenfläche überzeugen die geöffneten Abfahrten in Cortina mit griffigen Schneeauflagen. Wichtige Höhenbereiche wie Ra Valles bleiben vor den Weihnachtsferien noch in Vorbereitung.",
-        "source_url": "https://www.alpinforum.com/threads/72952/",
-        "image_url": "https://www.alpinforum.com/attachments/img_8959-webp.342910/"
+        "headline": "Cortina d'Ampezzo: Zögerliche Pistenöffnungen trotz guter Schneelage",
+        "summary": "In Cortina d'Ampezzo läuft der Skibetrieb vor Weihnachten nur auf Sparflamme: Aktuell sind lediglich rund 37 der insgesamt 120 Pistenkilometer für den Gästebetrieb freigegeben. Trotz solider Schneebasis in den Dolomiten öffnen viele Sektoren deutlich später als in den direkt benachbarten Skigebieten.",
+        "source_url": "https://www.alpinforum.com/threads/72952/"
       }
     },
     {
@@ -199,7 +170,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "23.12.2026 02:04 Uhr",
         "name": "Davos Klosters",
         "headline": "Davos Klosters: Frischer Neuschnee bringt Winterstimmung auf Parsenn",
@@ -228,13 +199,23 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "21.12.2026 02:04 Uhr",
+        "recency": "breaking",
+        "timestamp": "24.12.2026 02:03 Uhr",
         "name": "3 Zinnen Dolomiten – Helm/Stiergarten/Rotwand/Kreuzbergpass",
-        "headline": "3 Zinnen Dolomiten: Nasser Neuschnee auf den Gipfeln und Regen im Tal fordern Kondition",
-        "summary": "Am Helm und Stiergarten sorgt eine hohe Schneefallgrenze für nasse Verhältnisse. Während die Waldabfahrten im Tal unter Regen leiden, bremst oben schwerer Neuschnee steilere Hänge wie die Holzriese merklich ab.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3935",
-        "image_url": "https://media.alpinfans.com/live/78/20261220-101144-0dd1545b_l.jpg"
+        "headline": "3 Zinnen Dolomiten: Sonniger Wintertag trotzt dem Alpenhauptkamm",
+        "summary": "Während auf der Nordseite der Alpen dichte Wolkenfelder und Schneefall dominierten, zeigte sich das Skigebiet 3 Zinnen Dolomiten von seiner sonnigen Seite mit bestens präparierten Pisten. Erst am späten Nachmittag schwappten kompaktere Wolken über den Hauptkamm herüber in die Hochlagen.",
+        "source_url": "https://www.alpinforum.com/threads/72748/",
+        "image_url": "https://www.alpinforum.com/attachments/live-1-webp.344501/",
+        "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "21.12.2026 02:04 Uhr",
+            "headline": "3 Zinnen Dolomiten: Nasser Neuschnee auf den Gipfeln und Regen im Tal fordern Kondition",
+            "summary": "Am Helm und Stiergarten sorgt eine hohe Schneefallgrenze für nasse Verhältnisse. Während die Waldabfahrten im Tal unter Regen leiden, bremst oben schwerer Neuschnee steilere Hänge wie die Holzriese merklich ab.",
+            "source_url": "https://alpinfans.com/viewtopic.php?t=3935",
+            "image_url": "https://media.alpinfans.com/live/78/20261220-101144-0dd1545b_l.jpg"
+          }
+        ]
       }
     },
     {
@@ -353,25 +334,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.9143318,
-          46.69476
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "16.12.2026 02:03 Uhr",
-        "name": "Gerlitzen",
-        "headline": "Gerlitzen: Sonniges Kaiserwetter und griffiger Maschinenschnee",
-        "summary": "Auf der Gerlitzen bieten Kanzelbahn, Klösterle und Neugartenjet bei durchgehendem Sonnenschein und blauem Himmel griffige Abfahrten auf kompaktem Maschinenschneeteppich bis in den Nachmittag.",
-        "source_url": "https://www.alpinforum.com/threads/72949/",
-        "image_url": "https://www.alpinforum.com/attachments/image-webp.342824/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           7.573539,
           46.176183
         ]
@@ -409,6 +371,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          11.0282497,
+          46.8711626
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "24.12.2026 02:03 Uhr",
+        "name": "Gurgl",
+        "headline": "Gurgl: Beste Pistenverhältnisse oberhalb der Nebelsuppe",
+        "summary": "In Obergurgl und Hochgurgl präsentieren sich die Pisten kurz vor den Feiertagen in hervorragendem Zustand. Nach dichtem Frühnebel riss die Wolkendecke mittags für mehrere Stunden auf und bot griffige Abfahrten, insbesondere an der Großen Karbahn. Auf der Talabfahrt nach Hochgurgl sowie im lanzenbeschneiten unteren Bereich am Plattach ist stellenweise noch etwas Vorsicht geboten.",
+        "source_url": "https://www.alpinforum.com/threads/72689/",
+        "image_url": "https://www.alpinforum.com/attachments/20261223_112408-webp.344678/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           12.908973,
           47.389699
         ]
@@ -433,7 +414,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "23.12.2026 02:04 Uhr",
         "name": "Hochzillertal / Hochfügen",
         "headline": "Hochzillertal-Hochfügen: Beste Pisten oberhalb von 1.600 Metern – Harte Talabfahrten",
@@ -461,7 +442,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "23.12.2026 02:04 Uhr",
         "name": "Kitzbühel / Kirchberg",
         "headline": "KitzSki: Milde Witterung fordert Pisten heraus – Maierlbahn als Dreh- und Angelpunkt",
@@ -557,7 +538,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "23.12.2026 02:04 Uhr",
         "name": "Kühtai",
         "headline": "Kühtai: Knackig kalter Pulverschnee auf über 2.000 Metern Seehöhe",
@@ -627,25 +608,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.3119292,
-          47.3708539
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "16.12.2026 02:03 Uhr",
-        "name": "Oberstdorf / Kleinwalsertal",
-        "headline": "Fellhorn: Verbreiterte Pistenbänder trotzen milden Temperaturen",
-        "summary": "Am Fellhorn wurden die geöffneten Pistenachsen deutlich verbreitert. Trotz ausgesprochen milder Temperaturen präsentieren sich die maschinenunterstützten Trassen in kompaktem und gut fahrbarem Zustand.",
-        "source_url": "https://www.alpinforum.com/threads/72486/page-3",
-        "image_url": "https://www.alpinforum.com/attachments/img_5355-webp.342927/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           13.5569603,
           47.2494362
         ]
@@ -658,24 +620,6 @@
         "summary": "Nach stürmischem Regenwetter bot der Vormittag strahlenden Sonnenschein und griffige Hänge am Seekar. Während der Grünewaldkopf noch knollig war und an der Schönalmbahn glatte Abschnitte dominierten, setzte am Nachmittag bei starkem Andrang Schneefall ein.",
         "source_url": "https://www.alpinforum.com/threads/72992/",
         "image_url": "https://www.alpinforum.com/attachments/78235-webp.344249/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.2881895,
-          47.0097538
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "16.12.2026 02:03 Uhr",
-        "name": "Paznauntal / Ischgl–Samnaun",
-        "headline": "Kappl: Tief verschneite Nordhänge und einsetzende Harschbildung",
-        "summary": "Zum Saisonstart im Paznaun zeigt sich das Gelände in Kappl reichlich eingeschneit. Während schattige Hänge besten Pulverschnee bieten, führt die tageszeitliche Erwärmung an sonnigen Steilhängen zu ersten Lockerschneerutschen.",
-        "source_url": "https://www.alpinforum.com/threads/72711/"
       }
     },
     {
@@ -714,25 +658,6 @@
         "summary": "Im grenzüberschreitenden Verbund überzeugen zentrale Sektoren wie Rochassons, Lindarets und Grand Conche mit griffigen, breiten Abfahrten. Am Nachmittag wird der Schnee in tieferen Lagen frühlingshaft weich.",
         "source_url": "https://alpinfans.com/viewtopic.php?t=3969",
         "image_url": "https://media.alpinfans.com/live/107/20261216-093346-f9efc9e2_l.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.6519221,
-          47.406831
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "16.12.2026 02:03 Uhr",
-        "name": "Saalbach Hinterglemm Leogang Fieberbrunn",
-        "headline": "Skicircus Saalbach: Griffige Nordlagen und kompakte Verhältnisse am Asitz",
-        "summary": "Frischer Neuschnee auf tragfähiger Präparierung sorgte an Schattberg, Westgipfel und Asitz für exzellente Verhältnisse. In den sonnenexponierten und tieferen Lagen bremste der Schnee nachmittags leicht auf.",
-        "source_url": "https://www.alpinforum.com/threads/72736/page-3",
-        "image_url": "https://www.alpinforum.com/attachments/20261215_121854-webp.342916/"
       }
     },
     {
@@ -823,12 +748,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          11.957011,
+          47.378266
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "24.12.2026 02:03 Uhr",
+        "name": "Ski Juwel Alpbachtal Wildschönau",
+        "headline": "Ski Juwel Alpbachtal Wildschönau: Traumhafte Höhenpisten über dem Nebelmeer",
+        "summary": "Am Schatzberg im Ski Juwel genossen Wintersportler griffige Abfahrten bei strahlendem Sonnenschein oberhalb der Inversionsdecke. Bis auf etwas härtere Talabfahrten unterhalb der Schneefallgrenze sind die Pisten in hervorragendem Zustand, während sich die Wartezeiten an den Liftanlagen vor dem großen Ferienansturm sehr in Grenzen hielten.",
+        "source_url": "https://www.alpinforum.com/threads/72749/",
+        "image_url": "https://www.alpinforum.com/attachments/1000084215-webp.344600/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           12.2490297,
           47.4578352
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "23.12.2026 02:04 Uhr",
         "name": "SkiWelt Wilder Kaiser-Brixental",
         "headline": "SkiWelt Wilder Kaiser-Brixental: 74-Kilometer-Skirunde über Kitzbühel geglückt",
@@ -853,25 +797,6 @@
             "image_url": "https://alpinfans.com/download/file.php?id=128492&mode=view"
           }
         ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          13.308631984828244,
-          47.334001977900066
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "16.12.2026 02:03 Uhr",
-        "name": "Snow Space Salzburg – Flachau/Wagrain/St. Johann-Alpendorf",
-        "headline": "Snow Space Salzburg: Top-Verhältnisse an der Schwarzwand bei Talnebel",
-        "summary": "Zwischen Alpendorf, Wagrain und Zauchensee punktete vor allem die schattige Schwarzwand mit pulvrigen Pisten, während über der Tauernautobahn dichter Nebel lag und schwerer Schnee abseits der Pisten Konzentration forderte.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=4378",
-        "image_url": "https://media.alpinfans.com/live/184/20261215-130105-224c99d9_l.jpg"
       }
     },
     {
@@ -966,6 +891,25 @@
         "summary": "Im Tannheimer Tal sind die Loipen um Haldensee auf Kunstschneeunterlage präpariert, für den Vollbetrieb der Naturschneehänge fehlen rund 20 Zentimeter. Oberhalb der Mittelstation in Grän ist Skifahren bei winterlicher Kulisse möglich.",
         "source_url": "https://www.alpinforum.com/threads/72485/",
         "image_url": "https://www.alpinforum.com/attachments/img_1495-webp.343528/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.8877611,
+          47.3989427
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "24.12.2026 02:03 Uhr",
+        "name": "Tiroler Zugspitz Arena",
+        "headline": "Berwang: Klare Bodensicht und griffige Teppiche am Thaneller",
+        "summary": "In Berwang in der Tiroler Zugspitz Arena herrschen auf den geöffneten blauen Pisten sehr gute Schneeverhältnisse bei durchweg klarer Bodensicht. Am Thanellerkar und am Egghof Sunjet sorgt der Saisonauftakt für ideale Bedingungen für Genussfahrer und Familien, wobei sich der anfängliche Andrang zur Mittagszeit spürbar lichtete.",
+        "source_url": "https://www.alpinforum.com/threads/72922/",
+        "image_url": "https://www.alpinforum.com/attachments/img_5964-webp.344649/"
       }
     },
     {

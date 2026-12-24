@@ -24,42 +24,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.8171312,
-          46.805189
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "16.12.2026 02:03 Uhr",
-        "name": "Davos Klosters",
-        "headline": "Davos Klosters: 196 historische Schiferbahn-Gondeln stehen zum Verkauf",
-        "summary": "Vor dem anstehenden Bahnersatz veräußern die Bergbahnen Davos Klosters im Frühjahr 2027 sämtliche 196 Gondeln der traditionsreichen Schiferbahn. Wintersportfans können sich bereits jetzt ein historisches Parsenn-Original sichern.",
-        "source_url": "https://www.alpinforum.com/threads/686/page-130"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.1237609,
-          45.0099949
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "16.12.2026 02:03 Uhr",
-        "name": "Les Deux Alpes",
-        "headline": "Les Deux Alpes: Fahrplan für neue Mont-de-Lans-Bahn und Bergrestaurant steht",
-        "summary": "In Les Deux Alpes ist der Neubau der Gondelbahn Mont de Lans für die Wintersaison 2028/29 terminiert. Bereits zur Saison 2027/28 soll zudem der moderne Nachfolger des bisherigen Höhenrestaurants Pano Bar eröffnet werden.",
-        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=19938&st=5540"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           12.356835,
           46.697662
         ]
@@ -107,6 +71,25 @@
         "headline": "Espace Dent Blanche: Skilift Arpilles in Evolène bleibt diesen Winter geschlossen",
         "summary": "Aufgrund der aktuellen wirtschaftlichen und organisatorischen Situation von Télé-Evolène wird der Téléski des Arpilles im Winter 2026/27 nicht betrieben. Der restliche Skibetrieb im Gebiet konnte jedoch regulär starten.",
         "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=34620&st=180"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6987026,
+          46.4489728
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "24.12.2026 02:03 Uhr",
+        "name": "Val di Fassa / Karerpass",
+        "headline": "Fassatal: Neue 10er-Gondelbahn Valvacin eröffnet traumhafte Panoramablicke",
+        "summary": "Im Fassatal überzeugt die neu in Betrieb gegangene 10er-Einseilumlaufbahn Valvacin mit gelungener Architektur und freiem Dolomitenpanorama. Zwar müssen Wintersportler derzeit noch kurz die Ski abschnallen, um zwischen den Zubringerbahnen zu wechseln, doch für die kommenden Jahre sind bereits weiterführende Verbindungslösungen und direkte Talanschlüsse in Planung.",
+        "source_url": "https://www.alpinforum.com/threads/5791/page-61",
+        "image_url": "https://www.alpinforum.com/attachments/img_9495-webp.344655/"
       }
     },
     {
@@ -215,16 +198,7 @@
         "name": "Le Grand Domaine",
         "headline": "Le Grand Domaine: Neue 10er-Gondelbahn Combelouvière pünktlich zum Saisonstart eröffnet",
         "summary": "Mit dem Start in den Winterbetrieb von Valmorel wurde die neue 10er-Kabinenbahn Combelouvière offiziell für den Gästebetrieb freigegeben.",
-        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=42968&st=80",
-        "older_news": [
-          {
-            "recency": "weekly",
-            "timestamp": "16.12.2026 02:03 Uhr",
-            "headline": "Le Grand Domaine: Neue 10er-Gondelbahn Combelouvière mit gemeinsamer Talstation",
-            "summary": "In Doucy steht die neue 10er-Kabinenbahn Combelouvière vor der Fertigstellung. Die Station integriert sich mit neuen Bahnsteigen und einer gemeinsamen Zuwegung harmonisch mit der bestehenden Gondelbahn Celliers.",
-            "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=42968&st=60"
-          }
-        ]
+        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=42968&st=80"
       }
     },
     {
@@ -306,6 +280,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          10.2881895,
+          47.0097538
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "24.12.2026 02:03 Uhr",
+        "name": "Paznauntal / Ischgl–Samnaun",
+        "headline": "Kappl: Leitner liefert Demo-Sessel als Vorbote für Gongall-Ersatz",
+        "summary": "Im Skigebiet Kappl im Paznauntal verdichten sich die Anzeichen für den anstehenden Neubau der Gongallbahn im kommenden Jahr. An der Talstation wurde ein neuer Demo-Sessel des Herstellers Leitner angeliefert. Geplant ist voraussichtlich eine moderne 6er-Sesselbahn mit Komfortsesseln, womit Leitner nach erfolgreicher Ausschreibung die langjährige Dominanz des Mitbewerbers im Tal durchbricht.",
+        "source_url": "https://www.alpinforum.com/threads/462/page-68"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.571827,
           46.256767
         ]
@@ -327,24 +319,6 @@
             "image_url": "https://www.alpinforum.com/attachments/1000048347-webp.343193/"
           }
         ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          0.3219538,
-          42.816936
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "16.12.2026 02:03 Uhr",
-        "name": "Pyrénées",
-        "headline": "Baqueira Beret: Neue 6er-Sesselbahn Mirador mit 90-Grad-Einstieg",
-        "summary": "Im spanischen Skigebiet Baqueira Beret wurde die kuppelbare 4er-Sesselbahn Mirador durch eine moderne 6er-Sesselbahn der D-Line-Generation ersetzt. Dabei wechselte die Garagierung die Seite und der Einstieg erfolgt nun im 90-Grad-Winkel.",
-        "source_url": "https://www.alpinforum.com/threads/8085/page-7"
       }
     },
     {
@@ -440,7 +414,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "23.12.2026 02:04 Uhr",
         "name": "Tannheimer Tal / Hahnenkamm Reutte",
         "headline": "Breitenwang: Gemeinderat beschließt das endgültige Aus für den Sintenbichllift",
@@ -514,7 +488,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "23.12.2026 02:04 Uhr",
         "name": "Vallée de Chamonix",
         "headline": "Les Houches: Gondelbahn Prarion erhält neue Kabinenflotte",
@@ -530,24 +504,6 @@
             "image_url": "https://img.youtube.com/vi/h0iyw0kw7bE/maxresdefault.jpg"
           }
         ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.689913,
-          44.5938264
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "16.12.2026 02:03 Uhr",
-        "name": "Vars / Risoul",
-        "headline": "Forêt Blanche: GPS- und Lidar-Flotte in Vars sowie neue Liftpläne in Risoul",
-        "summary": "Während Vars alle Pistenraupen mit GPS-Führung und Lidar-Schneehöhenmessung ausgerüstet hat, plant Risoul am Clos Chardon den Ersatz des Lifts Razis durch eine kuppelbare Sesselbahn sowie eine Neuanlage zum Col des Saluces.",
-        "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=8745&st=11240"
       }
     },
     {
@@ -600,13 +556,6 @@
             "headline": "4 Vallées: Neue 6er-Sesselbahn Greppon Blanc in Nendaz nimmt regulären Betrieb auf",
             "summary": "Im Sektor Nendaz der 4 Vallées konnte die neue kuppelbare 6er-Sesselbahn Greppon Blanc pünktlich ihren Betrieb aufnehmen. Die moderne Hochgeschwindigkeitsanlage ersetzt die bisherigen Schlepplifte und sorgt für eine deutliche Komfortsteigerung auf der wichtigen Verbindungsachse.",
             "source_url": "https://alpinfans.com/viewtopic.php?t=458&start=125"
-          },
-          {
-            "recency": "weekly",
-            "timestamp": "16.12.2026 02:03 Uhr",
-            "headline": "4 Vallées: Gründung der Seilbahngesellschaft TéléSion für Zubringer nach Mayens de l'Ours",
-            "summary": "Mit einem Startkapital von 6 Millionen Franken durch die Stadt Sion und die Bergbahnen NVRM wurde die Gesellschaft TéléSion gegründet, um das Seilbahnprojekt vom Talort Sion hinauf ins Skigebiet zu realisieren.",
-            "source_url": "https://www.remontees-mecaniques.net/forums/index.php?showtopic=1274&st=1480"
           }
         ]
       }
@@ -675,7 +624,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "23.12.2026 02:04 Uhr",
         "name": "Zillertal Arena – Zell am Ziller/Gerlos/Königsleiten/Hochkrimml",
         "headline": "Zillertal Arena: Wiederholte Betriebsausfälle an der Karspitzbahn",
