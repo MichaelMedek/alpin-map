@@ -1,56 +1,44 @@
 {
-  "generated_at": "2026-12-24T01:03:00Z",
+  "generated_at": "2026-12-25T01:03:00Z",
   "reports": [
     {
-      "headline": "Skitouren-Idylle am Spitzingsee: Über die stille Valepp hinauf zum Rosskopf",
-      "summary": "Ein traumhafter Voralpen-Tourentag abseits des Pistenrummels: Vom Spitzingsee zieht die Spur hinein in die winterliche Stille der Valepp, wo sich tief verschneite Bergwälder und frischer Neuschnee präsentieren. Über die einsam gelegenen Grünseealmen und weite, unverspurte Almwiesen führt der Aufstieg kontinuierlich hinauf zum Gipfel des Rosskopfs. Nach einem weiten Panorama über die weiß glänzenden Bayerischen Voralpen belohnen griffige Hänge über die Rosskopf- und Stümpflingpiste mit schwungvollem Fahrgenuss bis hinab zum See.",
-      "source_url": "https://www.alpinforum.com/threads/73008/",
+      "headline": "Traumhafte Naturschnee-Tage in Obertauern: Kaiserwetter und Pulverrausch am Seekar",
+      "summary": "Ein bildhafter Pistenbericht aus Obertauern nimmt uns mit in ein tiefverschneites Winterwunderland. Nach ergiebigen Schneefällen zu Beginn der Woche belohnte strahlender Sonnenschein die Wintersportler mit perfekten Carving-Bedingungen auf feinstem Naturschnee an der Seekarspitz- und Panoramabahn.",
+      "source_url": "https://www.alpinforum.com/threads/73009/",
       "image_urls": [
-        "https://www.alpinforum.com/attachments/img_0402-webp.344622/",
-        "https://www.alpinforum.com/attachments/img_0431-webp.344634/",
-        "https://www.alpinforum.com/attachments/img_0433-webp.344635/",
-        "https://www.alpinforum.com/attachments/img_0458-webp.344640/",
-        "https://www.alpinforum.com/attachments/img_0462-webp.344642/",
-        "https://www.alpinforum.com/attachments/img_0465-webp.344644/"
+        "https://www.alpinforum.com/attachments/img_7888-webp.344722/",
+        "https://www.alpinforum.com/attachments/img_8058-webp.344735/",
+        "https://www.alpinforum.com/attachments/img_8061-webp.344738/",
+        "https://www.alpinforum.com/attachments/img_8076-webp.344747/",
+        "https://www.alpinforum.com/attachments/img_8102-webp.344760/",
+        "https://www.alpinforum.com/attachments/img_8135-webp.344763/"
       ]
     }
   ],
   "tips": [
     {
-      "headline": "Wetterflucht in die Süddolomiten: Bei Nordstau gezielt nach Süden ausweichen",
-      "summary": "Hängen dichte Wolken, Föhnsturm oder Niederschläge am Alpenhauptkamm fest, lohnt sich der kurzfristige Wechsel auf die Alpensüdseite: In Skigebieten wie den 3 Zinnen Dolomiten herrscht bei Nordwest-Wetterlagen oft ungetrübter Sonnenschein mit exzellenter Fernsicht.",
-      "source_url": "https://www.alpinforum.com/threads/72748/"
+      "headline": "Alpinforum-Atlas: Hochauflösende Winter-Satellitenbilder für die Tourenplanung nutzen",
+      "summary": "Im Alpinforum-Atlas stehen ab sofort neu prozessierte Winter-Satellitenbilder und erweiterte Luftbilder zur Verfügung. Damit lassen sich Pistenverläufe und Geländestrukturen in 2D und 3D noch genauer analysieren.",
+      "source_url": "https://www.alpinforum.com/threads/72737/"
     },
     {
-      "headline": "Skitouren- und Routenplanung: Hangneigung vorab im 3D-Modell prüfen",
-      "summary": "Mit modernen digitalen Planungstools wie Resox lässt sich das Gelände anhand dynamischer Hangneigungs-Layer einfärben. Skifahrer und Tourengeher erkennen so bereits vor der Abfahrt, wo Routenabschnitte flach auslaufen oder unerwartet steile Steilstufen aufweisen.",
-      "source_url": "https://www.alpinforum.com/threads/72109/page-2"
+      "headline": "Staulagen-Taktik bei Erwärmung: Höhenlagen bevorzugen",
+      "summary": "Bei intensiven Nordstaulagen steigt die Schneefallgrenze oft rasch an. Wintersportler sollten gezielt höher gelegene Skigebiete über 1.500 Metern ansteuern, um Regenschauern im Tal zu entgehen.",
+      "source_url": "https://www.alpinforum.com/threads/3911/page-1725"
     }
   ],
   "controversial": [
     {
-      "headline": "Cyber-Sicherheit bei Seilbahnherstellern: Transparente Kundenkommunikation versus Diskretion nach Hackerangriffen",
+      "headline": "Kostenpflichtige Parkgaragen an Bergbahnen: Infrastruktur-Mehrwert oder Preisabzocke?",
       "pro": [
-        "Eine offene und frühzeitige Benachrichtigung betroffener Geschäftspartner und Kunden stärkt das Vertrauen und ermöglicht rechtzeitige Schutzmaßnahmen.",
-        "Transparenz schärft das Sicherheitsbewusstsein der gesamten Seilbahnbranche gegenüber zunehmenden Cyber-Risiken."
+        "Bietet wettergeschütztes Parken in unmittelbarer Nähe zur Talstation.",
+        "Die Tagesgebühr von 4 Euro ist gemessen an den Gesamtkosten eines Skitags überschaubar."
       ],
       "contra": [
-        "Unbestätigte oder vorzeitige Detailberichte schaden der Unternehmensreputation und können Phishing-Trittbrettfahrern zusätzliche Angriffsflächen bieten.",
-        "Laufende forensische Ermittlungen erfordern in der Praxis meist strikte Diskretion und enge Abstimmung mit den Sicherheitsbehörden."
+        "Zusätzliche finanzielle Belastung für Familien und Gelegenheitsfahrer.",
+        "Bei ohnehin hohen Skipasspreisen sollte grundlegendes Parken im Preis inbegriffen sein."
       ],
-      "source_url": "https://www.alpinforum.com/threads/73006/"
-    },
-    {
-      "headline": "Bergunfälle und Alleingänge: Sensationsjournalismus versus alpine Eigenverantwortung",
-      "pro": [
-        "Solotouren im Gebirge gehören für viele Alpinisten zur traditionellen Bergsportkultur und eigenverantwortlichen Risikoeinschätzung.",
-        "Medienberichte bauschen gewöhnliche Rettungseinsätze häufig reißerisch auf, sobald junge Bergsteiger oder Alleingeher beteiligt sind."
-      ],
-      "contra": [
-        "Unfälle bei Solotouren im Hochgebirge binden erhebliche Einsatzkräfte und erschweren die Rettungskette massiv.",
-        "Kritische Medienberichte haben eine wichtige Signalwirkung, um unbedarfte Nachahmer vor alpinen Gefahren und Selbstüberschätzung zu warnen."
-      ],
-      "source_url": "https://www.alpinforum.com/threads/72550/page-4"
+      "source_url": "https://www.alpinforum.com/threads/33/page-217"
     }
   ]
 }

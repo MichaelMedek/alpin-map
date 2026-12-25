@@ -6,24 +6,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.5948148,
-          46.6340499
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "17.12.2026 02:03 Uhr",
-        "name": "Andermatt–Sedrun–Disentis",
-        "headline": "Disentis: Neue Sesselbahn Parlet feierlich eingeweiht",
-        "summary": "Im Skigebietsteil Disentis wurde die neue Sesselbahn Parlet offiziell eingeweiht und stärkt damit das Pistenangebot und die Verbindungsachsen im Gotthard-Oberland.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=4385"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           12.356835,
           46.697662
         ]
@@ -83,7 +65,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "24.12.2026 02:03 Uhr",
         "name": "Val di Fassa / Karerpass",
         "headline": "Fassatal: Neue 10er-Gondelbahn Valvacin eröffnet traumhafte Panoramablicke",
@@ -102,30 +84,21 @@
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "19.12.2026 02:03 Uhr",
+        "recency": "breaking",
+        "timestamp": "25.12.2026 02:03 Uhr",
         "name": "Glungezer",
-        "headline": "Glungezer: Inbetriebnahme des Schartenkogel-Express verzögert sich wegen Brandschutzmängeln",
-        "summary": "Die für das Wochenende geplante Jungfernfahrt des neuen Schartenkogel-Express am Glungezer musste kurzfristig verschoben werden. Bei der behördlichen Abnahme stellte die Tiroler Landesstelle für Brandverhütung bauliche Mängel fest, während die Seilbahnbehörde des Bundes bereits ihre Zustimmung signalisiert hatte. Die Verantwortlichen arbeiten an der Behebung, um die Bahn noch vor den Feiertagen in Betrieb zu nehmen.",
-        "source_url": "https://www.alpinforum.com/threads/3336/page-31"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          11.6483076,
-          46.5760331
+        "headline": "Glungezer: Eröffnungssignal für den neuen Schartenkogel-Express nach behördlichem Bescheid",
+        "summary": "Nach Klärung der Brandschutzauflagen liegt der Bescheid für den 6er-Sessellift Schartenkogel-Express vor. Nach finaler Pistenpräparierung steht der Betriebsstart der neuen Bahn kurz bevor.",
+        "source_url": "https://www.alpinforum.com/threads/3336/page-32",
+        "older_news": [
+          {
+            "recency": "weekly",
+            "timestamp": "19.12.2026 02:03 Uhr",
+            "headline": "Glungezer: Inbetriebnahme des Schartenkogel-Express verzögert sich wegen Brandschutzmängeln",
+            "summary": "Die für das Wochenende geplante Jungfernfahrt des neuen Schartenkogel-Express am Glungezer musste kurzfristig verschoben werden. Bei der behördlichen Abnahme stellte die Tiroler Landesstelle für Brandverhütung bauliche Mängel fest, während die Seilbahnbehörde des Bundes bereits ihre Zustimmung signalisiert hatte. Die Verantwortlichen arbeiten an der Behebung, um die Bahn noch vor den Feiertagen in Betrieb zu nehmen.",
+            "source_url": "https://www.alpinforum.com/threads/3336/page-31"
+          }
         ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "17.12.2026 02:03 Uhr",
-        "name": "Gröden / Val Gardena and Seiser Alm / Alpe di Siusi",
-        "headline": "Seiser Alm: Neue 8er-Sesselbahn Steger-Dellai unmittelbar vor Betriebsstart",
-        "summary": "Auf der Seiser Alm sind die finalen Vorbereitungen und Videoabnahmen an der neuen kuppelbaren 8er-Sesselbahn Steger-Dellai von Doppelmayr abgeschlossen; die Anlage nimmt in Kürze den regulären Fahrgastbetrieb auf.",
-        "source_url": "https://www.funiforum.org/funiforum/node/318985/page5"
       }
     },
     {
@@ -285,7 +258,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "24.12.2026 02:03 Uhr",
         "name": "Paznauntal / Ischgl–Samnaun",
         "headline": "Kappl: Leitner liefert Demo-Sessel als Vorbote für Gongall-Ersatz",
@@ -308,17 +281,26 @@
         "name": "Ponte di Legno/Tonale/Presena Gletscher/Temù (Pontedilegno-Tonale)",
         "headline": "Pontedilegno-Tonale: Abgebaute Sesselbahn Malga Valbiolo im Libanon weitergenutzt",
         "summary": "Nach der Demontage der kuppelbaren 4er-Sesselbahn Malga Valbiolo am Passo del Tonale zur Vorbereitung der neuen 10er-Gondelbahn steht der Verbleib der Altanlage fest: Die Leitner-Bahn wurde verkauft und wird künftig im Libanon wieder aufgebaut.",
-        "source_url": "https://www.funiforum.org/funiforum/node/306463/page6",
-        "older_news": [
-          {
-            "recency": "weekly",
-            "timestamp": "17.12.2026 02:03 Uhr",
-            "headline": "Pontedilegno: Endspurt beim Neubau der 10er-Gondelbahn Corno d'Aola",
-            "summary": "An der neuen Kabinenbahn zum Corno d'Aola werden aktuell die Gondeln eingehängt. Ziel der Bergbahnen bleibt eine pünktliche Inbetriebnahme der markanten Holztalstation und der neuen Mittelstation vor den Weihnachtsfeiertagen.",
-            "source_url": "https://www.alpinforum.com/threads/11916/page-10",
-            "image_url": "https://www.alpinforum.com/attachments/1000048347-webp.343193/"
-          }
+        "source_url": "https://www.funiforum.org/funiforum/node/306463/page6"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.7702857,
+          46.1925439
         ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "25.12.2026 02:03 Uhr",
+        "name": "Portes du Soleil",
+        "headline": "Portes du Soleil: Testfahrten an der neuen 6er-Sesselbahn Pointe am Mont Chéry",
+        "summary": "Am Mont Chéry in Les Gets laufen Einstellungs- und Testfahrten an der neuen 6-KSB Pointe. Der Personentransport zum Gipfel wird vorübergehend noch über den alten 4er-Sessellift abgewickelt.",
+        "source_url": "https://www.alpinforum.com/threads/454/page-39",
+        "image_url": "https://www.alpinforum.com/attachments/dsc00348-webp.344769/"
       }
     },
     {
@@ -366,24 +348,6 @@
             "image_url": "https://www.alpinforum.com/attachments/live-1-webp.343676/"
           }
         ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.2490297,
-          47.4578352
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "17.12.2026 02:03 Uhr",
-        "name": "SkiWelt Wilder Kaiser-Brixental",
-        "headline": "SkiWelt: Ausgemusterte Gondeln der Brixenbahn werden ab April verkauft",
-        "summary": "Die Bergbahn Brixen im Thale kündigt den offiziellen Abverkauf der historischen Gondelkabinen der alten Brixenbahn für April an.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=1430&start=75"
       }
     },
     {
@@ -445,25 +409,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.5666055,
-          45.399064
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "17.12.2026 02:03 Uhr",
-        "name": "Les Trois Vallées",
-        "headline": "Val Thorens: Neuer Aussichtstunnel an der Cime de Caron vollendet",
-        "summary": "An der Cime de Caron wurde der neue Zugangstunnel zum Panoramapunkt am Gipfel fertiggestellt. Parallel erhielt die Talstation des Funitel du Grand Fond einen frischen Anstrich.",
-        "source_url": "https://www.alpinforum.com/threads/456/page-100",
-        "image_url": "https://www.alpinforum.com/proxy.php?image=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55712372233_e02b4a6042_o.jpg&hash=1f7560606010894c31380e6e71b77348"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           6.9325221,
           45.2509937
         ]
@@ -493,17 +438,7 @@
         "name": "Vallée de Chamonix",
         "headline": "Les Houches: Gondelbahn Prarion erhält neue Kabinenflotte",
         "summary": "Im Chamonix-Tal wurden bei der 8er-Gondelbahn Prarion in Les Houches die bisherigen Kabinen modernisiert. Die alten Sigma Diamond 8 Kabinen wurden durch fabrikneue Modelle derselben Baureihe ersetzt, um den Gästen mehr Komfort beim Einstieg ins Skigebiet zu bieten.",
-        "source_url": "https://www.alpinforum.com/threads/8619/page-7",
-        "older_news": [
-          {
-            "recency": "weekly",
-            "timestamp": "17.12.2026 02:03 Uhr",
-            "headline": "Grands Montets: Bauarbeiten an neuer 3S-Bergstation schreiten voran",
-            "summary": "Am Wiederaufbau der Seilbahnverbindung auf die Grands Montets in Chamonix gehen die Hochbauarbeiten an der künftigen Bergstation der 3S-Umlaufbahn planmäßig weiter.",
-            "source_url": "https://www.funiforum.org/funiforum/node/269951/page2",
-            "image_url": "https://img.youtube.com/vi/h0iyw0kw7bE/maxresdefault.jpg"
-          }
-        ]
+        "source_url": "https://www.alpinforum.com/threads/8619/page-7"
       }
     },
     {
@@ -521,16 +456,7 @@
         "name": "Venet",
         "headline": "Venet: Ausfall der Rifenalbahn trübt den Saisonauftakt am Krahberg",
         "summary": "Kurz nach der Freigabe der sanierten Pendelbahn bleibt die Rifenalbahn wegen fehlender Betriebssicherheit geschlossen, was das erschlossene Pistenangebot vorerst deutlich limitiert.",
-        "source_url": "https://www.alpinforum.com/threads/12307/page-30",
-        "older_news": [
-          {
-            "recency": "weekly",
-            "timestamp": "17.12.2026 02:03 Uhr",
-            "headline": "Venet: Sanierte Pendelbahn abgenommen – Wiedereröffnung am 19. Dezember",
-            "summary": "Nach erfolgreicher behördlicher Abnahme feiert die Pendelbahn am Venet am 19. Dezember ihre Wiedereröffnung. Am Folgetag lädt die Bergbahn mit je einer kostenlosen Berg- und Talfahrt pro Person zum Tag der offenen Tür ein.",
-            "source_url": "https://www.alpinforum.com/threads/12307/page-29"
-          }
-        ]
+        "source_url": "https://www.alpinforum.com/threads/12307/page-30"
       }
     },
     {
@@ -594,24 +520,6 @@
         "headline": "Villars-Gryon-Diablerets: Einstellung der Skiverbindung zwischen Leysin und Les Mosses droht",
         "summary": "In den Waadtländer Voralpen steht das Einstellen der traditionsreichen Skiverbindung zwischen Leysin und Les Mosses im Raum. Mit der möglichen Stilllegung von Sesselliften wie Solepraz drohen wichtige Pistenachsen und Entlastungsanlagen dauerhaft wegzufallen.",
         "source_url": "https://www.alpinforum.com/threads/42264/page-6"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.7376171,
-          47.3293614
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "17.12.2026 02:03 Uhr",
-        "name": "Zell am See / Schmittenhöhe",
-        "headline": "Schmittenhöhe: Kabinenschaden bei Sicherheitsüberprüfung der Sonnalmbahn",
-        "summary": "Bei einer behördlichen Überprüfung kam es an der Sonnalmbahn zu einer Kollision, bei der eine Kabine schwer beschädigt wurde. Ein regulärer Zweikabinen-Betrieb ist voraussichtlich erst nach der Wintersaison wieder möglich.",
-        "source_url": "https://www.alpinforum.com/threads/1404/page-69"
       }
     },
     {
