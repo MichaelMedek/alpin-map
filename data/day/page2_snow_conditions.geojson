@@ -11,7 +11,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "25.12.2026 02:03 Uhr",
         "name": "Adelboden-Lenk",
         "headline": "Adelboden-Lenk: Dünne Schneedecke unter 1.600 Metern erfordert Ausweichen auf Waldpisten",
@@ -123,7 +123,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "25.12.2026 02:03 Uhr",
         "name": "Brandnertal",
         "headline": "Brandnertal: Loisch-Nordhänge geöffnet, aber Pistenangebot weiterhin eingeschränkt",
@@ -155,25 +155,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.963894,
-          45.792664
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "18.12.2026 02:03 Uhr",
-        "name": "Courmayeur – Chécrouit/Val Veny",
-        "headline": "Courmayeur: Griffige Pisten am Mont Blanc und freie Hänge abseits der Kämme",
-        "summary": "In Courmayeur präsentieren sich die Pisten im Mittelteil sehr griffig und wenig frequentiert, insbesondere Piste 24 überzeugt voll. Für die Talabfahrten und die hochalpinen Bergstationen fehlt allerdings noch eine dickere Schneeschicht.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=4390",
-        "image_url": "https://media.alpinfans.com/live/919/20261217-171336-2d48fb6b_l.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           9.8171312,
           46.805189
         ]
@@ -185,17 +166,7 @@
         "headline": "Davos Klosters: Frischer Neuschnee bringt Winterstimmung auf Parsenn",
         "summary": "Sieben bis zehn Zentimeter Neuschnee und Kettenpflicht auf den Passstraßen sorgen rund um Davos für tiefwinterliche Kulisse. Oberhalb von 2.000 Metern präsentieren sich die Pisten auf Parsenn trotz wechselhafter Bodensicht in sehr gutem Zustand; fast alle Hauptabfahrten sind geöffnet.",
         "source_url": "https://www.alpinforum.com/threads/72642/",
-        "image_url": "https://www.alpinforum.com/attachments/img_1547-webp.344286/",
-        "older_news": [
-          {
-            "recency": "weekly",
-            "timestamp": "18.12.2026 02:03 Uhr",
-            "headline": "Davos Klosters: Schiferbahn in voller Länge geöffnet – traumhafte Carvinghänge",
-            "summary": "Auf Parsenn ist die Schiferbahn über beide Sektionen komplett am Netz, ebenso die Schwarzseealp. Abseits vereinzelter Bruchharschzonen im freien Gelände bieten die Pisten an den Sesselbahnen und nach Klosters butterweiche, extrem griffige Bedingungen.",
-            "source_url": "https://alpinfans.com/viewtopic.php?t=3881&start=75",
-            "image_url": "https://alpinfans.com/download/file.php?id=128499&mode=view"
-          }
-        ]
+        "image_url": "https://www.alpinforum.com/attachments/img_1547-webp.344286/"
       }
     },
     {
@@ -273,7 +244,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "25.12.2026 02:03 Uhr",
         "name": "Espace Dent Blanche",
         "headline": "Espace Dent Blanche: Täglicher Skibetrieb in Evolène bei weitgehend offenem Pistennetz",
@@ -297,25 +268,6 @@
         "headline": "Val di Fassa: Klebriger Bremsschnee und Schneeregen am Col dei Rossi",
         "summary": "Ein Wetterumschwung mit Schneeregen verwandelte die Neuschneeauflage am Belvedere und Col dei Rossi in zähen Bremsschnee, der den Skifahrern auf der Verbindung nach Canazei vollen Krafteinsatz abverlangte.",
         "source_url": "https://alpinfans.com/viewtopic.php?t=3905&start=25"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          13.0860201,
-          47.1369485
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "18.12.2026 02:03 Uhr",
-        "name": "Gasteinertal",
-        "headline": "Gasteinertal: Feinster Pulverschnee oberhalb der Mittelstationen",
-        "summary": "Nach ergiebigen Schneefällen herrscht an Schlossalm und Stubnerkogel in den oberen Lagen bester Pulverschnee. Trotz zeitweisem Regen in Tallagen halten die beschneiten Talabfahrten problemlos durch.",
-        "source_url": "https://www.alpinforum.com/threads/72672/",
-        "image_url": "https://www.alpinforum.com/attachments/114360-webp.343396/"
       }
     },
     {
@@ -379,18 +331,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.908973,
-          47.389699
+          11.6648069,
+          47.0857251
         ]
       },
       "properties": {
-        "recency": "weekly",
-        "timestamp": "18.12.2026 02:03 Uhr",
-        "name": "Hochkönig – Maria Alm/Dienten/Mühlbach",
-        "headline": "Hochkönig: Pulverschnee auf den schattigen Pisten über der Inversionsdecke",
-        "summary": "Während im Tal dichter Nebel liegt, herrschen am Hochkönig auf den Höhenpisten gute Bedingungen. Die schattigen Hänge bieten feinen Pulver, während sonnenexponierte Lagen im Tagesverlauf von hart auf weich wechseln.",
-        "source_url": "https://www.alpinforum.com/threads/72904/",
-        "image_url": "https://www.alpinforum.com/attachments/20261217_075400931_ios-webp.343495/"
+        "recency": "breaking",
+        "timestamp": "26.12.2026 02:03 Uhr",
+        "name": "Hintertuxer Gletscher",
+        "headline": "Hintertuxer Gletscher: Eingeschränkter Betrieb bis zum Fernerhaus nach Schneefällen",
+        "summary": "Am Hintertuxer Gletscher war der Skibetrieb witterungsbedingt auf den Bereich bis zum Tuxer Fernerhaus beschränkt. Die massiven Schneefälle fordern die Pistenpräparierung heraus, legen aber eine hervorragende Grundlage für die kommenden Tage.",
+        "source_url": "https://www.alpinforum.com/threads/72464/page-6"
       }
     },
     {
@@ -448,6 +399,24 @@
             "image_url": "https://www.alpinforum.com/attachments/img_3360-webp.344051/"
           }
         ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.756534,
+          47.27388
+        ]
+      },
+      "properties": {
+        "recency": "breaking",
+        "timestamp": "26.12.2026 02:03 Uhr",
+        "name": "Kitzsteinhorn/Maiskogel – Kaprun",
+        "headline": "Kitzsteinhorn: Hohe Lawinengefahr erzwingt vollständige Schließung",
+        "summary": "Starke Schneefälle und stürmisches Wetter haben am Kitzsteinhorn zu einer kritischen Lawinensituation geführt. Der Skibetrieb auf den hochalpinen Gletscherpisten musste aus Sicherheitsgründen am ersten Weihnachtsfeiertag komplett eingestellt werden.",
+        "source_url": "https://www.alpinforum.com/threads/72419/page-6"
       }
     },
     {
@@ -635,16 +604,7 @@
         "headline": "Ski Arlberg: Kontrastreicher Skitag mit ruhigen Hängen am Rendl",
         "summary": "Während das Hauptgebiet um den Schindlergrat stärker frequentiert war und vereinzelte Steine aufwies, bot das Rendl-Gebiet freie Pisten, griffigen Schnee und sonnige Phasen am Nachmittag.",
         "source_url": "https://alpinfans.com/viewtopic.php?t=3939",
-        "image_url": "https://alpinfans.com/download/file.php?id=128613&mode=view",
-        "older_news": [
-          {
-            "recency": "weekly",
-            "timestamp": "18.12.2026 02:03 Uhr",
-            "headline": "Ski Arlberg: Weißer Ring dank Öffnung am Madloch frühzeitig befahrbar",
-            "summary": "Mit der Freigabe der Madloch-Abfahrt ist die berühmte Runde des Weißen Rings bereits vor Weihnachten komplett geöffnet. Auf der Route hinunter nach Zug müssen Skifahrer im unteren Abschnitt allerdings auf Steine und Bewuchs achten.",
-            "source_url": "https://www.alpinforum.com/threads/72460/page-5"
-          }
-        ]
+        "image_url": "https://alpinfans.com/download/file.php?id=128613&mode=view"
       }
     },
     {
@@ -691,14 +651,6 @@
             "summary": "Dank gezielter Maschinenschnee-Präparation bleiben die langen Talabfahrten nach Brixen im Thale und Hopfgarten geöffnet. Als weiße Bänder durchziehen sie die grünen Wiesen und bieten trotz milder Witterung zuverlässige Talverbindungen.",
             "source_url": "https://www.alpinforum.com/threads/72688/page-6",
             "image_url": "https://www.alpinforum.com/attachments/live-1-webp.343775/"
-          },
-          {
-            "recency": "weekly",
-            "timestamp": "18.12.2026 02:03 Uhr",
-            "headline": "SkiWelt Wilder Kaiser-Brixental: Wechselhafte Pisten zwischen Fleiding und Jochbahn",
-            "summary": "Milde Temperaturen und Regen haben den Hängen zugesetzt: Während Nordlagen wie am Fleiding kompakt, hart und griffig bleiben, zeigen sich Südhänge morgens unruhig und nachmittags weich; die Talabfahrt nach Brixen bleibt vorerst zu.",
-            "source_url": "https://alpinfans.com/viewtopic.php?t=3944&start=25",
-            "image_url": "https://alpinfans.com/download/file.php?id=128492&mode=view"
           }
         ]
       }
@@ -713,7 +665,7 @@
         ]
       },
       "properties": {
-        "recency": "breaking",
+        "recency": "weekly",
         "timestamp": "25.12.2026 02:03 Uhr",
         "name": "Snow Space Salzburg – Flachau/Wagrain/St. Johann-Alpendorf",
         "headline": "Snow Space Salzburg: Beste Carving-Bedingungen am Grafenberg und Flutlicht an der Weltcup-Strecke",
@@ -802,25 +754,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.559721,
-          47.4939211
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "18.12.2026 02:03 Uhr",
-        "name": "Tannheimer Tal / Hahnenkamm Reutte",
-        "headline": "Tannheimer Tal: Gespurte Kunstschneeloipe in Haldensee – Skibetrieb in Grän aktiv",
-        "summary": "Im Tannheimer Tal sind die Loipen um Haldensee auf Kunstschneeunterlage präpariert, für den Vollbetrieb der Naturschneehänge fehlen rund 20 Zentimeter. Oberhalb der Mittelstation in Grän ist Skifahren bei winterlicher Kulisse möglich.",
-        "source_url": "https://www.alpinforum.com/threads/72485/",
-        "image_url": "https://www.alpinforum.com/attachments/img_1495-webp.343528/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           10.8877611,
           47.3989427
         ]
@@ -833,25 +766,6 @@
         "summary": "In Berwang in der Tiroler Zugspitz Arena herrschen auf den geöffneten blauen Pisten sehr gute Schneeverhältnisse bei durchweg klarer Bodensicht. Am Thanellerkar und am Egghof Sunjet sorgt der Saisonauftakt für ideale Bedingungen für Genussfahrer und Familien, wobei sich der anfängliche Andrang zur Mittagszeit spürbar lichtete.",
         "source_url": "https://www.alpinforum.com/threads/72922/",
         "image_url": "https://www.alpinforum.com/attachments/img_5964-webp.344649/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.5666055,
-          45.399064
-        ]
-      },
-      "properties": {
-        "recency": "weekly",
-        "timestamp": "18.12.2026 02:03 Uhr",
-        "name": "Les Trois Vallées",
-        "headline": "Les Trois Vallées: Gute Höhenbedingungen an der Masse – teils Steine in Courchevel",
-        "summary": "In den Hochlagen der Trois Vallées wie an der Pointe de la Masse läuft der Betrieb flüssig und schnell. Auf tieferen oder unbeschneiten Verbindungspisten in Courchevel und am Mont Vallon treten jedoch stellenweise kleine Steine hervor.",
-        "source_url": "https://alpinfans.com/viewtopic.php?t=3972",
-        "image_url": "https://media.alpinfans.com/live/968/20261217-121446-1fa93dee_l.jpg"
       }
     },
     {

@@ -1,44 +1,51 @@
 {
-  "generated_at": "2026-12-25T01:03:00Z",
+  "generated_at": "2026-12-26T01:03:00Z",
   "reports": [
     {
-      "headline": "Traumhafte Naturschnee-Tage in Obertauern: Kaiserwetter und Pulverrausch am Seekar",
-      "summary": "Ein bildhafter Pistenbericht aus Obertauern nimmt uns mit in ein tiefverschneites Winterwunderland. Nach ergiebigen Schneefällen zu Beginn der Woche belohnte strahlender Sonnenschein die Wintersportler mit perfekten Carving-Bedingungen auf feinstem Naturschnee an der Seekarspitz- und Panoramabahn.",
-      "source_url": "https://www.alpinforum.com/threads/73009/",
+      "headline": "Abenteuer am Lysá hora: Tiefwinterlicher Entdeckertag im tschechischen Riesengebirge",
+      "summary": "Ein stimmungsvoller Weihnachtsausflug führte Forenmitglied kranichsberg in das Skigebiet Horní Domky in Rokytnice nad Jizerou. Herzstück des Gebiets ist die über zwei Kilometer lange Vierersesselbahn hinauf zur Lysá hora auf 1.315 Meter, deren obere Hänge direkt durch ein geschütztes Naturreservat führen. Bei anhaltendem Schneefall, rund 20 Zentimetern schwerem Neuschnee und kaum Publikumsverkehr verlangten die anspruchsvollen Waldabfahrten den Oberschenkeln alles ab. Zwischen den kraftraubenden Schwüngen im tiefen Weiß bot die Einkehr mit ofenwarmen belgischen Waffeln in der traditionellen Baude die verdiente Stärkung abseits der bekannten Alpen-Hotspots.",
+      "source_url": "https://www.alpinforum.com/threads/72585/",
       "image_urls": [
-        "https://www.alpinforum.com/attachments/img_7888-webp.344722/",
-        "https://www.alpinforum.com/attachments/img_8058-webp.344735/",
-        "https://www.alpinforum.com/attachments/img_8061-webp.344738/",
-        "https://www.alpinforum.com/attachments/img_8076-webp.344747/",
-        "https://www.alpinforum.com/attachments/img_8102-webp.344760/",
-        "https://www.alpinforum.com/attachments/img_8135-webp.344763/"
+        "https://www.alpinforum.com/attachments/1059-webp.344855/",
+        "https://www.alpinforum.com/attachments/1063-webp.344856/",
+        "https://www.alpinforum.com/attachments/1065-webp.344857/",
+        "https://www.alpinforum.com/attachments/1067-webp.344858/",
+        "https://www.alpinforum.com/attachments/1071-webp.344863/",
+        "https://www.alpinforum.com/attachments/1072-webp.344864/"
       ]
     }
   ],
   "tips": [
     {
-      "headline": "Alpinforum-Atlas: Hochauflösende Winter-Satellitenbilder für die Tourenplanung nutzen",
-      "summary": "Im Alpinforum-Atlas stehen ab sofort neu prozessierte Winter-Satellitenbilder und erweiterte Luftbilder zur Verfügung. Damit lassen sich Pistenverläufe und Geländestrukturen in 2D und 3D noch genauer analysieren.",
-      "source_url": "https://www.alpinforum.com/threads/72737/"
-    },
-    {
-      "headline": "Staulagen-Taktik bei Erwärmung: Höhenlagen bevorzugen",
-      "summary": "Bei intensiven Nordstaulagen steigt die Schneefallgrenze oft rasch an. Wintersportler sollten gezielt höher gelegene Skigebiete über 1.500 Metern ansteuern, um Regenschauern im Tal zu entgehen.",
-      "source_url": "https://www.alpinforum.com/threads/3911/page-1725"
+      "headline": "Thaler Höhe: Bergbahnen setzen Parkgebühr für die Saison 2026/27 wieder aus",
+      "summary": "Gute Nachricht für preisbewusste Tagesausflügler im Allgäu: An den Liften der Thaler Höhe bei Missen wurde die geplante Parkplatzgebühr für diesen Winter wieder zurückgenommen. An Skibetriebstagen parken Gäste auf den Liftparkplätzen weiterhin gebührenfrei.",
+      "source_url": "https://www.alpinforum.com/threads/68839/page-17"
     }
   ],
   "controversial": [
     {
-      "headline": "Kostenpflichtige Parkgaragen an Bergbahnen: Infrastruktur-Mehrwert oder Preisabzocke?",
+      "headline": "Audio-Systeme im Skihelm: Musikgenuss versus Sicherheitsrisiko auf der Piste",
       "pro": [
-        "Bietet wettergeschütztes Parken in unmittelbarer Nähe zur Talstation.",
-        "Die Tagesgebühr von 4 Euro ist gemessen an den Gesamtkosten eines Skitags überschaubar."
+        "Ermöglicht komfortablen Musikgenuss und bequeme Kommunikation während der Liftfahrten",
+        "Passgenaue Helm-Einbausets drücken im Gegensatz zu losen In-Ear-Kopfhörern nicht im Ohr"
       ],
       "contra": [
-        "Zusätzliche finanzielle Belastung für Familien und Gelegenheitsfahrer.",
-        "Bei ohnehin hohen Skipasspreisen sollte grundlegendes Parken im Preis inbegriffen sein."
+        "Die Beeinträchtigung des Gehörsinns erhöht das Kollisionsrisiko im dichten Pistenverkehr erheblich",
+        "Warnrufe anderer Skifahrer oder Gefahrensignale werden leicht überhört"
       ],
-      "source_url": "https://www.alpinforum.com/threads/33/page-217"
+      "source_url": "https://www.alpinforum.com/threads/73014/"
+    },
+    {
+      "headline": "Verlängerung der Montafonerbahn: Kommunale Blockadedrohung oder berechtigter Vorstoß?",
+      "pro": [
+        "Eine Verlängerung der Schienenstrecke nach St. Gallenkirch und Gaschurn würde den Straßenverkehr zu den Bergbahnen nachhaltig reduzieren",
+        "Der politische Druck der Talgemeinden soll verhindern, dass konkrete Planungen erst in den 2030er Jahren angegangen werden"
+      ],
+      "contra": [
+        "Die Drohung, das 27-Millionen-Investitionsprogramm für Bestandsbahnhöfe zu blockieren, riskiert einen akuten Investitionsstau",
+        "Angesichts bundesweiter Sparzwänge könnte eine Blockadehaltung dazu führen, dass Fördergelder für die Region gänzlich entfallen"
+      ],
+      "source_url": "https://www.alpinforum.com/threads/61938/"
     }
   ]
 }
